@@ -26,4 +26,4 @@
 # Developers
 
 - [[Contributing to a website made with MagiCircles|Developers guide]]
-- [[Getting started with MagiCircles]]
+- [Getting started with MagiCircles](https://github.com/MagiCircles/MagiCircles/wiki)
