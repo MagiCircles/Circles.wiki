@@ -9,10 +9,10 @@
 
 # Join the staff & contributors teams
 
-- [[What is Circles?|About Circles]]
+- [[What is Circles?|Home]]
 - [[Join the graphic design team]]
 - [[Join the translators team|Translators guide]]
-- [[Join the developers team|Developers guide]]
+- [Join the developers team|Developers guide]]
 - [Join the donators team](https://patreon.com/db0company)
 - [Join a staff team (community manager, moderator, …)](https://goo.gl/forms/EDS5mAZ0eevGlpF82)
 - [[Start your own website]]
