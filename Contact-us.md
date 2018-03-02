@@ -1,1 +1,1 @@
-# See → [Contact](/about/#contact) ←
+# Go to → [Contact](/about/#contact) ←
