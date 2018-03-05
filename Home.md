@@ -13,31 +13,31 @@ Our websites can only stay alive thanks to the generous support of our donators 
 
 - LoveLive! School Idol Festival
 - http://schoolido.lu/
-- [@schoolidolu](https://twitter.com/schoolidolu)
+- [@schoolidolu](https://twitter.com/schoolidolu) [![GitHub](https://static.javayukle.com/icons-web/developer-tools/github-icon-32.png)](https://github.com/MagiCircles/SchoolIdolTomodachi/)
 
 ### ★ Cinderella Producers
 
 - Idolm@ster Cinderella Girls Starlight Stage
 - http://cinderella.pro/
-- [@cinderella__pro](https://twitter.com/@cinderella__pro)
+- [@cinderella__pro](https://twitter.com/@cinderella__pro) [![GitHub](https://static.javayukle.com/icons-web/developer-tools/github-icon-32.png)](https://github.com/MagiCircles/CinderellaProducers/)
 
 ### ★ Bandori Party
 
 - BanG Dream! Girls Band Party
 - http://bandori.party/
-- [bandoriparty](https://twitter.com/@bandoriparty)
+- [bandoriparty](https://twitter.com/@bandoriparty) [![GitHub](https://static.javayukle.com/icons-web/developer-tools/github-icon-32.png)](https://github.com/MagiCircles/BanGDream/)
 
 ### ★ Stardust Run
 
 - Pokémon GO
 - http://stardust.run/
-- [@stardust_run](https://twitter.com/stardust_run)
+- [@stardust_run](https://twitter.com/stardust_run) [![GitHub](https://static.javayukle.com/icons-web/developer-tools/github-icon-32.png)](https://github.com/MagiCircles/StardustRun/)
 
 ### ★ fr.gl
 
 - Glee Forever
 - Currently in maintenance
-- [@gleeforeverfrgl](https://twitter.com/gleeforeverfrgl)
+- [@gleeforeverfrgl](https://twitter.com/gleeforeverfrgl) [![GitHub](https://static.javayukle.com/icons-web/developer-tools/github-icon-32.png)](https://github.com/MagiCircles/frgl/)
 
 ### ★ And more!
 
