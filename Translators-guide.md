@@ -24,7 +24,7 @@ If you have any question, feel free to ask the Discord channel.
 
 - ​You should translate the terms the same way you would talk to a friend in your language about the game. For instance, if you say "Smile" and "idolized" without translating, then you shouldn't translate the terms. If you translate "card" orally, then you should translate.
 
-- If your language uses gendered pronouns (or else, like numeral adjectives, etc.) and you need more context, just ask in the comments. In some cases, we can't tell the exact contest. For example, in the sentence "This {thing} is the best", the `{thing}` could get replaced with any noun. In that case, use a generic translation with multiple words, such as "She/He/They is/are the best!" or "That's him(her)!".
+- If your language uses gendered pronouns (or else, like numeral adjectives, etc.) and you need more context, just ask in the comments. In some cases, we can't tell the exact contest. For example, in the sentence "This {thing} is the best", the `{thing}` could get replaced with any noun. In that case, use a generic translation with multiple words, such as "She/He/They is/are the best!" or "That's him(her/them)!".
 
 - For the terms you don't have to translate, thought it will work if you leave the field empty, we recommend you to rewrite the term in English. This way, you'll know which terms you still have to translate.
 
@@ -52,6 +52,7 @@ Important technical requirements
 - You should have the exact same number of `{}` in your translation than in the original sentence.
 
 - If you see a word between `{}` (example "Your {thing} has been reported."), make sure you write the exact same word between the `{}`. Example: `この{thing}は報告されています。`. It's not a word, it's a variable name and it will be replaced by another value.
+    - ⚠️ If you write any other word between `{}`, the whole website will be **unavailable** in your language!
 
 - Use the same punctuation (if there's no `.` at the end, don't add one, if there's one, don't forget it).
 
