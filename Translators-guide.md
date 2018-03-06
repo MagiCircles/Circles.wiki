@@ -59,7 +59,7 @@ Important technical requirements
 Update the site
 ---
 
-**The website is not updated automatically.** Once you think you're done with a translation, or if you just want to check how it looks like before finishing the translation, **ask an admin to update the translation**.
+**The website is not updated automatically.** Once you think you're done with a translation, or if you just want to check how it looks like before finishing the translation, ping @db0 on Discord.
 
 ***
 
