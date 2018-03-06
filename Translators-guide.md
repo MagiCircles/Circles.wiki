@@ -52,7 +52,7 @@ Important technical requirements
 - You should have the exact same number of `{}` in your translation than in the original sentence.
 
 - If you see a word between `{}` (example "Your {thing} has been reported."), make sure you write the exact same word between the `{}`. Example: `この{thing}は報告されています。`. It's not a word, it's a variable name and it will be replaced by another value.
-    - ⚠️ If you write any other word between `{}`, the whole website will be **unavailable** in your language!
+    - ⚠️ If you write any other word between `{}`, the entire page will show an error in your language, making the website completely unusable!
 
 - Use the same punctuation (if there's no `.` at the end, don't add one, if there's one, don't forget it).
 
