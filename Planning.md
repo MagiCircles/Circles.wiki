@@ -1,11 +1,11 @@
-| | |
-|-|-|
-| <ul><li>⃝ Circles</li><li>✨ <a href="https://schoolido.lu/">School Idol Tomodachi (Sukutomo)</a></li><li>🎸 <a href="https://bandori.party/">Bandori Party (Banpa)</a></li><li>⏱ <a href="https://cinderella.pro/">Cinderella Producers (Cinpro)</a></li><li>⭐ <a href="https://stardust.run/">Stardust Run</a></li><li>🎤 <a href="https://fr.gl/">fr.gl</a></li></ul> | <ul><li><p>🚀 Launch of feature / website</p></li><li>🗓 End of milestone</li></ul> |
+| | | |
+|-|-|-|
+| <ul><li>⃝ Circles</li><li>✨ <a href="https://schoolido.lu/">School Idol Tomodachi (Sukutomo)</a></li><li>🎸 <a href="https://bandori.party/">Bandori Party (Banpa)</a></li><li>⏱ <a href="https://cinderella.pro/">Cinderella Producers (Cinpro)</a></li><li>⭐ <a href="https://stardust.run/">Stardust Run</a></li><li>🎤 <a href="https://fr.gl/">fr.gl</a></li></ul> | <ul><li><p>🚀 Launch of feature / website</p></li><li>🗓 End of milestone</li></ul> | See also: <ul><li>[✨ Roadmap](https://github.com/MagiCircles/SchoolIdolTomodachi/wiki/Development-roadmap)</li><li>[✨ Board](https://github.com/MagiCircles/SchoolIdolTomodachi/projects/1)</li><li>[🎸 Board](https://github.com/MagiCircles/BanGDream/projects/1)</li><li>[🎸 Milestones](https://github.com/MagiCircles/BanGDream/milestones)</li></ul> |
 
 
 # 2018
 
-## Overview of big milestones / launched features 🚀
+## Overview of big mileston🎸es / launched features 🚀
 
 - 🎸 February: Collectibles
 - 🎸 March: Multi versions
