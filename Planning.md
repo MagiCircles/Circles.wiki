@@ -1,14 +1,7 @@
-Legend:
+| | |
+|-|-|
+| <ul><li>⃝ Circles</li><li>✨ <a href="https://schoolido.lu/">School Idol Tomodachi (Sukutomo)</a></li><li>🎸 <a href="https://bandori.party/">Bandori Party (Banpa)</a></li><li>⏱ <a href="https://cinderella.pro/">Cinderella Producers (Cinpro)</a></li><li>⭐ <a href="https://stardust.run/">Stardust Run</a></li><li>🎤 <a href="https://fr.gl/">fr.gl</a></li></ul> | <ul><li><p>🚀 Launch of feature / website</p></li><li>🗓 End of milestone</li></ul> |
 
-- ⃝ Circles
-- ✨ [School Idol Tomodachi (Sukutomo)](https://schoolido.lu/)
-- 🎸 [Bandori Party (Banpa)](https://bandori.party/)
-- ⏱ [Cinderella Producers (Cinpro)](https://cinderella.pro/)
-- ⭐ [Stardust Run](https://stardust.run/)
-- 🎤 [fr.gl](https://fr.gl/)
-
-- 🚀 Launch of feature / website
-- 🗓 End of milestone
 
 # 2018
 
@@ -20,6 +13,15 @@ Legend:
 - ✨ June: Base of v2
 - ⏱ August: MagiCircles2 migration
 - ✨ September: Full v2
+
+## Long term projects
+
+- New websites
+- Circles website
+- Auto API
+- Auto mobile app
+- Staff signup
+- Website generator
 
 ## April 2018
 
