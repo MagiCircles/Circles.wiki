@@ -70,21 +70,21 @@
 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 | 28 | 29 | 30 | 31 |
 
-- **1**:
-- **2**:
-- **3**:
-- **4**:
+- **1**: [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
+- **2**: [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
+- **3**: [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
+- **4**: [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
 - **5-6**: /
 - **7**:  ⃝ Financial update
-- **8**:
-- **9**:
-- **10**:
-- **11**:
+- **8**: [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
+- **9**: [✨ Events](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/4)
+- **10**: [✨ Events](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/4)
+- **11**: [✨ Events](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/4)
 - **12-13**: /
-- **14**:
-- **15**:
-- **16**:
-- **17**:
+- **14**: [✨ Events](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/4)
+- **15**: [✨ Songs](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/3)
+- **16**: [✨ Songs](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/3)
+- **17**: [✨ Songs](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/3)
 - 🗓 **18**: Base of v2 (idols, cards, events)
 - **19-20**: /
 - **21**: [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6)
@@ -122,18 +122,18 @@
 - **14**: [✨ Database migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/8)
 - 🚀 **15**: Launch of Sukutomo v2
 - **16-17**: /
-- **18**: Sukutomo v2 margin
-- **19**: Sukutomo v2 margin
-- **20**: Sukutomo v2 margin
-- **21**: Sukutomo v2 margin
-- **22**: Sukutomo v2 margin
+- **18**: ✨ Sukutomo v2 margin
+- **19**: ✨ Sukutomo v2 margin
+- **20**: ✨ Sukutomo v2 margin
+- **21**: ✨ Sukutomo v2 margin
+- **22**: ✨ Sukutomo v2 margin
 - **23-24**: /
-- **25**: Sukutomo v2 margin
-- **26**: Sukutomo v2 margin
-- **27**: Sukutomo v2 margin
-- **28**: Sukutomo v2 margin
-- **29**: Sukutomo v2 margin
-- **30**: Sukutomo v2 margin
+- **25**: ✨ Sukutomo v2 margin
+- **26**: ✨ Sukutomo v2 margin
+- **27**: ✨ Sukutomo v2 margin
+- **28**: ✨ Sukutomo v2 margin
+- **29**: ✨ Sukutomo v2 margin
+- **30**: ✨ Sukutomo v2 margin
 
 # July
 
