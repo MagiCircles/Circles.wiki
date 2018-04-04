@@ -34,29 +34,29 @@
 | 23| 24| 25| 26| 27 [🗓](https://github.com/MagiCircles/BanGDream/milestone/5) | 28 | 29 |
 | 30 |
 
-- 2: [Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
-- 3: [Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
-- 🗓 4: [Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4): [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
-- 5: Financial update
-- 6: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
+- 2: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
+- 3: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
+- 🗓 4: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4): [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
+- 5: ⃝ Financial update
+- 6: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
 - 7-8: /
-- 9: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
-- 10: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
-- 11: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
-- 12: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Hide tags
-- 13: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Hide tags
+- 9: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
+- 10: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
+- 11: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
+- 12: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Hide tags
+- 13: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Hide tags
 - 14-15: /
-- 16: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Ban users
-- 17: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Ban users
-- 18: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Deletable tags
-- 19: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Polishing before launch
-- 🚀 20: [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Polishing before launch + launch 
+- 16: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Ban users
+- 17: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Ban users
+- 18: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Deletable tags
+- 19: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Polishing before launch
+- 🚀 20: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Polishing before launch + launch 
 - 21-22: /
-- 23: [Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
-- 24: [Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
-- 25: [Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
-- 26: [Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
-- 🗓 27: [Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
+- 23: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
+- 24: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
+- 25: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
+- 26: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
+- 🗓 27: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
 - 28-29: /
 - 30: 
 
@@ -75,7 +75,7 @@
 - **3**:
 - **4**:
 - **5-6**: /
-- **7**:
+- **7**:  ⃝ Financial update
 - **8**:
 - **9**:
 - **10**:
@@ -85,18 +85,19 @@
 - **15**:
 - **16**:
 - **17**:
-- **18**:
+- 🗓 **18**: Base of v2 (idols, cards, events)
 - **19-20**: /
-- **21**:
-- **22**:
-- **23**:
-- **24**:
-- **25**:
+- **21**: [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6)
+- **22**: [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6) 
+- **23**: [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6)
+- **24**: [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6)
+- **25**: [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6)
 - **26-27**: /
-- **28**:
-- **29**:
-- **30**:
-- **31**:
+- **28**: [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6)
+- **29**: [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6)
+- **30**: [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6)
+- 🗓 **31**:  [✨ Design](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/6)
+
 # June
 
 | M | T | W | T | F | S | S |
@@ -107,32 +108,33 @@
 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
 | 25 | 26 | 27 | 28 | 29 | 30 |
 
-- **1**:
+- **1**: [✨ Single pages migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/7)
 - **2-3**: /
-- **4**:
-- **5**:
-- **6**:
-- **7**:
-- **8**:
+- **4**: [✨ Single pages migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/7)
+- **5**:  ⃝ Financial update
+- **6**: [✨ Single pages migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/7)
+- **7**: [✨ Single pages migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/7)
+- 🗓 **8**: [✨ Single pages migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/7)
 - **9-10**: /
-- **11**:
-- **12**:
-- **13**:
-- **14**:
-- **15**:
+- **11**: [✨ Database migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/8)
+- **12**: [✨ Database migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/8)
+- **13**: [✨ Database migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/8)
+- **14**: [✨ Database migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/8)
+- 🚀 **15**: Launch of Sukutomo v2
 - **16-17**: /
-- **18**:
-- **19**:
-- **20**:
-- **21**:
-- **22**:
+- **18**: Sukutomo v2 margin
+- **19**: Sukutomo v2 margin
+- **20**: Sukutomo v2 margin
+- **21**: Sukutomo v2 margin
+- **22**: Sukutomo v2 margin
 - **23-24**: /
-- **25**:
-- **26**:
-- **27**:
-- **28**:
-- **29**:
-- **30-
+- **25**: Sukutomo v2 margin
+- **26**: Sukutomo v2 margin
+- **27**: Sukutomo v2 margin
+- **28**: Sukutomo v2 margin
+- **29**: Sukutomo v2 margin
+- **30**: Sukutomo v2 margin
+
 # July
 
 | M | T | W | T | F | S | S |
@@ -148,7 +150,7 @@
 - **2**:
 - **3**:
 - **4**:
-- **5**:
+- **5**:  ⃝ Financial update
 - **6**:
 - **7-8**: /
 - **9**:
@@ -185,7 +187,7 @@
 - **2**:
 - **3**:
 - **4-5**: /
-- **6**:
+- **6**:  ⃝ Financial update
 - **7**:
 - **8**:
 - **9**:
@@ -222,7 +224,7 @@
 - **1-2**: /
 - **3**:
 - **4**:
-- **5**:
+- **5**:  ⃝ Financial update
 - **6**:
 - **7**:
 - **8-9**: /
@@ -258,7 +260,7 @@
 - **2**:
 - **3**:
 - **4**:
-- **5**:
+- **5**:  ⃝ Financial update
 - **6-7**: /
 - **8**:
 - **9**:
@@ -294,7 +296,7 @@
 - **1**:
 - **2**:
 - **3-4**: /
-- **5**:
+- **5**:  ⃝ Financial update
 - **6**:
 - **7**:
 - **8**:
@@ -331,7 +333,7 @@
 - **1-2**: /
 - **3**:
 - **4**:
-- **5**:
+- **5**:  ⃝ Financial update
 - **6**:
 - **7**:
 - **8-9**: /
