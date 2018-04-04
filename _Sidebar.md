@@ -31,6 +31,7 @@
 - [[Getting started as a new staff|Staff guide]]
 - [[Community manager guide|Community manager]]
 - [[Translate the website|Translators guide]]
+- [[Planning]]
 
 # Developers
 
