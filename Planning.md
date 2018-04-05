@@ -5,7 +5,7 @@
 
 # 2018
 
-## Overview of big mileston🎸es / launched features 🚀
+## Overview of big milestones / launched features 🚀
 
 - 🎸 February: Collectibles
 - 🎸 March: Multi versions
