@@ -37,8 +37,8 @@
 - 2: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
 - 3: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
 - 🗓 4: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4): [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
-- 5: ⃝ Financial update
-- 6: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
+- 5: Migration of 🎸, ⭐ and ⏱ to a single, bigger instance
+- 6:  ⃝ Financial update + [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
 - 7-8: /
 - 9: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
 - 10: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
