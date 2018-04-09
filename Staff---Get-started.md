@@ -12,6 +12,7 @@ Welcome to the staff team! You're now part of an incredible adventure of managin
 1. [Click here](https://discord.gg/mehDTsv) to join our discord server. Follow the instructions.
 1. The admins will add you to the private staff channels for the website of your choice and welcome you.
 1. Once you get your access, introduce yourself in #introductions. The team(s) will be very happy to have you on board ^_^
+1. Familiarize yourself with your role: [[Staff - Roles]]
 1. Ask for permissions to use our tools:
 
 | Name | Do you need it? | How to get access? |
