@@ -29,12 +29,13 @@
 
 ↳ Staff
 
-- [[Join the staff team]]
+- [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)
 - [[Start your own website]]
 
 # Staff & Contributors
 
-- [[Getting started as a new staff|Staff guide]]
+- [[Full list of roles|Roles]]
+- [[Get started]]
 
 # Developers
 
