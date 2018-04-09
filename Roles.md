@@ -125,6 +125,8 @@ We're very active on other social media, such as Facebook, reddit and various fo
 **↠ [[External communication guide]]**
 
 
+![](https://i.imgur.com/IM9R57R.png)
+
 ### ★ Support ★ *(Also known as Social Media Assistant)*
 
 Need help with our website or the game? Our support team is here to help you and answer your questions!
@@ -144,9 +146,6 @@ This position helps run all avenues of contact. You may be required to interact 
 - Use twitter on a daily basis
 - Use other social media on a daily basis
 - Understand analytics
-
-
-![](https://i.imgur.com/IM9R57R.png)
 
 **↠ [[Support guide]]**
 
