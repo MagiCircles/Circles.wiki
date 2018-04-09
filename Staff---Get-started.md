@@ -1,0 +1,49 @@
+
+# Congratulations! 🎉
+
+You have just been accepted to one of Circles' staff teams.
+
+Welcome to the staff team! You're now part of an incredible adventure of managing a community. It's a lot of fun but also a little bit of work ;)
+
+ℹ️ *Not a staff? → [Learn more about how you can join the staff](https://goo.gl/forms/EDS5mAZ0eevGlpF82)!*
+
+## Getting started
+
+1. [Click here](https://discord.gg/mehDTsv) to join our discord server. Follow the instructions.
+1. The admins will add you to the private staff channels for the website of your choice and welcome you.
+1. Once you get your access, introduce yourself in #introductions. The team(s) will be very happy to have you on board ^_^
+1. Ask for permissions to use our tools:
+
+| Name | Do you need it? | How to get access? |
+|-|-|-|
+| Private Discord channels | Yes. | Follow instructions after joining the Discord server. |
+| Staff roles on the website | Yes. | Mention @db0 on the discord staff channel with your profile URL |
+| GitHub | Yes. | Create an account on GitHub: https://github.com/join |
+| Tweetdeck | If your roles include **[Community Manager]** or **[Users Support/Social Media Team]** (for Twitter only) | Mention @db0 on the discord staff channel with your Twitter @, then the first time you get access to it, follow this guide to configure your columns: [[Community manager]]. |
+| Disqus administration | If your role includes **[Decisive moderator]** | Mention @db0 on the discord staff channel with your profile URL |
+| Receive private messages and emails | If your roles include **[Users Support/Social Media Team]** | Mention @db0 on the discord staff channel and specify which platform depending on your exact role: <ul><li>Reddit private messages (one per team)</li><li>Facebook private messages (one per team, must be 18+ for open messages)</li><li>Emails</li></ul> | 
+| Google+ group where we share assets and resources for staff ([Link to the group](https://plus.google.com/communities/118285892680258114918?sqinv=bUtZVFhDQ3BxNWlESTRQUEMwdFdjQTJ2UGc5czd3)) | If you're staff for **[Bandori Party]** | Mention @violetR with your Google email address. |
+
+You're now ready to staff 🚀
+
+# Who is in charge?
+
+- **You**.
+    - We don't have a hierarchy in our staff team. This means if you joined the staff team, you have as much power than all the other staff members. Your opinions and choices matter just as much as the others.
+    - This also means that you have the same **responsibility to maintain the site and make it grow**, and that if you want all this to work, you'll have to **take initiatives** and not wait for others to tell you what to do!
+    - Don't feel pressured though: this is a very safe and open environment, where everybody can express their ideas and opinions openly.
+
+- **Website manager**
+    - 1 main manager per website who will be the decision maker in case of conflicts that can't be resolved via votes
+
+- **Team coordinator**
+    - 1 team coordinator per website who ensures that the staff team is only composed of active members, keep track of members who are taking a break, regularly check with members if they're still interested, and help members retire if they want to.
+
+- **Circles manager**
+    - [db0](http://db0.company/) originally started School Idol Tomodachi and now helps start new similar websites.
+    - Not in the management team. The staff team choices regarding their websites are more important than hers!
+    - But:
+        - Maintains the **technical** part of the website: administrate the server, fix bugs, add new features, update the websites, update the websites with translations
+        - Maintains the websites **financially** *(RIP wallet lol)*: manage donations, manage donation badges, pay for the servers fees, make and send most physical rewards for donators or repay for shipping fees
+        - Maintains permissions and access (see [Getting started](#getting-started))
+        - Contact: DM [@db0company](https://twitter.com/db0company) (only for the things listed here, for anything else please use the Discord staff channels)
