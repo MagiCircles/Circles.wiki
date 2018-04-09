@@ -6,6 +6,8 @@ To see the list of current staff members for each role, check the [about page](/
 
 This is the latest updated list of roles:
 
+![](https://i.imgur.com/dmUGFFc.png)
+
 ### ★ Manager ★
 
 The leader of our staff team is here to make sure that the website is doing well! They make sure we all get things done together and the website keeps getting new users everyday.
@@ -23,6 +25,8 @@ The leader of our staff team is here to make sure that the website is doing well
 - have been acting as a leader
 - have been starting and leading initiatives in the team
 
+
+![](https://i.imgur.com/MiaQGVQ.png)
 
 ### ★ Finance manager ★
 
@@ -101,6 +105,8 @@ We got you covered with all the game news on Twitter! Thanks to our active team,
 
 **↠ [[Community managers guide]]**
 
+
+![](https://i.imgur.com/fxjlKpb.png)
 
 ### ★ External communication ★
 
