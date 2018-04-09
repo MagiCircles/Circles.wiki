@@ -10,6 +10,19 @@ This is the latest updated list of roles:
 
 The leader of our staff team is here to make sure that the website is doing well! They make sure we all get things done together and the website keeps getting new users everyday.
 
+###### • Responsibilities
+
+- know everybody's job in the staff team,
+- follow what we are doing,
+- coordinate special events,
+- make sure everybody is happy and doing well
+
+###### • This could be a good fit if you:
+
+- have been in the team for a long time
+- have been acting as a leader
+- have been starting and leading initiatives in the team
+
 
 ### ★ Finance manager ★
 
@@ -19,6 +32,17 @@ The finances manager keeps track of our monthly spending and donations, makes su
 ### ★ Team manager ★
 
 Knows all the team members and discuss with them on a regular basis to make sure they are all active.
+
+###### • Responsibilities
+
+- know everybody's job in the staff team,
+- keep in touch with all the staff members weekly,
+- help with lots of different things
+
+###### • This could be a good fit if you:
+
+- have a very friendly, communicative profile: you like getting to know people and being close to them
+- like being well organized, enjoy regular plannings
 
 **↠ [[Team managers guide]]**
 
@@ -31,7 +55,7 @@ We gather all the game data in one convenient place for you~ Some of our team me
 
 This position checks all the song information for inaccuracy, can find BPM of songs, and are willing to either be able to mine the note count or play the song within a few hours of its release and provide accurate note count.
 
-This could be a good fit if you: 
+###### • This could be a good fit if you: 
 
 - Like to play songs
 - Are musically-inclined
@@ -41,7 +65,7 @@ This could be a good fit if you:
 
 These positions are probably the most difficult. You are required to update the community information for events, gacha, card/song availability, and so on related to your particular server (JP/TW/EN/KR). The main staff will be available to lean on if you have questions and so on, however you must be invested and self-motivated to keep the stream of updates constant.
 
-This could be a good fit if you: 
+###### • This could be a good fit if you: 
 
 - Are extremely interested in BanG Dream!
 - Speak/Write in the server’s language
@@ -61,12 +85,30 @@ We got you covered with all the game news on the website! Thanks to our active t
 
 We got you covered with all the game news on Twitter! Thanks to our active team, you know that by following us on Twitter, you'll never miss anything!
 
+###### • Responsibilities
+
+- follow the game,
+- tweet/post about game news,
+- tweet/post about the website
+- 3 to 10 tweets/posts per day
+
+###### • This could be a good fit if you: 
+
+- Are online all the time
+- Are extremely interested in the game and license
+- Want to promote positive interaction within our community
+
+
 **↠ [[Community managers guide]]**
 
 
 ### ★ External communication ★
 
 We're very active on other social media, such as Facebook, reddit and various forums! Our team will take the time to inform the other community about our website news and hopefully get more users from there, as well as valuable feedback to improve the website!
+
+###### • Responsibilities
+
+- post on reddit/facebook/forums about game news with links to the website
 
 **↠ [[External communication guide]]**
 
@@ -77,7 +119,13 @@ Need help with our website or the game? Our support team is here to help you and
 
 This position helps run all avenues of contact. You may be required to interact with random users, or even people you may not particularly like and answer their questions about the site or the game. Patience is key with this role. Scheduling tweets, keeping up with the game and other news is a given.
 
-This could be a good fit if you: 
+###### • Responsabilities
+
+- reply to messages on Twitter/Facebook/Reddit/Email/etc:
+ - questions about the game,
+ - questions about the website,
+
+###### • This could be a good fit if you: 
 
 - Have been a moderator before of a community site/forum
 - Are resourceful and can find information quickly & accurately
@@ -94,9 +142,13 @@ This could be a good fit if you:
 
 We want all of our users of all ages to have a pleasant a safe stay in our website. That's why our team of moderators use the website everyday and report anything that might be inappropriate or invalid!
 
-Primarily, your goal is to make sure the community posts are up-to standard as outlined in our Activity ToS. You are tasked with skimming user posts daily, removing offending posts and sending out applicable warnings to offenders.
+Primarily, your goal is to make sure the community posts are up-to standard as outlined in our Activity ToS. You are tasked with skimming user posts daily, reporting offending posts.
 
-This could be a good fit if you: 
+###### • Responsabilities
+
+- use the website everyday and report anything inappropriate or invalid
+
+###### • This could be a good fit if you: 
 
 - Are online consistently
 - Want to help out, but don’t know what to do
@@ -105,9 +157,13 @@ This could be a good fit if you:
 
 When something gets reported, our team of decisive moderators will make a decision on whether or not it should be edited or deleted. This 2-steps system ensures that our team makes fair decisions!
 
- You have to make decisions precisely and without any bias. You also check account details for falsified information or a member’s verification.
+You have to make decisions precisely and without any bias. You also check account details for falsified information or a member’s verification. You're then sending out applicable warnings to offenders. 
 
-This could be a good fit if you: 
+###### • Responsabilities
+
+- go through reported things and edit or delete
+
+###### • This could be a good fit if you: 
 
 - Have been a moderator before of a community site/forum
 - Can understand rules and their application
@@ -123,7 +179,11 @@ We keep the community active and happy by organizing fun stuff: contests, giveaw
 
 Host & create special contests/events and engagement. This is technically a sub-role for all community roles (except translation), as it’s the staff team’s responsibility to keep our community active and engaged.
 
-This could be a good fit if you: 
+###### • Responsabilities
+
+- organize contests, giveaways, games, etc
+
+###### • This could be a good fit if you: 
 
 - Are extremely interested in BanG Dream!
 - Want to promote positive interaction within our community
