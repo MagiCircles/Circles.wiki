@@ -33,6 +33,8 @@ The leader of our staff team is here to make sure that the website is doing well
 The finances manager keeps track of our monthly spending and donations, makes sure donators get their rewards, and we have enough funds every month to cover the server and other expenses.
 
 
+![](https://i.imgur.com/iLwy7zA.png)
+
 ### ★ Team manager ★
 
 Knows all the team members and discuss with them on a regular basis to make sure they are all active.
@@ -50,6 +52,8 @@ Knows all the team members and discuss with them on a regular basis to make sure
 
 **↠ [[Team managers guide]]**
 
+
+![](https://i.imgur.com/DdI23cr.png)
 
 ### ★ Database maintainer ★
 
@@ -78,6 +82,8 @@ These positions are probably the most difficult. You are required to update the 
 
 **↠ [[Database maintainers guide]]**
 
+
+![](https://i.imgur.com/AGGXnKp.png)
 
 ### ★ Community manager ★
 
@@ -139,8 +145,13 @@ This position helps run all avenues of contact. You may be required to interact 
 - Use other social media on a daily basis
 - Understand analytics
 
+
+![](https://i.imgur.com/IM9R57R.png)
+
 **↠ [[Support guide]]**
 
+
+![](https://i.imgur.com/NqGKbnx.png)
 
 ### ★ Moderator ★
 
@@ -179,6 +190,8 @@ You have to make decisions precisely and without any bias. You also check accoun
 **↠ [[Moderators guide]]**
 
 
+![](https://i.imgur.com/WSGzpqe.png)
+
 ### ★ Community entertainer ★
 
 We keep the community active and happy by organizing fun stuff: contests, giveaways, games, etc. We're open to feedback and ideas!
@@ -198,6 +211,8 @@ Host & create special contests/events and engagement. This is technically a sub-
 **↠ [[Community entertainers guide]]**
 
 
+![](https://i.imgur.com/5Lwsg8a.png)
+
 ### ★ System administrator ★
 
 Our system administrators take care of the infrastructure of our websites, including maintaining the servers, deploying new versions, ensuring that we scale according to traffic and under budget, and overall infrastructure monitoring.
@@ -211,6 +226,7 @@ Our system administrators take care of the infrastructure of our websites, inclu
 
 Contributors roles alone do not make you part of the staff teams, but part of the contributors team.
 
+![](https://i.imgur.com/q3AnVbu.png)
 
 ### ★ Translator ★
 
@@ -227,6 +243,8 @@ This could be a good fit if you:
 **↠ [[Translators guide]]**
 
 
+![](https://i.imgur.com/ckvDJcj.png)
+
 ### ★ Graphic designer ★
 
 Our graphic designers help with banners, flyers, or any other graphic edit we need to communicate about the website or organize special events.
@@ -234,12 +252,16 @@ Our graphic designers help with banners, flyers, or any other graphic edit we ne
 **↠ [[Graphic designers guide|Join the graphic design team]]**
 
 
+![](https://i.imgur.com/zheogx7.png)
+
 ### ★ Artist ★
 
 Our artists help with illustrations and drawings we need to communicate about the website or organize special events.
 
 **↠ [[Artists guide|Join the graphic design team]]**
 
+
+![](https://i.imgur.com/VWKN3Tc.png)
 
 ### ★ Developer ★
 
