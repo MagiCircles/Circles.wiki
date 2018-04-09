@@ -1,3 +1,5 @@
+![](https://i.imgur.com/0yUTDM6.png)
+
 # Staff
 
 Our staff teams for all Circles websites are divided by roles. Staff members can have one or multiple roles.
@@ -219,6 +221,8 @@ Our system administrators take care of the infrastructure of our websites, inclu
 
 ***
 
+![](https://i.imgur.com/g7In4w7.png)
+
 # Contributors
 
 ℹ️ We also work with contributors who are not part of the staff teams. Contributors are shared roles for all our websites.
@@ -267,6 +271,8 @@ Our artists help with illustrations and drawings we need to communicate about th
 Developers contribute to the website by adding new features or fixing bugs, and overall maintaining the website.
 
 **↠ [[Developers guide]]**
+
+![](https://i.imgur.com/TTMlBH8.png)
 
 ### ★ Donator ★
 
