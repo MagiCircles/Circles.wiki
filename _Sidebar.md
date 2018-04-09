@@ -20,19 +20,21 @@
 
 - [[What is Circles?|Home]]
 
+↳ Contributors
+
 - [[Join the graphic design team]]
 - [[Join the translators team|Translators guide]]
 - [[Join the developers team|Developers guide]]
 - [Join the donators team](https://patreon.com/db0company)
+
+↳ Staff
+
 - [[Join the staff team]]
 - [[Start your own website]]
 
 # Staff & Contributors
 
 - [[Getting started as a new staff|Staff guide]]
-- [[Community manager guide|Community manager]]
-- [[Translate the website|Translators guide]]
-- [[Planning]]
 
 # Developers
 
