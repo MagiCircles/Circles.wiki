@@ -6,8 +6,6 @@
 
 ★ [[Full list of staff roles|Roles]]
 
-↳ [[Team managers guide]]
-
 ↳ [[Database maintainers guide]]
 
 ↳ [[Community managers guide]]
@@ -19,6 +17,10 @@
 ↳ [[Moderators guide]]
 
 ↳ [[Community entertainers guide]]
+
+↳ [[Managers guide]]
+
+↳ [[Team managers guide]]
 
 
 
