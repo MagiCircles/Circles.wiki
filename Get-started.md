@@ -27,6 +27,13 @@ Welcome to the staff team! You're now part of an incredible adventure of managin
 
 You're now ready to staff 🚀
 
+### Being part of our private Discord server
+
+All the staff members are in the conversation. Keep it active and lively :)
+
+<ul><li>Notify the rest of the team of things you do (see below)</li><li>Ask questions here</li><li>Share ideas, suggestions</li><li>Get assigned to things / ask to be assigned to things</li><li>Vote for things when the staff team can't decide on something</li></ul>
+
+
 # Who is in charge?
 
 - **You**.
