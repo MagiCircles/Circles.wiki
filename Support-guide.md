@@ -1,5 +1,19 @@
 ## [Users Support/Social Media Team]
 
+### ✅ Keep track of bug reports and suggestions
+
+On GitHub:
+
+- [Create issues and add comments on issues on the bug tracker](#if-it-s-a-bug-report)
+- [Add pages or edit pages on the wiki](#if-it-s-a-question-on-how-to-use-the-website)
+ 
+Bug trackers (where you can see all the issues):
+
+- [School Idol Tomodachi bug tracker](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/projects/)
+- [Cinderella Producers bug tracker](https://github.com/SchoolIdolTomodachi/CinderellaProducers/projects/)
+- [Stardust Run bug tracker](https://github.com/SchoolIdolTomodachi/StardustRun/projects/)
+- [Bandori Party bug tracker](https://github.com/SchoolIdolTomodachi/frgl/projects/)
+
 ### ✅ Moderate + Interact with users
 
 Users have lots of ways to interact with us so we want to make sure that we read everything: to reply to their questions and comments, help them, just interact with them or moderate any inappropriate content (when we can).
