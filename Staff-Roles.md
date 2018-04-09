@@ -1,6 +1,6 @@
-Our staff teams for all Circles websites are divided by roles. Staff members can have one or multiple roles.
+# Staff
 
-ℹ️ We also work with contributors who are not part of the staff teams. See the side bar for details about translators, graphic designers, artists, developers and donators.
+Our staff teams for all Circles websites are divided by roles. Staff members can have one or multiple roles.
 
 To see the list of current staff members for each role, check the [about page](/about/#staff).
 
@@ -19,6 +19,8 @@ The finances manager keeps track of our monthly spending and donations, makes su
 ### ★ Team manager ★
 
 Knows all the team members and discuss with them on a regular basis to make sure they are all active.
+
+**↠ [[Team managers guide]]**
 
 
 ### ★ Database maintainer ★
@@ -46,6 +48,8 @@ This could be a good fit if you:
 - Are able to keep up with that server’s events, gacha dates
 - Actively play said server
 
+**↠ [[Database maintainers guide]]**
+
 
 ### ★ Community manager ★
 
@@ -57,10 +61,14 @@ We got you covered with all the game news on the website! Thanks to our active t
 
 We got you covered with all the game news on Twitter! Thanks to our active team, you know that by following us on Twitter, you'll never miss anything!
 
+**↠ [[Community managers guide]]**
+
 
 ### ★ External communication ★
 
 We're very active on other social media, such as Facebook, reddit and various forums! Our team will take the time to inform the other community about our website news and hopefully get more users from there, as well as valuable feedback to improve the website!
+
+**↠ [[External communication guide]]**
 
 
 ### ★ Support ★ *(Also known as Social Media Assistant)*
@@ -76,6 +84,8 @@ This could be a good fit if you:
 - Use twitter on a daily basis
 - Use other social media on a daily basis
 - Understand analytics
+
+**↠ [[Support guide]]**
 
 
 ### ★ Moderator ★
@@ -104,6 +114,8 @@ This could be a good fit if you:
 - Have common sense
 - Consider yourself to be fair, understanding, and a good communicator
 
+**↠ [[Moderators guide]]**
+
 
 ### ★ Community entertainer ★
 
@@ -117,8 +129,24 @@ This could be a good fit if you:
 - Want to promote positive interaction within our community
 - Want our members to have fun!
 
+**↠ [[Community entertainers guide]]**
 
-### * ★ Translator ★
+
+### ★ System administrator ★
+
+Our system administrators take care of the infrastructure of our websites, including maintaining the servers, deploying new versions, ensuring that we scale according to traffic and under budget, and overall infrastructure monitoring.
+
+
+***
+
+# Contributors
+
+ℹ️ We also work with contributors who are not part of the staff teams. Contributors are shared roles for all our websites.
+
+Contributors roles alone do not make you part of the staff teams, but part of the contributors team.
+
+
+### ★ Translator ★
 
 Many people can't understand English very well, so by doing so our amazing translators work hard to translate our websites in many languages. By doing so they're helping hundreds of people access the information we provide easily and comfortably.
 
@@ -130,29 +158,34 @@ This could be a good fit if you:
 - Speak/Write Japanese at at least an N4 Rating (N3 Preferred)
 - Online consistently when Events/News come up (8PM-1AM EST)
 
+**↠ [[Translators guide]]**
 
-### * ★ Graphic designer ★
+
+### ★ Graphic designer ★
 
 Our graphic designers help with banners, flyers, or any other graphic edit we need to communicate about the website or organize special events.
 
+**↠ [[Graphic designers guide|Join the graphic design team]]**
 
-### * ★ Artist ★
+
+### ★ Artist ★
 
 Our artists help with illustrations and drawings we need to communicate about the website or organize special events.
 
+**↠ [[Artists guide|Join the graphic design team]]**
 
-### * ★ Developer ★
+
+### ★ Developer ★
 
 Developers contribute to the website by adding new features or fixing bugs, and overall maintaining the website.
 
+**↠ [[Developers guide]]**
 
-### ★ System administrator ★ (RESERVED POSITION: db0)
+### ★ Donator ★
 
-Our system administrators take care of the infrasturcture of our websites, including maintaining the servers, deploying new versions, ensuring that we scale according to traffic and under budget, and overall instrastructure monitoring.
+Our donators give us some of their hard earned cash to help pay for the monthly server fees. They are the reason why our websites can be free for all users!
 
-
-
-* Roles with * alone do not make you part of the "Staff" team, but part of the "Contributors" team.
+**↠ [Donators guide](https://patreon.com/db0company)**
 
 
 # Staff tasks per role
