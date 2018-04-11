@@ -46,8 +46,8 @@ All the staff members are in the conversation. Keep it active and lively :)
 - **Website manager**
     - 1 main manager per website who will be the decision maker in case of conflicts that can't be resolved via votes
 
-- **Team coordinator**
-    - 1 team coordinator per website who ensures that the staff team is only composed of active members, keep track of members who are taking a break, regularly check with members if they're still interested, and help members retire if they want to.
+- **Team manager**
+    - 1 team manager per website who ensures that the staff team is only composed of active members, keep track of members who are taking a break, regularly check with members if they're still interested, and help members retire if they want to. They are also in charge of assigning and revoking most permissions.
 
 - **Circles manager**
     - [db0](http://db0.company/) originally started School Idol Tomodachi and now helps start new similar websites.
