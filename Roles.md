@@ -290,9 +290,20 @@ Our donators give us some of their hard earned cash to help pay for the monthly 
 **↠ [Donators guide](https://patreon.com/db0company)**
 
 
+![](https://i.imgur.com/PMHU0wA.png)
 
+### Discord moderator
 
+Help make the server more organized and clean it up, but also make it more fun!
 
+###### • Responsabilities
 
+- Keep the channels SFW, respectful, nice and positive
+- Regularly cleanup the server from intruders (non staff / non contributors)
+- Create channels, emotes, bots
+- Come up with rules and make sure they're applied
 
+###### • This could be a good fit if you: 
 
+- have experience with Discord management
+- have some time on your hands, enjoy lurking
