@@ -240,7 +240,7 @@ Contributors roles alone do not make you part of the staff teams, but part of th
 
 ![](https://i.imgur.com/q3AnVbu.png)
 
-### ★ Translator ★
+### ★ Circles Translator ★
 
 Many people can't understand English very well, so by doing so our amazing translators work hard to translate our websites in many languages. By doing so they're helping hundreds of people access the information we provide easily and comfortably.
 
@@ -257,7 +257,7 @@ This could be a good fit if you:
 
 ![](https://i.imgur.com/ckvDJcj.png)
 
-### ★ Graphic designer ★
+### ★ Circles Graphic designer ★
 
 Our graphic designers help with banners, flyers, or any other graphic edit we need to communicate about the website or organize special events.
 
@@ -266,7 +266,7 @@ Our graphic designers help with banners, flyers, or any other graphic edit we ne
 
 ![](https://i.imgur.com/zheogx7.png)
 
-### ★ Artist ★
+### ★ Circles Artist ★
 
 Our artists help with illustrations and drawings we need to communicate about the website or organize special events.
 
@@ -275,7 +275,7 @@ Our artists help with illustrations and drawings we need to communicate about th
 
 ![](https://i.imgur.com/VWKN3Tc.png)
 
-### ★ Developer ★
+### ★ Circles Developer ★
 
 Developers contribute to the website by adding new features or fixing bugs, and overall maintaining the website.
 
@@ -283,7 +283,7 @@ Developers contribute to the website by adding new features or fixing bugs, and 
 
 ![](https://i.imgur.com/TTMlBH8.png)
 
-### ★ Donator ★
+### ★ Circles Donator ★
 
 Our donators give us some of their hard earned cash to help pay for the monthly server fees. They are the reason why our websites can be free for all users!
 
@@ -292,7 +292,7 @@ Our donators give us some of their hard earned cash to help pay for the monthly 
 
 ![](https://i.imgur.com/PMHU0wA.png)
 
-### Discord moderator
+### ★ Circles Discord moderator ★
 
 Help make the server more organized and clean it up, but also make it more fun!
 
