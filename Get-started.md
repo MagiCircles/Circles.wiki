@@ -52,8 +52,4 @@ All the staff members are in the conversation. Keep it active and lively :)
 - **Circles manager**
     - [db0](http://db0.company/) originally started School Idol Tomodachi and now helps start new similar websites.
     - Not in the management team. The staff team choices regarding their websites are more important than hers!
-    - But:
-        - Maintains the **technical** part of the website: administrate the server, fix bugs, add new features, update the websites, update the websites with translations
-        - Maintains the websites **financially** *(RIP wallet lol)*: manage donations, manage donation badges, pay for the servers fees, make and send most physical rewards for donators or repay for shipping fees
-        - Maintains permissions and access (see [Getting started](#getting-started))
-        - Contact: DM [@db0company](https://twitter.com/db0company) (only for the things listed here, for anything else please use the Discord staff channels)
+    - Supervise and helps the creation and growth of all the websites.
