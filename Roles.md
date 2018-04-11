@@ -307,3 +307,5 @@ Help make the server more organized and clean it up, but also make it more fun!
 
 - have experience with Discord management
 - have some time on your hands, enjoy lurking
+
+**↠ [Discord moderators guide](https://patreon.com/db0company)**
