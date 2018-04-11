@@ -20,6 +20,7 @@ They're also the decision maker in case of conflicts that can't be resolved via 
 |-|-|
 | <ul><li>know everybody's job in the staff team,</li><li>follow what we are doing,</li><li>coordinate special events,</li><li>make sure everybody is happy and doing well</li></ul> | <ul><li>have been in the team for a long time</li><li>have been acting as a leader</li><li>have been starting and leading initiatives in the team</li></ul> |
 
+**↠ [[Managers guide]]**
 
 ![](https://i.imgur.com/L4pgasL.png)
 
@@ -27,6 +28,7 @@ They're also the decision maker in case of conflicts that can't be resolved via 
 
 Supervises and helps the creation and growth of all the websites. Advises but generally doesn't interfere with the managers' decisions.
 
+**↠ [[Circles managers guide]]**
 
 
 ![](https://i.imgur.com/MiaQGVQ.png)
@@ -35,6 +37,7 @@ Supervises and helps the creation and growth of all the websites. Advises but ge
 
 The finances manager keeps track of our monthly spending and donations, makes sure donators get their rewards, and we have enough funds every month to cover the server and other expenses.
 
+**↠ [[Finance managers guide]]**
 
 ![](https://i.imgur.com/iLwy7zA.png)
 
@@ -223,6 +226,7 @@ Host & create special contests/events and engagement. This is technically a sub-
 
 Our system administrators take care of the infrastructure of our websites, including maintaining the servers, deploying new versions, ensuring that we scale according to traffic and under budget, and overall infrastructure monitoring.
 
+**↠ [[System administrator guide]]**
 
 ***
 
