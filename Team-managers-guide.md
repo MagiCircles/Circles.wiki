@@ -21,7 +21,7 @@
 - check for new applications
 - discuss with the team
 - make a decision and confirm with the manager
-- when a new member gets accepted, grant permissions (see [Get started])
+- when a new member gets accepted, grant permissions (see [[Get started]])
 
 ### ✅ Yearly cleanup
 
@@ -33,7 +33,7 @@
     - Send a Twitter DM with a link to the form
     - Send an email with a link to the form
 - after a set deadline, send another message to all the members that didn't reply
-- after another set deadline, manually revoke all permissions (see list in [Get started]) (⚠️ important!)
+- after another set deadline, manually revoke all permissions (see list in [[Get started]]) (⚠️ important!)
 
 
 TBD
