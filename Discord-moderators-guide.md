@@ -22,4 +22,4 @@
 
 - create channels
 - create emotes
-- organize events
+- organize events for the server's members
