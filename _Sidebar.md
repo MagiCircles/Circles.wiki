@@ -8,6 +8,8 @@
 ### Your game accounts
 
 - [[How to change the art cover of my account on my profile?|Account art cover]]
+- [[How to add multiple accounts?|Multiple accounts]]
+- [[How to change the order of my accounts of my profile?|Account ordering]]
 
 ### Other
 
