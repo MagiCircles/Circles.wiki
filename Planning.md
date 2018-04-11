@@ -42,6 +42,8 @@ Planned milestones:
 - [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
 - [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
 
+/
+
 - 2: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
 - 3: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
 - 🗓 4: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4): [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
@@ -79,6 +81,8 @@ Planned milestones:
 | 28 | 29 | 30 | 31 |
 
 - [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
+
+/
 
 - **1**: [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
 - **2**: [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
