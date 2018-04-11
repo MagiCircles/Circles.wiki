@@ -1,3 +1,5 @@
+![](https://i.imgur.com/iLwy7zA.png)
+
 > Knows all the team members and discuss with them on a regular basis to make sure they are all active. 
 
 ### ✅ Keep the team happy and active!
