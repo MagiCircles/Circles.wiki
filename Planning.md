@@ -34,29 +34,37 @@
 | 23| 24| 25| 26| 27 [🗓](https://github.com/MagiCircles/BanGDream/milestone/5) | 28 | 29 |
 | 30 |
 
+Planned milestones:
+- [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
+- [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Hide tags
+- [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Ban users
+- [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Deletable tags
+- [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
+- [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
+
 - 2: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
 - 3: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4)
 - 🗓 4: [🎸 Translations & Versions](https://github.com/MagiCircles/BanGDream/milestone/4): [Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
 - 5: Migration of 🎸, ⭐ and ⏱ to a single, bigger instance
-- 6:  ⃝ Financial update + [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
+- 6:  [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
 - 7-8: /
-- 9: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
-- 10: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
-- 11: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Feed
-- 12: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Hide tags
-- 13: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Hide tags
+- 9: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
+- 10: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
+- 11: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles - launch
+- 12: 
+- 13: 
 - 14-15: /
-- 16: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Ban users
-- 17: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Ban users
-- 18: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Deletable tags
-- 19: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Polishing before launch
-- 🚀 20: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Polishing before launch + launch 
+- 16: Financial update
+- 17: 
+- 18: 
+- 19: 
+- 🚀 20: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4)
 - 21-22: /
-- 23: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
-- 24: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
-- 25: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
-- 26: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
-- 🗓 27: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)
+- 23: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)?
+- 24: 
+- 25: 
+- 26: 
+- 🗓 27: 
 - 28-29: /
 - 30: 
 
@@ -69,6 +77,8 @@
 | 14 | 15 | 16 | 17 | 18 🗓 | 19 | 20 |
 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 | 28 | 29 | 30 | 31 |
+
+- [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
 
 - **1**: [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
 - **2**: [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
@@ -107,6 +117,9 @@
 | 11 | 12 | 13 | 14 | 15 🚀 | 16 | 17 |
 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
 | 25 | 26 | 27 | 28 | 29 | 30 |
+
+- Images auto update cronjobs?
+- API enhancements?
 
 - **1**: [✨ Single pages migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/7)
 - **2-3**: /
