@@ -14,18 +14,19 @@ This is the latest updated list of roles:
 
 The leader of our staff team is here to make sure that the website is doing well! They make sure we all get things done together and the website keeps getting new users everyday.
 
-###### • Responsibilities
+They're also the decision maker in case of conflicts that can't be resolved via votes.
 
-- know everybody's job in the staff team,
-- follow what we are doing,
-- coordinate special events,
-- make sure everybody is happy and doing well
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>know everybody's job in the staff team,</li><li>follow what we are doing,</li><li>coordinate special events,</li><li>make sure everybody is happy and doing well</li></ul> | <ul><li>have been in the team for a long time</li><li>have been acting as a leader</li><li>have been starting and leading initiatives in the team</li></ul> |
 
-###### • This could be a good fit if you:
 
-- have been in the team for a long time
-- have been acting as a leader
-- have been starting and leading initiatives in the team
+![](https://i.imgur.com/L4pgasL.png)
+
+### ★ Circles manager ★
+
+Supervises and helps the creation and growth of all the websites. Advises but generally doesn't interfere with the managers' decisions.
+
 
 
 ![](https://i.imgur.com/MiaQGVQ.png)
@@ -40,6 +41,10 @@ The finances manager keeps track of our monthly spending and donations, makes su
 ### ★ Team manager ★
 
 Knows all the team members and discuss with them on a regular basis to make sure they are all active.
+
+Ensures that the staff team is only composed of active members, keep track of members who are taking a break, regularly check with members if they're still interested, and help members retire if they want to.
+
+They are also in charge of assigning and revoking most permissions.
 
 ###### • Responsibilities
 
