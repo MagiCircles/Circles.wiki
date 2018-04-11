@@ -13,8 +13,7 @@ Welcome to the staff team! You're now part of an incredible adventure of managin
 1. The admins will add you to the private staff channels for the website of your choice and welcome you.
 1. Once you get your access, introduce yourself in #introductions. The team(s) will be very happy to have you on board ^_^
 1. Meet the team you're joining: [About page](/about/).
-1. Familiarize yourself with your roles: [[Roles]]
-1. Read the full guides for your roles: [[Roles]]
+1. Familiarize yourself with your roles: [[Roles]] ⚠️ Read the full guide(s) for your role(s)! ⚠️ 
 1. Ask for permissions to use our tools:
 
 | Name | Do you need it? | How to get access? |
