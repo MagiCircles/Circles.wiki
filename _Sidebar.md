@@ -36,5 +36,5 @@
 
 # Staff & Contributors
 
-- [[Full list of roles|Roles]]
 - [[Get started]]
+- [[Full list of roles|Roles]]
