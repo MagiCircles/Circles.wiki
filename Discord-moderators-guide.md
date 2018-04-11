@@ -17,3 +17,9 @@
 ### ✅ Revoke roles
 
 - If a team manager asks you to revoke roles for a user!
+
+### ✅ Make the server lively
+
+- create channels
+- create emotes
+- organize events
