@@ -34,22 +34,3 @@ You're now ready to staff 🚀
 All the staff members are in the conversation. Keep it active and lively :)
 
 <ul><li>Notify the rest of the team of things you do (see below)</li><li>Ask questions here</li><li>Share ideas, suggestions</li><li>Get assigned to things / ask to be assigned to things</li><li>Vote for things when the staff team can't decide on something</li></ul>
-
-
-# Who is in charge?
-
-- **You**.
-    - We don't have a hierarchy in our staff team. This means if you joined the staff team, you have as much power than all the other staff members. Your opinions and choices matter just as much as the others.
-    - This also means that you have the same **responsibility to maintain the site and make it grow**, and that if you want all this to work, you'll have to **take initiatives** and not wait for others to tell you what to do!
-    - Don't feel pressured though: this is a very safe and open environment, where everybody can express their ideas and opinions openly.
-
-- **Website manager**
-    - 1 main manager per website who will be the decision maker in case of conflicts that can't be resolved via votes
-
-- **Team manager**
-    - 1 team manager per website who ensures that the staff team is only composed of active members, keep track of members who are taking a break, regularly check with members if they're still interested, and help members retire if they want to. They are also in charge of assigning and revoking most permissions.
-
-- **Circles manager**
-    - [db0](http://db0.company/) originally started School Idol Tomodachi and now helps start new similar websites.
-    - Not in the management team. The staff team choices regarding their websites are more important than hers!
-    - Supervise and helps the creation and growth of all the websites.
