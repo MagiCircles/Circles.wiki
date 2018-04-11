@@ -305,6 +305,7 @@ Help make the server more organized and clean it up, but also make it more fun!
 
 ###### • This could be a good fit if you: 
 
+- have been a member of the Circles server for a while (as a staff or contributor)
 - have experience with Discord management
 - have some time on your hands, enjoy lurking
 
