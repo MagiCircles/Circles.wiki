@@ -9,6 +9,20 @@
 - follow what we are doing
 - make sure everybody is happy and doing well
 
+### ✅ Recruit members
+
+- identify needs for new staff members or contributors
+- work with the community managers to spread the word about the recruitment
+    - you can link to the list of [[Roles]]
+    - and the [recruitment form](https://goo.gl/forms/EDS5mAZ0eevGlpF82)
+
+### ✅ Discuss applications
+
+- check for new applications
+- discuss with the team
+- make a decision and confirm with the manager
+- when a new member gets accepted, grant permissions (see [Get started])
+
 ### ✅ Yearly cleanup
 
 - create a self-assessment form (see [template](https://docs.google.com/forms/d/1SJCFaraKtL70NUZXew8URiNenp1nGEyV1mNbpuyt5BA/edit) - ask for permissions to edit if needed)
