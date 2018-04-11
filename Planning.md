@@ -125,6 +125,8 @@ Planned milestones:
 - Images auto update cronjobs?
 - API enhancements?
 
+/
+
 - **1**: [✨ Single pages migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/7)
 - **2-3**: /
 - **4**: [✨ Single pages migrations](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/7)
