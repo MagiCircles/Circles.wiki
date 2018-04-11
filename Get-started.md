@@ -20,7 +20,7 @@ Welcome to the staff team! You're now part of an incredible adventure of managin
 | Name | Do you need it? | How to get access? |
 |-|-|-|
 | Private Discord channels | Yes. | Follow instructions after joining the Discord server. |
-| Staff roles on the website | Yes. | Mention the **[team manager]** on discord with your profile URL |
+| Staff roles on the website | Yes. | Mention the **[team manager]** on discord with your profile URL and your list of roles |
 | GitHub | Yes. | Create an account on GitHub: https://github.com/join and mention the **[team manager]** on discord with your GitHub username |
 | Tweetdeck | If your roles include **[Community manager]**, **[Community entertainer]** or **[Support]** (for Twitter only) | Mention the **[team manager]** on discord with your Twitter @, then the first time you get access to it, follow this guide to configure your columns: [[Community manager]]. |
 | Disqus administration | If your role includes **[Decisive moderator]** | Mention the **[team manager]** on discord with your disqus username |
