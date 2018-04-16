@@ -53,11 +53,11 @@ Planned milestones:
 - 9: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
 - 10: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
 - 11: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles - launch
-- 12: 
-- 13: 
+- 12: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
+- 13: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
 - 14-15: /
-- 16: Financial update
-- 17: 
+- 16: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles + Hide tags / Staff only tags
+- 17: Financial update
 - 18: 
 - 19: 
 - 🚀 20: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4)
