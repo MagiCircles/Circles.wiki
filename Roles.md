@@ -18,7 +18,7 @@ They're also the decision maker in case of conflicts that can't be resolved via 
 
 | Responsibilities | This could be a good fit if you: |
 |-|-|
-| <ul><li>know everybody's job in the staff team,</li><li>follow what we are doing,</li><li>coordinate special events,</li><li>make sure everybody is happy and doing well</li></ul> | <ul><li>have been in the team for a long time</li><li>have been acting as a leader</li><li>have been starting and leading initiatives in the team</li></ul> |
+| <ul><li>know everybody's job in the staff team</li><li>follow what we are doing</li><li>coordinate special events</li><li>make sure everybody is happy and doing well</li></ul> | <ul><li>have been in the team for a long time</li><li>have been acting as a leader</li><li>have been starting and leading initiatives in the team</li></ul> |
 
 **↠ [[Managers guide]]**
 
@@ -49,16 +49,10 @@ Ensures that the staff team is only composed of active members, keep track of me
 
 They are also in charge of assigning and revoking most permissions.
 
-###### • Responsibilities
 
-- know everybody's job in the staff team,
-- keep in touch with all the staff members weekly,
-- help with lots of different things
-
-###### • This could be a good fit if you:
-
-- have a very friendly, communicative profile: you like getting to know people and being close to them
-- like being well organized, enjoy regular plannings
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>know everybody's job in the staff team</li><li>keep in touch with all the staff members weekly</li><li>help with lots of different things</li></ul>|<ul><li>have a very friendly, communicative profile: you like getting to know people and being close to them</li><li></li>like being well organized, enjoy regular plannings</ul>|
 
 **↠ [[Team managers guide]]**
 
@@ -105,19 +99,9 @@ We got you covered with all the game news on the website! Thanks to our active t
 
 We got you covered with all the game news on Twitter! Thanks to our active team, you know that by following us on Twitter, you'll never miss anything!
 
-###### • Responsibilities
-
-- follow the game,
-- tweet/post about game news,
-- tweet/post about the website
-- 3 to 10 tweets/posts per day
-
-###### • This could be a good fit if you: 
-
-- Are online all the time
-- Are extremely interested in the game and license
-- Want to promote positive interaction within our community
-
+|Responsibilities|This could be a good fit if you:|
+|-|-|
+|<ul><li>follow the game</li><li>tweet/post about game news</li><li>tweet/post about the website</li><li>3 to 10 tweets/posts per day</li></ul>|<ul><li>Are online all the time</li><li>Are extremely interested in the game and license</li><li>Want to promote positive interaction within our community</li></ul>
 
 **↠ [[Community managers guide]]**
 
