@@ -49,13 +49,11 @@ Ensures that the staff team is only composed of active members, keep track of me
 
 They are also in charge of assigning and revoking most permissions.
 
-
 | Responsibilities | This could be a good fit if you: |
 |-|-|
 |<ul><li>know everybody's job in the staff team</li><li>keep in touch with all the staff members weekly</li><li>help with lots of different things</li></ul>|<ul><li>have a very friendly, communicative profile: you like getting to know people and being close to them</li><li></li>like being well organized, enjoy regular plannings</ul>|
 
 **↠ [[Team managers guide]]**
-
 
 ![](https://i.imgur.com/DdI23cr.png)
 
@@ -85,7 +83,6 @@ These positions are probably the most difficult. You are required to update the 
 - Actively play said server
 
 **↠ [[Database maintainers guide]]**
-
 
 ![](https://i.imgur.com/AGGXnKp.png)
 
@@ -127,11 +124,11 @@ Need help with our website or the game? Our support team is here to help you and
 
 This position helps run all avenues of contact. You may be required to interact with random users, or even people you may not particularly like and answer their questions about the site or the game. Patience is key with this role. Scheduling tweets, keeping up with the game and other news is a given.
 
-###### • Responsabilities
+###### • Responsibilities
 
 - reply to messages on Twitter/Facebook/Reddit/Email/etc:
- - questions about the game,
- - questions about the website,
+- questions about the game
+- questions about the website
 
 ###### • This could be a good fit if you: 
 
@@ -143,7 +140,6 @@ This position helps run all avenues of contact. You may be required to interact 
 
 **↠ [[Support guide]]**
 
-
 ![](https://i.imgur.com/NqGKbnx.png)
 
 ### ★ Moderator ★
@@ -154,7 +150,7 @@ We want all of our users of all ages to have a pleasant a safe stay in our websi
 
 Primarily, your goal is to make sure the community posts are up-to standard as outlined in our Activity ToS. You are tasked with skimming user posts daily, reporting offending posts.
 
-###### • Responsabilities
+###### • Responsibilities
 
 - use the website everyday and report anything inappropriate or invalid
 
@@ -165,13 +161,13 @@ Primarily, your goal is to make sure the community posts are up-to standard as o
 
 ↳ Decisive
 
-When something gets reported, our team of decisive moderators will make a decision on whether or not it should be edited or deleted. This 2-steps system ensures that our team makes fair decisions!
+When something gets reported, our team of decisive moderators will make a decision on whether or not it should be edited or deleted. This 2-steps system ensures that our team makes fair decisions! You have to make decisions precisely and without any bias. You also check account details for falsified information or a member’s verification. You're then sending out applicable warnings to offenders. 
 
-You have to make decisions precisely and without any bias. You also check account details for falsified information or a member’s verification. You're then sending out applicable warnings to offenders. 
-
-###### • Responsabilities
+###### • Responsibilities
 
 - go through reported things and edit or delete
+- discuss grey-area conflicts without bias
+- discern against favoritism & those who break rules
 
 ###### • This could be a good fit if you: 
 
@@ -187,11 +183,9 @@ You have to make decisions precisely and without any bias. You also check accoun
 
 ### ★ Community entertainer ★
 
-We keep the community active and happy by organizing fun stuff: contests, giveaways, games, etc. We're open to feedback and ideas!
+We keep the community active and happy by organizing fun stuff: contests, giveaways, games, etc. We're open to feedback and ideas! You will be expected to curate or host special contests/events to boost engagement. This is technically a sub-role for all community roles (except translation), as it’s the staff team’s responsibility to keep our community active and engaged.
 
-Host & create special contests/events and engagement. This is technically a sub-role for all community roles (except translation), as it’s the staff team’s responsibility to keep our community active and engaged.
-
-###### • Responsabilities
+###### • Responsibilities
 
 - organize contests, giveaways, games, etc
 
@@ -202,7 +196,6 @@ Host & create special contests/events and engagement. This is technically a sub-
 - Want our members to have fun!
 
 **↠ [[Community entertainers guide]]**
-
 
 ![](https://i.imgur.com/5Lwsg8a.png)
 
@@ -226,18 +219,15 @@ Contributors roles alone do not make you part of the staff teams, but part of th
 
 ### ★ Circles Translator ★
 
-Many people can't understand English very well, so by doing so our amazing translators work hard to translate our websites in many languages. By doing so they're helping hundreds of people access the information we provide easily and comfortably.
+Many people can't understand English very well, so we recruit amazing translators who work hard to translate our websites in many languages.They help hundreds of people access the information we provide easily and comfortably. You can expect to be asked to provide quick and accurate translations when members of our social media teams require so that they may post the news, cards, events, and stamp translations among other things. We do not require literal translations, and a localization approach is not frowned upon either.
 
-Probably the most self-explanatory position, they provide quick and accurate  translations when other staff need it to post the news, cards, events, and stamp translations among other things. We do not require literal translations, and a localization approach is not frowned upon either.
-
-This could be a good fit if you: 
+###### • This could be a good fit if you: 
 
 - Are extremely interested in BanG Dream!
 - Speak/Write Japanese at at least an N4 Rating (N3 Preferred)
 - Online consistently when Events/News come up (8PM-1AM EST)
 
 **↠ [[Translators guide]]**
-
 
 ![](https://i.imgur.com/ckvDJcj.png)
 
@@ -247,7 +237,6 @@ Our graphic designers help with banners, flyers, or any other graphic edit we ne
 
 **↠ [[Graphic designers guide|Join the graphic design team]]**
 
-
 ![](https://i.imgur.com/zheogx7.png)
 
 ### ★ Circles Artist ★
@@ -255,7 +244,6 @@ Our graphic designers help with banners, flyers, or any other graphic edit we ne
 Our artists help with illustrations and drawings we need to communicate about the website or organize special events.
 
 **↠ [[Artists guide|Join the graphic design team]]**
-
 
 ![](https://i.imgur.com/VWKN3Tc.png)
 
@@ -273,14 +261,13 @@ Our donators give us some of their hard earned cash to help pay for the monthly 
 
 **↠ [Donators guide](https://patreon.com/db0company)**
 
-
 ![](https://i.imgur.com/PMHU0wA.png)
 
 ### ★ Circles Discord moderator ★
 
 Help make the server more organized and clean it up, but also make it more fun!
 
-###### • Responsabilities
+###### • Responsibilities
 
 - Keep the channels SFW, respectful, nice and positive
 - Regularly cleanup the server from intruders (non staff / non contributors)
