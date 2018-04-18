@@ -1,18 +1,51 @@
 ![Database maintainer image](https://i.imgur.com/DdI23cr.png)
 
-> We gather all the game data in one convenient place for you~ Some of our team members extract the assets and data directly from the game, some enter missing info manually. We do our best to publish all the game data as soon as it gets published!
-
 As a database maintainer, it is your job to help add all of the game's data to your site. Rather it be through the API or by manually inputting the data, you are tasked with providing your site with new game data ASAP!
 
 However, to do this task, you must first know a few things.
 
-# WIP API Database Maintainers [@triangle and shinylyni]
-
-# WIP Manual Database Maintainer
-
 ### When do I add game data to the site?
 
 While there are always special exceptions, you usually add data to the site whenever you have access to it! Did the latest event banner just get posted? Go ahead and make a new event page for it! Did a dataminer just tell you all of the new song's note counts? Add them right away!
+
+# API Database Maintainers
+
+### How can I write to the API?
+
+To write to the API, your account needs to have the Database Maintainer (API) role, and
+you need to have an auth token for that account. You will need to speak to your [Team Manager](/help/Roles#-team-manager-) for the role, and the [System Administrator](/help/Roles#-system-administrator-) for the auth token.
+
+To authenticate, POST to /o/token/ with the following parameters:
+
+    {
+        "grant_type": "password",
+        "username": ...,
+        "password": ...,
+        "client_id": ...,
+        "client_secret": ...,
+    }
+
+the username and password fields are the same as your account's, meanwhile the client_id and client_secret will be a string generated for you by a System Administrator. If successful, you will get a JSON object back, from
+which you should save the access_token field.
+
+Then, send "Authorization: Bearer [YOUR ACCESS TOKEN]" as a HTTP header with subsequent
+requests.
+
+Congratulations! You can now start adding and modifying items on the site via the API!
+
+### Examples and references
+
+Each site is managed differently, requiring different things from their API Database Maintainers. Thus, we can't really go in depth about what things you are to post and manage specifically.
+
+Down below is a table with more specific info on being an API database maintainer for each site. We highly suggest you at least check out the links relative to your own site, but feel free to look at what the other sites require from your job. These extra perspectives will hopefully aid you later on as you conduct your work.
+
+|Website|Reference & Link|
+|-|-|
+|Bandori.Party|[Card Fields](https://gist.github.com/summertriangle-dev/2db42a3ae5d4a4b181fcd2d03530cd3d#card-fields)|
+|Bandori.Party|[Generating in-game icons](https://gist.github.com/summertriangle-dev/0fbb17c69ce9d08bd0b320a00f85f023)|
+|Bandori.Party|[Handling Leaks](https://gist.github.com/summertriangle-dev/2db42a3ae5d4a4b181fcd2d03530cd3d#handling-leaks)|
+
+# Manual Database Maintainer
 
 ### How do I add game data to the site?
 
@@ -36,25 +69,10 @@ If you need to update or add to an item's field instead, you can just click the 
 A form with all the item's current data will pop up, and you should be able to quickly add the necessary data from that form. When done, click the "Edit [Item]" button at the bottom of the form to save your changes, and voila, the info will be added to the item!
 
 
+***
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Old Guide VVV
+# Old Guide (Since this is still a WIP)
 
 ### ✅ Keep the database updated
 
