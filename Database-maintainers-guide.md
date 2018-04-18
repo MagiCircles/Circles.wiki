@@ -4,7 +4,7 @@
 
 As a database maintainer, it is your job to help add all of the game's data to your site. Rather it be through the API or by manually inputting the data, you are tasked with providing your site with new game data ASAP!
 
-However, to do this task, you must know how. Thus, here is what you need to do as a database maintainer.
+However, to do this task, you must first know a few things.
 
 # WIP API Database Maintainers [@triangle and shinylyni]
 
