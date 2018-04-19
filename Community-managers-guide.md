@@ -1,3 +1,43 @@
+![Community Manager header](https://i.imgur.com/fxjlKpb.png)
+
+As a community manager, it is your job to inform the public about all of the latest game and site news. Rather it be through site activities, Twitter, or some other social media platform, you are tasked with providing accurate and timely news to our community.
+
+However, to do this task, you must first know a few things.
+
+### When do I post news?
+
+While there are always special exceptions, you will usually announce news whenever you obtain it. When your game's official twitter account posts about the newest event or a Developer finishes a new feature for your site, you should post about it!
+
+# Website Community Managers
+
+WIP
+
+# Twitter Community Managers
+
+### How do I tweet from my website's twitter?
+
+WIP
+
+### General Tweet Guidelines
+
+WIP
+
+### Site-specific Guidelines
+
+Each site is managed differently, requiring different things from their Twitter Community Managers. Thus, we can't really go any more in-depth about what and how you are to post.
+
+Down below is a table with links to guidelines for each site. We highly suggest you at least check out the links relative to your own site, but feel free to look at what the other sites have your job do too. These extra perspectives will hopefully aid you later on as you conduct your work.
+
+|Site's Twitter|Guidelines & More|
+|-|-|
+|[@schoolidolu](https://twitter.com/schoolidolu)|[Community Manager](https://github.com/MagiCircles/SchoolIdolAPI/wiki/Community-Manager)|
+
+# External Community Managers
+
+WIP
+
+# Old Guide Down Below
+
 ## [Community manager]
 
 > We got you covered with all the game news on Twitter! Thanks to our active team, you know that by following us on Twitter, you'll never miss anything!
