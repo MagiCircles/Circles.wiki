@@ -65,22 +65,17 @@ We gather all the game data in one convenient place for you~ Some of our team me
 
 This position checks all the song information for inaccuracy, can find BPM of songs, and are willing to either be able to mine the note count or play the song within a few hours of its release and provide accurate note count.
 
-###### • This could be a good fit if you: 
-
-- Like to play songs
-- Are musically-inclined
-- Want to help out, but not sure how
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>play new songs upon release</li><li>gather statistics on the song, such as difficulty, number of notes, length of song, and BPM</li></ul>|<ul><li>like to play songs</li><li>are musically inclined</li><li>want to help out, but not sure how</li></ul>|
 
 ↳ Regional
 
 These positions are probably the most difficult. You are required to update the community information for events, gacha, card/song availability, and so on related to your particular server (JP/TW/EN/KR). The main staff will be available to lean on if you have questions and so on, however you must be invested and self-motivated to keep the stream of updates constant.
 
-###### • This could be a good fit if you: 
-
-- Are extremely interested in BanG Dream!
-- Speak/Write in the server’s language
-- Are able to keep up with that server’s events, gacha dates
-- Actively play said server
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>regularly play your selected version of the game</li><li>update the community on events, gacha, new songs, or other exciting news!</li></ul>|<ul><li>are extremely interested in BanG Dream!</li><li>speak/write in the server's language</li><li>are able to keep up with that server's news and update the staff team</li><li>actively play said server</li></ul>|
 
 **↠ [[Database maintainers guide]]**
 
@@ -124,19 +119,9 @@ Need help with our website or the game? Our support team is here to help you and
 
 This position helps run all avenues of contact. You may be required to interact with random users, or even people you may not particularly like and answer their questions about the site or the game. Patience is key with this role. Scheduling tweets, keeping up with the game and other news is a given.
 
-###### • Responsibilities
-
-- reply to messages on Twitter/Facebook/Reddit/Email/etc:
-- questions about the game
-- questions about the website
-
-###### • This could be a good fit if you: 
-
-- Have been a moderator before of a community site/forum
-- Are resourceful and can find information quickly & accurately
-- Use twitter on a daily basis
-- Use other social media on a daily basis
-- Understand analytics
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>reply to messages on Twitter/Facebook/Reddit/Email/etc</li><li>ready to answer questions about the game and the website</li></ul>|<ul><li>have been a moderator of a community site/forum in the past</li><li>are resourceful and can find information quickly & accurately</li><li>use social media, such as Twitter, on a regular basis</li><li>understand analytics</li></ul>|
 
 **↠ [[Support guide]]**
 
@@ -150,31 +135,17 @@ We want all of our users of all ages to have a pleasant a safe stay in our websi
 
 Primarily, your goal is to make sure the community posts are up-to standard as outlined in our Activity ToS. You are tasked with skimming user posts daily, reporting offending posts.
 
-###### • Responsibilities
-
-- use the website everyday and report anything inappropriate or invalid
-
-###### • This could be a good fit if you: 
-
-- Are online consistently
-- Want to help out, but don’t know what to do
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>use the website every day</li><li>report anything inappropriate or invalid</li></ul>|<ul><li>are consistently online</li><li>want to help out, but don't know what to do</li></ul>|
 
 ↳ Decisive
 
 When something gets reported, our team of decisive moderators will make a decision on whether or not it should be edited or deleted. This 2-steps system ensures that our team makes fair decisions! You have to make decisions precisely and without any bias. You also check account details for falsified information or a member’s verification. You're then sending out applicable warnings to offenders. 
 
-###### • Responsibilities
-
-- go through reported things and edit or delete
-- discuss grey-area conflicts without bias
-- discern against favoritism & those who break rules
-
-###### • This could be a good fit if you: 
-
-- Have been a moderator before of a community site/forum
-- Can understand rules and their application
-- Have common sense
-- Consider yourself to be fair, understanding, and a good communicator
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>go through reported content and edit or delete said content</li><li>discuss grey-area conflicts without bias</li><li>avoid letting favoritism cloud one's judgement</li></ul>|<ul><li>have been a moderator of a community site or a forum in the past</li><li>can understand rules and their application</li><li>have common sense and unbiased judgement</li><li>consider yourself to be fair, understanding, and a good communicator</li></ul>|
 
 **↠ [[Moderators guide]]**
 
@@ -185,15 +156,9 @@ When something gets reported, our team of decisive moderators will make a decisi
 
 We keep the community active and happy by organizing fun stuff: contests, giveaways, games, etc. We're open to feedback and ideas! You will be expected to curate or host special contests/events to boost engagement. This is technically a sub-role for all community roles (except translation), as it’s the staff team’s responsibility to keep our community active and engaged.
 
-###### • Responsibilities
-
-- organize contests, giveaways, games, etc
-
-###### • This could be a good fit if you: 
-
-- Are extremely interested in BanG Dream!
-- Want to promote positive interaction within our community
-- Want our members to have fun!
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>organize community events such as contests, giveaways, games, etc</li></ul>|<ul><li>are extremeply interested in BanG Dream!</li><li>want to promote positive interaction within our community</li><li>want our members to have fun!</li></ul>|
 
 **↠ [[Community entertainers guide]]**
 
@@ -221,11 +186,9 @@ Contributors roles alone do not make you part of the staff teams, but part of th
 
 Many people can't understand English very well, so we recruit amazing translators who work hard to translate our websites in many languages.They help hundreds of people access the information we provide easily and comfortably. You can expect to be asked to provide quick and accurate translations when members of our social media teams require so that they may post the news, cards, events, and stamp translations among other things. We do not require literal translations, and a localization approach is not frowned upon either.
 
-###### • This could be a good fit if you: 
-
-- Are extremely interested in BanG Dream!
-- Speak/Write Japanese at at least an N4 Rating (N3 Preferred)
-- Online consistently when Events/News come up (8PM-1AM EST)
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>regularly translate in-game news and events (JP/TW/KR)</li><li>provide translations for the Bandori.Party database whenever needed in the translator’s language</li><li>must have a fundamental understanding of their chosen language</li></ul>|<ul><li>are extremely interested in BanG Dream!</li><li>speak/write your chosen language fluently (at least an N4 rating for Japanese required, N3 preferred)</li><li>online consistently when Events/News come up (8PM-1AM EST)</li></ul>|
 
 **↠ [[Translators guide]]**
 
@@ -235,6 +198,10 @@ Many people can't understand English very well, so we recruit amazing translator
 
 Our graphic designers help with banners, flyers, or any other graphic edit we need to communicate about the website or organize special events.
 
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>helps with creating banners, flyers, or other forms of visual media when required</li><li>regularly gives advice and feedback to the work of other Graphic Designers and Artists</li><li>volunteers to provide services for giveaways and other community events (not a requirement)</li></ul>|<ul><li>love the BanG Dream! franchise</li><li>have experience with graphic design or other related fields</li><li>love to draw or edit!</li></ul>|
+
 **↠ [[Graphic designers guide|Join the graphic design team]]**
 
 ![](https://i.imgur.com/zheogx7.png)
@@ -242,6 +209,10 @@ Our graphic designers help with banners, flyers, or any other graphic edit we ne
 ### ★ Circles Artist ★
 
 Our artists help with illustrations and drawings we need to communicate about the website or organize special events.
+
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>creates illustrations or drawings when required</li><li>regularly gives advice and feedback to the work of other Artists and Graphic Designers</li><li>volunteers to provide services for giveaways and other community events (not a requirement)</li></ul>|<ul><li>love the BanG Dream! franchise</li><li>have experience drawing, illustrating, or other related skills</li><li>love to make art!</li></ul>|
 
 **↠ [[Artists guide|Join the graphic design team]]**
 
@@ -267,17 +238,8 @@ Our donators give us some of their hard earned cash to help pay for the monthly 
 
 Help make the server more organized and clean it up, but also make it more fun!
 
-###### • Responsibilities
-
-- Keep the channels SFW, respectful, nice and positive
-- Regularly cleanup the server from intruders (non staff / non contributors)
-- Create channels, emotes, bots
-- Come up with rules and make sure they're applied
-
-###### • This could be a good fit if you: 
-
-- have been a member of the Circles server for a while (as a staff or contributor)
-- have experience with Discord management
-- have some time on your hands, enjoy lurking
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>keep the channels SFW, respectful, nice and positive</li><li>regularly cleanup the server from intruders (non staff / non contributors)</li><li>create channels, emotes, bots</li><li>create, regulate, and enforce rules</li></ul>|<ul><li>have been a member of the Circles server for a significant amount of time (as a staff or contributor)</li><li>have experience with Discord management</li><li>have some time on your hands and enjoy lurking</li></ul>|
 
 **↠ [[Discord moderators guide]]**
