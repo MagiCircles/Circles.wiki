@@ -41,9 +41,7 @@ Down below is a table with more specific info on being an API database maintaine
 
 |Website|Reference & Link|
 |-|-|
-|Bandori.Party|[Card Fields](https://gist.github.com/summertriangle-dev/2db42a3ae5d4a4b181fcd2d03530cd3d#card-fields)|
-|Bandori.Party|[Generating in-game icons](https://gist.github.com/summertriangle-dev/0fbb17c69ce9d08bd0b320a00f85f023)|
-|Bandori.Party|[Handling Leaks](https://gist.github.com/summertriangle-dev/2db42a3ae5d4a4b181fcd2d03530cd3d#handling-leaks)|
+|Bandori.Party|<ul><li>[Card Fields](https://gist.github.com/summertriangle-dev/2db42a3ae5d4a4b181fcd2d03530cd3d#card-fields)</li><li>[Generating in-game icons](https://gist.github.com/summertriangle-dev/0fbb17c69ce9d08bd0b320a00f85f023)</li><li>[Handling Leaks](https://gist.github.com/summertriangle-dev/2db42a3ae5d4a4b181fcd2d03530cd3d#handling-leaks)</li></ul>|
 
 # Manual Database Maintainer
 
