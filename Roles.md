@@ -18,7 +18,7 @@ They're also the decision maker in case of conflicts that can't be resolved via 
 
 | Responsibilities | This could be a good fit if you: |
 |-|-|
-| <ul><li>know everybody's job in the staff team</li><li>follow what we are doing</li><li>coordinate special events</li><li>make sure everybody is happy and doing well</li></ul> | <ul><li>have been in the team for a long time</li><li>have been acting as a leader</li><li>have been starting and leading initiatives in the team</li></ul> |
+| <ul><li>lead the team</li><li>shape the team and website with a defined vision</li><li>innovate and question the status co</li><li>be the face of the website, representative and professional</li><li>ensures the website keeps growing and constantly improves</li><li>know everybody's job in the staff team, follow everything happening, help coordinate events</li><li>make sure everybody is happy and doing well</li><li>makes decisions when a consensus cannot be reached</li></ul> | <ul><li>have been in the team for a long time</li><li>have been acting as a leader</li><li>have been starting and leading initiatives in the team</li></ul> |
 
 **↠ [[Managers guide]]**
 
