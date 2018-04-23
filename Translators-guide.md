@@ -1,3 +1,5 @@
+![](https://i.imgur.com/q3AnVbu.png)
+
 ## How to join the team?
 
 1. [Click here](https://discord.gg/mehDTsv) to join our discord server. Follow the instructions.
