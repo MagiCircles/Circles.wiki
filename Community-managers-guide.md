@@ -36,6 +36,13 @@ Down below is a table with links to guidelines for each site. We highly suggest 
 
 WIP
 
+## Guides per website
+
+- School Idol Tomodachi: [full detailed guide for all kind of tweets, with templates](https://github.com/MagiCircles/SchoolIdolAPI/wiki/Twitter-Community-Managers-Detailed-Roles)
+- School Idol Tomodachi: [guide to setup alerts to make sure you don't miss anything](https://github.com/MagiCircles/SchoolIdolAPI/wiki/Community-Manager)
+- School Idol Tomodachi: [birthday tweets guide](https://docs.google.com/document/d/1sMD4Dmut2UYuVjMEbPiZvxfCASrKPzICYiH3mTn17Ww/edit)
+- Bandori Party: [full detailed guide for all kind of tweets, with templates](https://docs.google.com/document/d/1GLqWojhO11IBl5NcGpZ6by6HAfUINKfPQKUcqzS5SmQ/edit)
+
 # Old Guide Down Below
 
 ## [Community manager]
