@@ -77,15 +77,27 @@ These positions are probably the most difficult. You are required to update the 
 |-|-|
 |<ul><li>regularly play your selected version of the game</li><li>update the community on events, gacha, new songs, or other exciting news!</li></ul>|<ul><li>are extremely interested in BanG Dream!</li><li>speak/write in the server's language</li><li>are able to keep up with that server's news and update the staff team</li><li>actively play said server</li></ul>|
 
+![](https://i.imgur.com/J9zzTsg.png)
+
+### ★ Database maintainer ★
+
+↳ API
+
+Our database maintainers extract assets and data and automatically update our website. They do their best to publish all the details as soon they are available.
+
 **↠ [[Database maintainers guide]]**
 
-![](https://i.imgur.com/AGGXnKp.png)
+![](https://i.imgur.com/h5rBZD1.png)
 
 ### ★ Community manager ★
 
 ↳ Website
 
 We got you covered with all the game news on the website! Thanks to our active team, you know that by following our latest activities, you'll never miss anything!
+
+![](https://i.imgur.com/AGGXnKp.png)
+
+### ★ Community manager ★
 
 ↳ Twitter
 
@@ -139,6 +151,10 @@ Primarily, your goal is to make sure the community posts are up-to standard as o
 |-|-|
 |<ul><li>use the website every day</li><li>report anything inappropriate or invalid</li></ul>|<ul><li>are consistently online</li><li>want to help out, but don't know what to do</li></ul>|
 
+![](https://i.imgur.com/TS1ecFj.png)
+
+### ★ Moderator ★
+
 ↳ Decisive
 
 When something gets reported, our team of decisive moderators will make a decision on whether or not it should be edited or deleted. This 2-steps system ensures that our team makes fair decisions! You have to make decisions precisely and without any bias. You also check account details for falsified information or a member’s verification. You're then sending out applicable warnings to offenders. 
@@ -169,6 +185,19 @@ We keep the community active and happy by organizing fun stuff: contests, giveaw
 Our system administrators take care of the infrastructure of our websites, including maintaining the servers, deploying new versions, ensuring that we scale according to traffic and under budget, and overall infrastructure monitoring.
 
 **↠ [[System administrator guide]]**
+
+
+![](https://i.imgur.com/sfKSuUv.png)
+
+### ★ Backup staff ★
+
+Our super heroes, magicians and jack-of-all-trades. There\'s nothing they can\'t do! We call them to the rescue whenever something needs to get done and they quickly and efficiently help our website and community.
+
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>Help with any kind of task in range of competence, long or short. Can include manual and repetitive work or tricky and exciting work. Anything, really :)</li><li></li></ul>|<ul><li>Want to help, but not sure what to do</li></ul>|
+
+**↠ [[Backup staff guide]]**
 
 ***
 
