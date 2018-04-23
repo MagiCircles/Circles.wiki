@@ -95,6 +95,10 @@ Our database maintainers extract assets and data and automatically update our we
 
 We got you covered with all the game news on the website! Thanks to our active team, you know that by following our latest activities, you'll never miss anything!
 
+|Responsibilities|This could be a good fit if you:|
+|-|-|
+|<ul><li>follow the game</li><li>post activities about game news and the website</li><li>5 to 15 activities per day</li></ul>|<ul><li>Are online all the time</li><li>Are extremely interested in the game and license</li><li>Want to promote positive interaction within our community</li></ul>
+
 ![](https://i.imgur.com/AGGXnKp.png)
 
 ### ★ Community manager ★
@@ -105,7 +109,7 @@ We got you covered with all the game news on Twitter! Thanks to our active team,
 
 |Responsibilities|This could be a good fit if you:|
 |-|-|
-|<ul><li>follow the game</li><li>tweet/post about game news</li><li>tweet/post about the website</li><li>3 to 10 tweets/posts per day</li></ul>|<ul><li>Are online all the time</li><li>Are extremely interested in the game and license</li><li>Want to promote positive interaction within our community</li></ul>
+|<ul><li>follow the game</li><li>tweet about game news</li><li>tweet about the website</li><li>3 to 10 tweets per day</li></ul>|<ul><li>Are familiar with Twitter basic features</li><li>Are online all the time</li><li>Are extremely interested in the game and license</li><li>Want to promote positive interaction within our community</li></ul>
 
 **↠ [[Community managers guide]]**
 
