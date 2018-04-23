@@ -51,7 +51,7 @@ They are also in charge of assigning and revoking most permissions.
 
 | Responsibilities | This could be a good fit if you: |
 |-|-|
-|<ul><li>know everybody's job in the staff team</li><li>keep in touch with all the staff members weekly</li><li>help with lots of different things</li></ul>|<ul><li>have a very friendly, communicative profile: you like getting to know people and being close to them</li><li>like being well organized, enjoy regular plannings</li></ul>|
+|<ul><li>know everybody's job in the staff team</li><li>keep in touch with all the staff members weekly</li><li>help with lots of different things</li></ul>|<ul><li>have been in the team for a while and befriended all the staff members</li><li>have a very friendly, communicative profile: you like getting to know people and being close to them</li><li>like being well organized, enjoy regular plannings</li></ul>|
 
 **↠ [[Team managers guide]]**
 
