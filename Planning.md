@@ -62,7 +62,7 @@ Planned milestones:
 - 19: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Block users
 - 20: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Block users
 - 21-22: /
-- 23: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Block users
+- 23: Giveaway prizes and votes catchup
 - 24: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Block users
 - 25: 
 - 26: 
