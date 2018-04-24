@@ -57,18 +57,18 @@ Planned milestones:
 - 13: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles
 - 14-15: /
 - 16: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles + Hide tags / Staff only tags
-- 17: Financial update
-- 18: 
-- 19: 
-- 🚀 20: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4)
+- 17: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4):Hide tags
+- 18: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Roles + Hide tags / Staff only tags
+- 19: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Block users
+- 20: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Block users
 - 21-22: /
-- 23: [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)?
-- 24: 
+- 23: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Block users
+- 24: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4): Block users
 - 25: 
 - 26: 
 - 🗓 27: 
 - 28-29: /
-- 30: 
+- 30: [🎸 Activities launch](https://github.com/MagiCircles/BanGDream/milestone/4)
 
 # May
 
@@ -80,6 +80,7 @@ Planned milestones:
 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 | 28 | 29 | 30 | 31 | - | - | - |
 
+- [🎸 Collectible enhancements](https://github.com/MagiCircles/BanGDream/milestone/5)?
 - [✨ Cards](https://github.com/MagiCircles/SchoolIdolTomodachi/milestone/2)
 
 /
