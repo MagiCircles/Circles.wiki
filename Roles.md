@@ -195,11 +195,11 @@ Our system administrators take care of the infrastructure of our websites, inclu
 
 ### ★ Backup staff ★
 
-Our super heroes, magicians and jack-of-all-trades. There\'s nothing they can\'t do! We call them to the rescue whenever something needs to get done and they quickly and efficiently help our website and community.
+Our super heroes, magicians and jack-of-all-trades. There's nothing they can't do! We call them to the rescue whenever something needs to get done and they quickly and efficiently help our website and community.
 
 | Responsibilities | This could be a good fit if you: |
 |-|-|
-|<ul><li>Help with any kind of task in range of competence, long or short. Can include manual and repetitive work or tricky and exciting work. Anything, really :)</li></ul>|<ul><li>Want to help, but not sure what to do</li></ul>|
+|<ul><li>Help with any kind of task in range of competence, long or short</li><li>Includes manual and repetitive, tricky and exciting work</li><li>Be able to cover many bases</li></ul>|<ul><li>Want to help, but not sure what to do</li><li>Available at random hours</li><li>React fast/pick up on cues with minimal explaination</li></ul>|
 
 **↠ [[Backup staff guide]]**
 
