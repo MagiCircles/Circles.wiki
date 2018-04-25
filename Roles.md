@@ -75,7 +75,7 @@ These positions are probably the most difficult. You are required to update the 
 
 | Responsibilities | This could be a good fit if you: |
 |-|-|
-|<ul><li>regularly play your selected version of the game</li><li>update the community on events, gacha, new songs, or other exciting news!</li></ul>|<ul><li>are extremely interested in BanG Dream!</li><li>speak/write in the server's language</li><li>are able to keep up with that server's news and update the staff team</li><li>actively play said server</li></ul>|
+|<ul><li>regularly play your selected version of the game</li><li>update the community on events, gacha, new songs, or other exciting news!</li></ul>|<ul><li>are extremely interested in the game our website is about</li><li>speak/write in the server's language</li><li>are able to keep up with that server's news and update the staff team</li><li>actively play said server</li></ul>|
 
 ![](https://i.imgur.com/J9zzTsg.png)
 
@@ -178,7 +178,7 @@ We keep the community active and happy by organizing fun stuff: contests, giveaw
 
 | Responsibilities | This could be a good fit if you: |
 |-|-|
-|<ul><li>organize community events such as contests, giveaways, games, etc</li></ul>|<ul><li>are extremeply interested in BanG Dream!</li><li>want to promote positive interaction within our community</li><li>want our members to have fun!</li></ul>|
+|<ul><li>organize community events such as contests, giveaways, games, etc</li></ul>|<ul><li>are extremeply interested in the game our website is about</li><li>want to promote positive interaction within our community</li><li>want our members to have fun!</li></ul>|
 
 **↠ [[Community entertainers guide]]**
 
@@ -221,7 +221,7 @@ Many people can't understand English very well, so we recruit amazing translator
 
 | Responsibilities | This could be a good fit if you: |
 |-|-|
-|<ul><li>regularly translate in-game news and events (JP/TW/KR)</li><li>provide translations for the Bandori.Party database whenever needed in the translator’s language</li><li>must have a fundamental understanding of their chosen language</li></ul>|<ul><li>are extremely interested in BanG Dream!</li><li>speak/write your chosen language fluently (at least an N4 rating for Japanese required, N3 preferred)</li><li>online consistently when Events/News come up (8PM-1AM EST)</li></ul>|
+|<ul><li>regularly translate in-game news and events (JP/TW/KR)</li><li>provide translations for the website's database whenever needed in the translator’s language</li><li>must have a fundamental understanding of their chosen language</li></ul>|<ul><li>are extremely interested in the game our website is about</li><li>speak/write your chosen language fluently (at least an N4 rating for Japanese required, N3 preferred)</li><li>online consistently when Events/News come up (8PM-1AM EST)</li></ul>|
 
 **↠ [[Translators guide]]**
 
@@ -233,7 +233,7 @@ Our graphic designers help with banners, flyers, or any other graphic edit we ne
 
 | Responsibilities | This could be a good fit if you: |
 |-|-|
-|<ul><li>helps with creating banners, flyers, or other forms of visual media when required</li><li>regularly gives advice and feedback to the work of other Graphic Designers and Artists</li><li>volunteers to provide services for giveaways and other community events (not a requirement)</li></ul>|<ul><li>love the BanG Dream! franchise</li><li>have experience with graphic design or other related fields</li><li>love to draw or edit!</li></ul>|
+|<ul><li>helps with creating banners, flyers, or other forms of visual media when required</li><li>regularly gives advice and feedback to the work of other Graphic Designers and Artists</li><li>volunteers to provide services for giveaways and other community events (not a requirement)</li></ul>|<ul><li>love the franchise our website is about</li><li>have experience with graphic design or other related fields</li><li>love to draw or edit!</li></ul>|
 
 **↠ [[Graphic designers guide|Join the graphic design team]]**
 
@@ -245,7 +245,7 @@ Our artists help with illustrations and drawings we need to communicate about th
 
 | Responsibilities | This could be a good fit if you: |
 |-|-|
-|<ul><li>creates illustrations or drawings when required</li><li>regularly gives advice and feedback to the work of other Artists and Graphic Designers</li><li>volunteers to provide services for giveaways and other community events (not a requirement)</li></ul>|<ul><li>love the BanG Dream! franchise</li><li>have experience drawing, illustrating, or other related skills</li><li>love to make art!</li></ul>|
+|<ul><li>creates illustrations or drawings when required</li><li>regularly gives advice and feedback to the work of other Artists and Graphic Designers</li><li>volunteers to provide services for giveaways and other community events (not a requirement)</li></ul>|<ul><li>love the franchise our website is about</li><li>have experience drawing, illustrating, or other related skills</li><li>love to make art!</li></ul>|
 
 **↠ [[Artists guide|Join the graphic design team]]**
 
