@@ -4,7 +4,7 @@
 
 - [[How to change your profile picture?|Change your profile picture]]
 - [[How to use a different profile picture for each different website?|Change your profile picture]]
-- [[How to block someone?|How does blocking work?]]
+- [[How to block someone?|Block]]
 
 ### Your game accounts
 
