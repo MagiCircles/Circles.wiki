@@ -35,6 +35,8 @@ Example:
 
 ![](http://i.imgur.com/BPxuN2J.png)
 
+***
+
 ### POEditor guide
 
 We use a tool called POEditor. It's very easy to use!
@@ -66,6 +68,8 @@ If you have any question, feel free to ask the Discord channel.
     - ⚠️ If you write any other word between `{}`, the entire page will show an error in your language, making the website completely unusable!
 
 - Use the same punctuation (if there's no `.` at the end, don't add one, if there's one, don't forget it).
+
+***
 
 ### Website translations guide
 
