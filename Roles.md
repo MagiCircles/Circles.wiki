@@ -28,14 +28,21 @@ They're also the decision maker in case of conflicts that can't be resolved via 
 
 Supervises and helps the creation and growth of all the websites. Advises but generally doesn't interfere with the managers' decisions.
 
-**↠ [[Circles managers guide]]**
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>Keep an eye on all websites</li><li>Be the decision maker when managers of different websites can't agree</li><li>Act as a manager for websites that don't have one</li></ul> | <ul><li>You have been a manager of one of the websites for a while (or similar position elsewhere) and you're interested in growing your career with bigger responsabilities</li></ul> |
 
+**↠ [[Circles managers guide]]**
 
 ![](https://i.imgur.com/MiaQGVQ.png)
 
 ### ★ Finance manager ★
 
 The finances manager keeps track of our monthly spending and donations, makes sure donators get their rewards, and we have enough funds every month to cover the server and other expenses.
+
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>Check new donations monthly</li><li>Update spreadsheet of accountability</li><li>Keep track / send rewards to donators</li><li>Ask the community for donations when needed</li><li>Find alternatives to donations to cover expenses if needed</li></ul> | <ul><li>Are good at manipulating spreadsheet</li><li>Like repetitive work that involve precision and accuracy</li></ul> |
 
 **↠ [[Finance managers guide]]**
 
@@ -85,6 +92,10 @@ These positions are probably the most difficult. You are required to update the 
 
 Our database maintainers extract assets and data and automatically update our website. They do their best to publish all the details as soon they are available.
 
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>Extract assets and data from the game</li><li>Use the API to update the website when new data is available on the game</li><li>Report any issue and ask for features on the API if needed</li></ul> | <ul><li>have reverse-engineered the game and can extract assets and data (or plan to)</li><li>are able to write scripts/programs that use that data and call a REST API to update the website</li></ul> |
+
 **↠ [[Database maintainers guide]]**
 
 ![](https://i.imgur.com/h5rBZD1.png)
@@ -120,9 +131,9 @@ We got you covered with all the game news on Twitter! Thanks to our active team,
 
 We're very active on other social media, such as Facebook, reddit and various forums! Our team will take the time to inform the other community about our website news and hopefully get more users from there, as well as valuable feedback to improve the website!
 
-###### • Responsibilities
-
-- post on reddit/facebook/forums about game news with links to the website
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>Post on reddit/facebook/forums about:<ul><li>game news with links to the website</li><li>community events</li></ul></li><li>Reply to posts on reddit/facebook/forums that are unrelated to our website with a link to our website, when it's relevant and can help the original poster</li></ul> | <ul><li>are very active on a relevant sub-reddit, facebook page or forum, have a good reputation there and want to help promote our website, but also help members learn about our website and how it can help them</li></ul> |
 
 **↠ [[External communication guide]]**
 
@@ -187,6 +198,10 @@ We keep the community active and happy by organizing fun stuff: contests, giveaw
 ### ★ System administrator ★
 
 Our system administrators take care of the infrastructure of our websites, including maintaining the servers, deploying new versions, ensuring that we scale according to traffic and under budget, and overall infrastructure monitoring.
+
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>Deploy new versions of the website when developers push updates</li><li>Use monitoring tools to ensure scaling under a low budget</li><li>Come up with solutions to optimize or automate processes when relevant</li></ul> | <ul><li>have experience administrating ubuntu servers (or similar), and preferably python/django production environments</li><li>have been a trusted member of the staff team or community for a while</li></ul> |
 
 **↠ [[System administrator guide]]**
 
@@ -255,6 +270,10 @@ Our artists help with illustrations and drawings we need to communicate about th
 
 Developers contribute to the website by adding new features or fixing bugs, and overall maintaining the website.
 
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>Fix bugs and add features from the bug tracker</li><li>(optional) Come up with your own ideas of features, suggest them to the staff team and work on them yourself</li></ul> | <ul><li>have experience programming with Python or building websites, or are very eager to learn</li></ul> |
+
 **↠ [[Developers guide]]**
 
 ![](https://i.imgur.com/TTMlBH8.png)
@@ -262,6 +281,10 @@ Developers contribute to the website by adding new features or fixing bugs, and 
 ### ★ Circles Donator ★
 
 Our donators give us some of their hard earned cash to help pay for the monthly server fees. They are the reason why our websites can be free for all users!
+
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>Donate monthly, periodically, or one time, any amount you are comfortable with</li></ul> | <ul><li>have some extra cash to spare and would like to support the community</li></ul> |
 
 **↠ [Donators guide](https://patreon.com/db0company)**
 
