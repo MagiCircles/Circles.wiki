@@ -91,6 +91,10 @@ The text in red is the original sentence in English.
 
 ⚠️ If the text in red says "no value", it means it hasn't been translated in English yet, or simply doesn't have a value, so you can leave it empty.
 
+You can see the how many terms for each language and each field are missing (for example: Card skill name, idol hobby, etc) using the [Translations page](/translations/).
+
+![](https://i.imgur.com/ClwehGF.png)
+
 #### Particularities
 
 ##### Names
