@@ -22,6 +22,7 @@
 # Join the staff & contributors teams
 
 - [[What is Circles?|Home]]
+- [[Circles Live streams]]
 
 ↳ Contributors
 
