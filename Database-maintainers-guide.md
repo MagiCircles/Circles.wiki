@@ -66,6 +66,10 @@ If you need to update or add to an item's field instead, you can just click the 
 
 A form with all the item's current data will pop up, and you should be able to quickly add the necessary data from that form. When done, click the "Edit [Item]" button at the bottom of the form to save your changes, and voila, the info will be added to the item!
 
+### Cinderella Producers guide to add cards
+
+#### [Read the guide](http://i.db0.company/u/pf/Cinderella-Producers-guide-to-add-cardsLSTg.pdf)
+
 
 ***
 
