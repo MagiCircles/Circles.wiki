@@ -41,14 +41,14 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 ##### #2 May 14th
 
 - Host: db0
-- [Ask questions](https://app2.sli.do/event/dh3lhwaa)
-- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180515T1030&msg=Circles%20LIVE%20stream%20%232&font=slab)
+- Participants: violetR, LatiDoReMe, ElysiaSakura
+- [Summary](https://twitter.com/magicircles2/status/996282359530979328)
 
 ##### #3 May 21st
 
-- Host: to be determined
-- [Ask questions](https://app2.sli.do/event/omfvvnur)
-- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180522T1030&msg=Circles%20LIVE%20stream%20%233&font=slab)
+- Host: db0
+- Participants: ElysiaSakura
+- [Summary](https://twitter.com/magicircles2/status/998785850384179200)
 
 ##### #4 May 28th
 
