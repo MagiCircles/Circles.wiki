@@ -27,7 +27,7 @@ Every Monday at:
 
 ## Where
 
-On [Twitch](https://twitch.com/db0company/)!
+On [Twitch](https://twitch.tv/db0company/)!
 
 Anyone can join the chat. You don't need to sign up to watch and participate.
 
