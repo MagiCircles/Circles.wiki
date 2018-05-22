@@ -36,12 +36,12 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 ##### #1 May 7th
 
 - Host: db0
-
+- Participants: LatiDoReMe, ElysiaSakura, ekotts
 
 ##### #2 May 14th
 
 - Host: db0
-- Participants: violetR, LatiDoReMe, ElysiaSakura
+- Participants: violetR, LatiDoReMe, ekotts
 - [Summary](https://twitter.com/magicircles2/status/996282359530979328)
 
 ##### #3 May 21st
