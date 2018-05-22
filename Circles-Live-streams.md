@@ -1,6 +1,6 @@
 ℹ️ The name of this event is still to be decided.
 
-Vote → [Survey](https://goo.gl/forms/HP7NR506WXGaqtmI3)
+Vote → [Survey](http://bit.ly/circles-final-name)
 
 ## What
 
