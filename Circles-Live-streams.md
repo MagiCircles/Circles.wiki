@@ -1,6 +1,4 @@
-ℹ️ The name of this event is still to be decided.
-
-Vote → [Survey](http://bit.ly/circles-final-name)
+ℹ️ Name of the event has been voted by the community: **Circles Fiesta**.
 
 ## What
 
