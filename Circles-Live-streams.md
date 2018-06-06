@@ -53,14 +53,16 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 
 ##### #4 May 28th
 
-- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180529T1030&msg=Circles%20LIVE%20stream%20%234&font=slab)
+- Host: db0
 - Special: Akihabara tour around Love Live! key locations + live gashapons
 - [Watch it](https://www.youtube.com/watch?v=4SlM0B-uQzs)
 
 ##### #5 June 4th
 
-- [Ask questions](https://app2.sli.do/event/chgmoiic)
-- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180605T1030&msg=Circles%20LIVE%20stream%20%235&font=slab)
+- Host: db0
+- Participants: LatiDoReMe, ekotts, ElysiaSakura
+- [Watch it](https://www.youtube.com/watch?v=MZfQATF8rh0)
+- [Summary](https://twitter.com/magicircles2/status/1004378307222069250)
 
 ##### #6 June 11th
 
