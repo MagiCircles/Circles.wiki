@@ -1,3 +1,5 @@
+![Circles Fiesta - every week](https://i.imgur.com/5LQtmmr.png)
+
 ℹ️ Name of the event has been voted by the community: **Circles Fiesta**.
 
 ## What
