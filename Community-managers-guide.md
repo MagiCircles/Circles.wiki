@@ -25,19 +25,21 @@ In other words, social media is what keeps our websites and community active.
 
 While there are always special exceptions, you will usually announce news whenever you obtain it. When your game's official twitter account posts about the newest event or a Developer finishes a new feature for your site, you should post about it!
 
-## Ways of communicating: old style
+## How do we communicate?
+
+### Old style
 
 Before the age of social media, websites still faced the same need to give users incentives to come back. Techniques to get users back included:
 
-### Ads
+#### Ads
 
 Seeing a popup about our website when you’re browsing another website definitely reminds you of its existence and may make you come back. However, it has 3 main issues: 1. People don’t like seeing advertisements, so it might give them a negative image of your website and be counter-productive. 2. It costs money, but the return on investement is low. 3. A lot of users use Adblockers, especially among our targets.
 
-### Blog articles
+#### Blog articles
 
 Blogs about the license exist: and it includes the ones based on Tumblr. Bigger, more general blogs such as Crunchyroll also regularly post about the license. When approached the right way, reaching to the owners of these blogs to get an article about our website can help. An issue with it is that it’s generally a one-time thing, and blogs will often not accept posting about you too often. It’s a great solution for communication about pre-launch, launch, and big community organized events.
 
-### Affiliations
+#### Affiliations
 
 You’ve probably seen before some small banners on the side of your favorite websites. These are affiliations, or partnerships, with other websites. The idea is that when 2 websites have a similar target, it’s mutually interesting for both websites to link to each other.
 
@@ -46,7 +48,7 @@ All 3 techniques work and can still be used today. Though they correspond more t
 
 As an example, School Idol Tomodachi is affiliated with Love Live! Wikia and Otonokizaka forum via banners exchanges, and got a blog article on the official Amimo space.
 
-## Ways of communicating: new style with social media
+### New style: social media
 
 While in the old times, people would use bookmarks and navigate to their websites through them, coupled with search engines (see also: [SEO](todo)), most people nowadays simply open their favorite social media platforms and navigate through a large variety of different websites through the posts they see in their timeline. It’s a more passive approach, and that’s why we want to make sure our website is part of the posts they see!
 
@@ -58,6 +60,8 @@ To make sure we appear on our targets’ feed, we can use 2 methods:
 In this guide, we’re only focusing on the first item. See [[External communication guide]] for the second item.
 
 See particularities for each below.
+
+***
 
 # Social media platforms
 
