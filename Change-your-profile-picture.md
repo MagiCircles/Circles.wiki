@@ -7,7 +7,7 @@
 If you use multiple of our websites and you want to show a different avatar for them but still use the same e-mail address, here is how you can do it:
 
 - Go to [your settings](/settings/) and change your email address to add `+name_of_the_website` before the @. For example: `db0company@gmail.com` becomes `db0company+bandoriparty@gmail.com`. Don't worry, you'll still receive all the emails our websites will send you!
-- Go to [gravatar](https://gravatar.com/) and link this new email address to the image you want to use. See also [Gravatar F.A.Q.](https://github.com/SchoolIdolTomodachi/SchoolIdolAPI/wiki/How-to-change-your-avatar%3F)
+- Go to [gravatar](https://gravatar.com/) and link this new email address to the image you want to use. See also Gravatar F.A.Q. below.
 
 That's it!
 
@@ -19,7 +19,7 @@ Frequent problems
 
 #### Why using Gravatar and not uploading pictures directly on the site?
 
-We use an external service to host avatars because handling and storing user-uploaded files adds a layer of security that we don't want to deal with and adds a significant cost ([learn more about our budget](http://schoolido.lu/about/#donate)). Gravatar is a free service and is very easy to use.
+We use an external service to host avatars because handling and storing user-uploaded files adds a layer of security that we don't want to deal with and adds a significant cost ([learn more about our budget](/donate/)). Gravatar is a free service and is very easy to use.
 
 How to upload your own avatar?
 ----
@@ -70,7 +70,7 @@ Once you have the crop the way you want it, click **Crop and Finish**.
 
 ![](https://en.gravatar.com/images/support-image-cropper.png)
 
-Choose a rating for your image, making sure your image is appropriate to the rating. Keep in mind that [School Idol Tomodachi](http://schoolido.lu/) will _only_ display G-rated Gravatars. Click on the rating you think is appropriate for your image.
+Choose a rating for your image, making sure your image is appropriate to the rating. Keep in mind that our websites will _only_ display G-rated Gravatars. Click on the rating you think is appropriate for your image.
 
 ![](https://en.gravatar.com/images/support-image-rating.png)
 
