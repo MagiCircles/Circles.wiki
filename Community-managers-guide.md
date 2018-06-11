@@ -152,6 +152,63 @@ Social pages can be created on:
 
 - The sooner you tweet about new stuff the better. Most of our new visitors, and therefore the growth of our website, come from announcement tweets! In other words, if something gets announced at 3:00pm, your goal is to tweet about it before 3:01pm 
 
+### Content
+
+Of course, what you tweet about differs from websites to websites. This should be a general guideline that can be used as a base for any website.
+
+#### Within seconds 🔥 
+
+Some content needs to be tweeted extremely fast. That's because other Twitter accounts might tweet the same kind of content, and it's generally the first that posts that will get the most retweets.
+
+Examples:
+
+- Whenever a new card or set of cards gets released
+- When a new event is announced
+- When a big license announcement is revealed (new idols, new logo, upcoming live)
+
+This kind of tweets that are extremely time sensitive are currently our main source of traffic. For this reason, it's extremely important to have staff ready before they need to be posted and never miss any.
+
+To tweet faster, we can:
+
+- Prepare re-useable templates of tweets
+    - Some should contain variables, but some should be a generic text and only the image changes
+- Test multiple tools and make sure we're using the fastest one (to send screenshots from phone to laptop, to crop images, etc)
+- Open Tweetdeck a few minutes before the announcement and have everything ready (text and images that are predictable)
+- Hit tweet as soon as possible!
+- DO NOT ask on Discord if you should do it: just do it!
+    - If multiple community managers tweet the same content, it's completely fine. Duplicates or similar tweets generally won't show up in users' timelines.
+    - You may ask and synchronize beforehand, if you plan enough time in advance.
+    - When duplicates happen, DO NOT remove them. Twitter caches its content and will still show the deleted one to followers, which might want to like/retweet, won't be able to and will have a bad experience
+
+#### Daily
+
+These are less urgent, but should still be checked daily. They generally correspond to news from the license, such as:
+
+- Announcements of new merch
+- General license news (including events happening in Japan only)
+- In-game news:
+    - Login bonuses
+    - Content update: comics, shop item change
+    - New songs, new levels
+    - New stories
+
+💡 Good to know: for Japanese licenses, most major announcements get posted at 9 am or 10 am Japan time.
+
+#### Scheduled
+
+Some content can be scheduled in advance, such as:
+
+- Birthday of idols/members
+- Events/gachas reminders:
+    - 2 days, 1 day, 12 hours, 1 hour before it starts
+    - When it starts
+    - 2 days, 1 day, 12 hours, 1 hour before it ends
+     - When it ends
+- Affiliate links
+- Activities showcase
+- License news
+
+If a lot of content gets announced the same day, scheduling some for the future is a good idea.
 
 
 
