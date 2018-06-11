@@ -21,6 +21,10 @@ By providing content on social media platforms, which most people use on a daily
 
 In other words, social media is what keeps our websites and community active.
 
+## When do we communicate?
+
+While there are always special exceptions, you will usually announce news whenever you obtain it. When your game's official twitter account posts about the newest event or a Developer finishes a new feature for your site, you should post about it!
+
 ## Ways of communicating: old style
 
 Before the age of social media, websites still faced the same need to give users incentives to come back. Techniques to get users back included:
@@ -54,10 +58,6 @@ To make sure we appear on our targets’ feed, we can use 2 methods:
 In this guide, we’re only focusing on the first item. See [[External communication guide]] for the second item.
 
 See particularities for each below.
-
-## When do we communicate?
-
-While there are always special exceptions, you will usually announce news whenever you obtain it. When your game's official twitter account posts about the newest event or a Developer finishes a new feature for your site, you should post about it!
 
 # Social media platforms
 
