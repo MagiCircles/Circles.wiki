@@ -33,6 +33,15 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 
 # Planning
 
+
+##### #7 June 18th/19th
+
+- Special: Mari's birthday
+- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180619T1030&msg=Circles%20LIVE%20stream%20%234&font=slab)
+- [Ask questions](http://bit.ly/circles-ask-questions) *will be answered at the end of the stream*
+
+# Past streams
+
 ##### #1 May 7th/8th
 
 - Host: db0
@@ -74,8 +83,3 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 - [Watch it](https://www.youtube.com/watch?v=sdl1JjTAIg0)
 - [Summary](https://twitter.com/schoolidolu/status/1006467838574411776)
 
-##### #7 June 18th/19th
-
-- Special: Mari's birthday
-- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180619T1030&msg=Circles%20LIVE%20stream%20%234&font=slab)
-- [Ask questions](http://bit.ly/circles-ask-questions) *will be answered at the end of the stream*
