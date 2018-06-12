@@ -18,12 +18,12 @@ We talk about:
 
 ## When
 
-Every Monday at:
+Come chat with us every week:
 
-- Los Angeles: 7:30pm
-- New York: 10:30pm
-- London: (Tuesday) 3:30am
-- Singapore: (Tuesday) 10am
+- Los Angeles: Monday 7:30pm
+- New York: Monday 10:30pm
+- London: Tuesday 3:30am
+- Singapore: Tuesday 10am
 
 ## Where
 
@@ -33,40 +33,49 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 
 # Planning
 
-##### #1 May 7th
+##### #1 May 7th/8th
 
 - Host: db0
 - Participants: LatiDoReMe, ElysiaSakura, ekotts
 - [Watch it](https://www.youtube.com/watch?v=He9q1oSZ9R8)
 
-##### #2 May 14th
+##### #2 May 14th/15th
 
 - Host: db0
 - Participants: violetR, LatiDoReMe, ekotts
 - [Summary](https://twitter.com/magicircles2/status/996282359530979328)
 - [Watch it](https://www.youtube.com/watch?v=gcFkhTSdyEY)
 
-##### #3 May 21st
+##### #3 May 21st/22nd
 
 - Host: db0
 - Participants: ElysiaSakura
 - [Summary](https://twitter.com/magicircles2/status/998785850384179200)
 - [Watch it](https://www.youtube.com/watch?v=ysZyVbD3hmM)
 
-##### #4 May 28th
+##### #4 May 28th/29th
 
 - Host: db0
 - Special: Akihabara tour around Love Live! key locations + live gashapons
 - [Watch it](https://www.youtube.com/watch?v=4SlM0B-uQzs)
 
-##### #5 June 4th
+##### #5 June 4th/5th
 
 - Host: db0
 - Participants: LatiDoReMe, ekotts, ElysiaSakura
 - [Watch it](https://www.youtube.com/watch?v=MZfQATF8rh0)
 - [Summary](https://twitter.com/magicircles2/status/1004378307222069250)
 
-##### #6 June 11th
+##### #6 June 11th/12th
 
-- [Ask questions](https://app2.sli.do/event/bfxgitwm)
-- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180612T1030&msg=Circles%20LIVE%20stream%20%234&font=slab)
+- Host: db0, Masaruta
+- Participants: ekotts
+- Special: Nozomi's birthday
+- [Watch it](https://www.youtube.com/watch?v=sdl1JjTAIg0)
+- [Summary](https://twitter.com/schoolidolu/status/1006467838574411776)
+
+##### #7 June 18th/19th
+
+- Special: Mari's birthday
+- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180619T1030&msg=Circles%20LIVE%20stream%20%234&font=slab)
+- [Ask questions](http://bit.ly/circles-ask-questions) *will be answered at the end of the stream*
