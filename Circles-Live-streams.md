@@ -31,8 +31,7 @@ On [Twitch](https://twitch.tv/db0company/)!
 
 Anyone can join the chat. You don't need to sign up to watch and participate.
 
-# Planning
-
+# Next stream(s)
 
 ##### #7 June 18th/19th
 
