@@ -4,9 +4,7 @@
 
 ## We are not affiliated with the game, and therefore are not able to help you.
 
-We recommend you to contact the official support of the game.
-
-***
+We recommend you to contact the official support of the game:
 
 - **BanG Dream! Girls Band Party**
 
