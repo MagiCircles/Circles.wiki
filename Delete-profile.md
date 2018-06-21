@@ -6,7 +6,7 @@ We will reply to the email and wait for a confirmation. This is to ensure that y
 
 We will NOT be able to delete your profile if you contact us using any other way than by email.
 
-### ⚠️ Consequences of deleting your account ⚠️ 
+### ⚠️ Consequences of deleting your profile ⚠️ 
 
 - All of you accounts will be deleted, including all the items you added to your accounts (cards, event participations, songs, pokédex, etc), and everything else related to your account
 - All the activities you posted will be deleted
