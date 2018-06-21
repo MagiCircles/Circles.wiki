@@ -21,12 +21,16 @@
 - [[How can I format my description and my activities with Markdown?|Markdown]]
 - [[How to add more than one image to my activity?|Activity images]]
 
-### Other
+### Various website features
 
 - [[What should I do if I see something I don't like?|Report]]
 - [[How to add your location on the map?|Map]]
 - [[How to contact the staff team regarding an issue, a suggestion or a bug report?|Contact us]]
+
+### Other
+
 - [[How to install Japanese apps?|Install Japanese apps]]
+- [[I have an issue in-game, how to get help?|Game support]]
 
 # Join the staff & contributors teams
 
