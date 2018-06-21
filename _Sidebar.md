@@ -17,6 +17,7 @@
 
 ### Activities
 
+- [[How to post an activity?|Add activity]]
 - [[How can I format my description and my activities with Markdown?|Markdown]]
 
 ### Other
