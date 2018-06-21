@@ -21,7 +21,7 @@ If you're unsure about how to report something, feel free to [[Contact us]].
 ### What happens after I submit a report?
 
 1. A moderator from our staff team will read your report.
-1. They will check the reported thing and what you're claiming. They might need to do their own research, but the details you provide will always be very helpful.
+1. They will check the reported thing and what you're claiming. They might need to do their own research, but the details you provide will always be extremely helpful.
     ![what our moderators see](https://i.imgur.com/31yGIsP.png)
 1. Depending on the problem, they will either:
     - Edit the item.
