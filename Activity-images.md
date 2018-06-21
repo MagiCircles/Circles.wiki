@@ -1,13 +1,12 @@
 # How to add more than one image to your activity?
 
-1. Go to [imgur.com](http://imgur.com/) and click "New post".
-2. Upload your picture(s).
-3. Once your picture(s) is(are) ready, right click on it(them) and click "Copy Image Address".
-    ![](https://i.imgur.com/tzuZtqh.png)
-4. Go back to the post you're creating and for each image, insert the following:
+1. For each image, insert the following in your activity message:
 ```
 ![image description][image url]
 ```
+2. Go to [imgur.com](http://imgur.com/) and click "New post".
+3. Upload your picture(s).
+4. Once your picture(s) is(are) ready, right click on it(them) and click "Copy Image Address".
 5. Replace "image description" with a short description of your image, without any special character
 6. Replace "image url" with the URL you just copied
 
@@ -29,3 +28,5 @@ Example:
 - **Image not showing**
 
     Make sure you copied the address of the image by right clicking on it and clicking "Copy Image Address". If you use the "Copy" button from imgur or the image address from the URL bar, it will **not work**.
+
+    ![](https://i.imgur.com/tzuZtqh.png)
