@@ -5,6 +5,7 @@ By being a loyal patron, you can look forward to getting our new rewards every t
 - When you donate the first time:
     - Your name will appear on our donation page, forever
     - Your profile picture will get a heart decoration everywhere it appears on the website, forever
+
 - When you reach **$5** or more:
     - You can add a link of your choice to our donators page
 - When you reach **$10** or more:
