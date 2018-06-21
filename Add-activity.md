@@ -22,6 +22,6 @@ Write whatever you want. Make sure you follow the activities rules!
 
 If you would like to add links or any kind of formatting, you can use [[Markdown]].
 
-If you want to add more than one image, [[follow this|Activities images]].
+If you want to add more than one image, [[follow this|Activity images]].
 
 __Note: Everybody can see your activities, even if your profile is private and even when people don't follow you.__
