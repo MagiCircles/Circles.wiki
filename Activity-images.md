@@ -18,15 +18,15 @@ Example:
 
 ## Frequent problems
 
+- **Image not showing**
+
+    Make sure you copied the address of the image by right clicking on it and clicking "Copy Image Address". If you use the "Copy" button from imgur or the image address from the URL bar, it will **not work**.
+
+    ![](https://i.imgur.com/tzuZtqh.png)
+
 - **Can't find "Copy Image Address" when I right click on an animated gif**
     
     1. Click the copy button next to its link, and paste that as the address in your markdown.
         ![](https://i.imgur.com/LopBTQ4.png)
     2. Paste it in your activity, as explained above.
     3. Modify the pasted link to add `i.` before imgur and `.gif` at the end. Example: `https://imgur.com/yaxSbcn` becomes `https://i.imgur.com/yaxSbcn.gif`
-
-- **Image not showing**
-
-    Make sure you copied the address of the image by right clicking on it and clicking "Copy Image Address". If you use the "Copy" button from imgur or the image address from the URL bar, it will **not work**.
-
-    ![](https://i.imgur.com/tzuZtqh.png)
