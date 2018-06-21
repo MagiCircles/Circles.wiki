@@ -26,7 +26,7 @@ If you're unsure about how to report something, feel free to [[Contact us]].
 1. Depending on the problem, they will either:
     - Edit the item.
         - Example: if an activity contains an unsourced fan art, but the rest of the activity is fine, they will only remove that specific image and leave the rest of the activity as it is.
-       - Example: if an account level is unrealistic, they will reset the level but will not touch anything else in the account.
+        - Example: if an account level is unrealistic, they will reset the level but will not touch anything else in the account.
     - Remove the item.
        - Example: if an activity is entirely a spam and doesn't contain anything relevant, it will be deleted completely.
     - Do nothing.
