@@ -19,6 +19,7 @@
 
 - [[How to post an activity?|Add activity]]
 - [[How can I format my description and my activities with Markdown?|Markdown]]
+- [[How to add more than one image to my activity?|Activity images]]
 
 ### Other
 
