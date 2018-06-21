@@ -2,6 +2,7 @@
 
 ### Your profile
 
+- [[How to recover my password, username or email?|Locked out]]
 - [[How to change your profile picture?|Change your profile picture]]
 - [[How to use a different profile picture for each different website?|Change your profile picture]]
 - [[How to block someone?|Block]]
@@ -14,11 +15,14 @@
 - [[How to change the order of my accounts of my profile?|Account ordering]]
 - [[How to delete an account?|Delete account]]
 
+### Activities
+
+- [[How can I format my description and my activities with Markdown?|Markdown]]
+
 ### Other
 
+- [[What should I do if I see something I don't like?|Report]]
 - [[How to add your location on the map?|Map]]
-- [[How can I format my description and my activities with Markdown?|Markdown]]
-- [[How to recover my password, username or email?|Locked out]]
 - [[How to contact the staff team regarding an issue, a suggestion or a bug report?|Contact us]]
 
 # Join the staff & contributors teams
