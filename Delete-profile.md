@@ -14,4 +14,9 @@ We will NOT be able to delete your profile if you contact us using any other way
 - All your followers will not follow you anymore
 - Your location will be removed from the map
 
+### Notes
+
+- If you just want to delete your account (game data) and not your entire profile [[read this|Delete account]]
+- If you want to delete someone else's profile, use the report button on the account and explain why you want it to be deleted.
+
 # **No, we can't recover your profile if you asked to get it deleted.**
