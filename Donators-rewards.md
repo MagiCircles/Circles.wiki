@@ -78,6 +78,20 @@
 
 ### ![Postcard](https://i.imgur.com/dVrruiC.png)
 
+![](https://i.imgur.com/jciG0GC.jpg?2)
+
+- The first time you donate $25 or more, I will **hand-craft a cute postcard for you**. I will draw your favorite character and write a little message just for you, to thank you for your support ![](https://i.imgur.com/QXjRd5h.png)
+- You'll get more postcards once in a while as you keep supporting us!
+- The first card will come from Singapore. Future postcards may come from various countries.
+
+Various drawings in progress for Patreon supporters
+
+![](https://i.imgur.com/QksxwW9.png)
+
+Vietnam cards / Christmas cards
+
+![](https://i.imgur.com/k8fC8Oz.png)
+
 ***
 
 ### ![Keychain](https://i.imgur.com/o4FfCjO.png)
