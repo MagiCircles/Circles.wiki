@@ -96,6 +96,15 @@ Vietnam cards / Christmas cards
 
 ### ![Keychain](https://i.imgur.com/o4FfCjO.png)
 
+![](https://i.imgur.com/hOmhBV1.png)
+
+- The first time you donate $50, you'll receive a **super cute personalized keychain** in the mail!
+- One side will show the logo of the website you supported.
+- The other side will show your favorite card or character.
+- You can tell us your favorite card or character, or let us decide for you :)
+
+![](https://i.imgur.com/T7fSWU9.png)
+
 ***
 
 ### ![T-shirt](https://i.imgur.com/6Bi2Bgv.png)
