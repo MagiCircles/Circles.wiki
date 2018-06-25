@@ -129,4 +129,4 @@ Vietnam cards / Christmas cards
 - The theme of the box and its content will depend on the website you support.
 - All the boxes are unique and we make them just for you. You never know what you'll find inside!
 
-![](https://imgur.com/cFEnfc8)
+![](https://i.imgur.com/cFEnfc8.png)
