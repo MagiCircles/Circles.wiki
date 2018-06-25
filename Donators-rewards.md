@@ -1,4 +1,6 @@
-![Donation page](https://i.imgur.com/BMcWkHn.png)
+### ![Donation page](https://i.imgur.com/BMcWkHn.png)
+
+![](https://i.imgur.com/2OOySOJ.jpg)
 
 - We ![love]() our donators, so on each of our websites, we have a special "thank you" page just for them:
 School Idol Tomodachi donators page
@@ -12,9 +14,11 @@ To help promote our donators' content, we regularly share their links to our fol
 
 ***
 
-![Donator statuses](https://i.imgur.com/Fxmtl3n.png)
+### ![Donator statuses](https://i.imgur.com/Fxmtl3n.png)
 
-- **We ![](https://i.imgur.com/QXjRd5h.png)our donators**,so on each of our websites, we have a special "thank you" page just for them:
+![](https://i.imgur.com/LTluepV.jpg)
+
+- **We ![love](https://i.imgur.com/QXjRd5h.png)our donators**,so on each of our websites, we have a special "thank you" page just for them:
     - [School Idol Tomodachi donators page](https://schoolido.lu/donate/)
     - [Cinderella Producers donators page](https://cinderella.pro/donate/)
     - [Stardust Run donators page](https://stardust.run/donate/)
@@ -26,7 +30,7 @@ To help promote our donators' content, we regularly share their links to our fol
 
 ***
 
-![Monthly donator badges](https://i.imgur.com/TAhxIE5.png)
+### ![Monthly donator badges](https://i.imgur.com/TAhxIE5.png)
 
 ![](https://i.imgur.com/BstXlbx.jpg)
 
@@ -37,16 +41,18 @@ To help promote our donators' content, we regularly share their links to our fol
 
 ***
 
-![Postcard](https://i.imgur.com/dVrruiC.png)
+### ![Postcard](https://i.imgur.com/dVrruiC.png)
 
 ***
 
-![Keychain](https://i.imgur.com/o4FfCjO.png)
+### ![Keychain](https://i.imgur.com/o4FfCjO.png)
 
 ***
 
-![T-shirt](https://i.imgur.com/6Bi2Bgv.png)
+### ![T-shirt](https://i.imgur.com/6Bi2Bgv.png)
+
+![](https://i.imgur.com/MvAD2hv.png)
 
 ***
 
-![Surprise box](https://i.imgur.com/8AZeIvB.png)
+### ![Surprise box](https://i.imgur.com/8AZeIvB.png)
