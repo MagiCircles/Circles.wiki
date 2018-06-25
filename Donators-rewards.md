@@ -111,6 +111,22 @@ Vietnam cards / Christmas cards
 
 ![](https://i.imgur.com/MvAD2hv.png)
 
+- The first time you donate $100, you will receive a **T-shirt** that features the logo and name of the website you support!
+- It's a great way to show your love for your favorite website if you go to anime and video game conventions, or just to share your hobbies with your friends :)
+- Each website you support has 2 different designs: light or dark. You can decide the one you want!
+- It's unisex and will look good on you, no matter your gender identity. You can pick your size among S, M, L, XL, XXL, and 3XL.
+
 ***
 
 ### ![Surprise box](https://i.imgur.com/8AZeIvB.png)
+
+![](https://i.imgur.com/FBjdtTe.png)
+
+- The first time you donate $200 or more, we will **hand-craft a cute surprise box** with:
+    - customized mini cards of your favorite character
+    - snacks from Japan + USA
+    - and many more little surprises!
+- The theme of the box and its content will depend on the website you support.
+- All the boxes are unique and we make them just for you. You never know what you'll find inside!
+
+![](https://imgur.com/cFEnfc8)
