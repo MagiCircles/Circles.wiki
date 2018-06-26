@@ -90,7 +90,7 @@ Various drawings in progress for Patreon supporters
 
 Vietnam cards / Christmas cards
 
-![](https://i.imgur.com/k8fC8Oz.png)
+![](https://i.imgur.com/k8fC8Oz.png?1)
 
 ***
 
