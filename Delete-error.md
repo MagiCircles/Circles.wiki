@@ -16,7 +16,7 @@ If the answer is yes, then you have 2 solutions to delete it:
 
 When you try to delete, you should see a popup that tells you what will automatically deleted as a result of that. Whenever you can, delete them manually.
 
-When you reach under 10 items (for most) or 25 items (for accounts), you will be able to delete.
+When you reach under 10 items (for most) or 25 items (for accounts and activities), you will be able to delete.
 
 #### Ask the staff team
 
