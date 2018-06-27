@@ -2,7 +2,7 @@ You're probably here because you saw this error:
 
 ![](https://i.imgur.com/fKaShI9.png)
 
-The reason why we're not allowing you to delete is because the consequences would be too great. In other words, if you delete it, too many things will be deleted as well.
+The reason why we're not allowing you to delete is because the consequences would be too great. In other words, if you delete it, too many things will be deleted as well. We're not able to recover accidental deletes, so we're really just trying to protect you here.
 
 If you're trying to delete an account, you can read about the consequences [[here|Delete account]].
 
