@@ -33,6 +33,10 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 
 # Next stream(s)
 
+##### #8 July 2nd/3rd
+
+- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180702T1030&msg=Circles%20LIVE%20stream%20%238&font=slab)
+
 ##### #7 June 18th/19th
 
 - Special: Mari's birthday
