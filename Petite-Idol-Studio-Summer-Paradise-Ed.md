@@ -11,7 +11,7 @@ Share your art with the rest of the community, and help us spread excitement for
 
 July 1st - July 31st
 
-[Countdown](https://www.timeanddate.com/countdown/retirement?iso=20180731T21&p0=236&msg=End%20of%20Petite%20Idol%20Studio%20-%20Summer%20Paradise%20Ed.&font=sanserif)
+[Countdown before the end](https://www.timeanddate.com/countdown/retirement?iso=20180731T21&p0=236&msg=End%20of%20Petite%20Idol%20Studio%20-%20Summer%20Paradise%20Ed.&font=sanserif)
 
 ## How to enter?
 
@@ -29,19 +29,13 @@ To enter this contest, all you will need to do is make an activity on a Circles 
 - Minimum of one photo per entry, multiple photos allowed, no max.
 - Multiple entries are allowed, but there will only be one prize per winner.
 - Only activities posted after the contest starts and before the contest ends will count.
+- You can submit videos, texts or any other kind of multimedia, but your entry needs to contain at least one photo.
 - General rules of activities apply.
 - You may enter in a single category or multiple categories. You don't need to specify it.
 
 ## How to Win?
 
 ### Categories
-
-There will be 1 winner + 1 runner-up per category.
-
-Winners per categories will be decided via a vote from staff members and contributors.
-
-Prizes will be distributed based on how many staff points an entry received. The winner with the highest score gets to pick their favorite prize first.
-
 
 
 #### ![Picture Perfect Idol](https://i.imgur.com/2m7O0ma.png)
@@ -81,28 +75,70 @@ At the end, the top 2 activities per website with the most likes will be the 1st
 
 ## Prizes
 
-1st winners for each category (x3) get to choose between:
+There will be 1 winner + 1 runner-up per category.
+
+Winners per categories will be decided via a vote from staff members and contributors.
+
+Prizes will be distributed based on how many staff points an entry received. The winner with the highest score gets to pick their favorite prize first.
+
+### 1st winners for each category (x3) get to choose between:
 
 - 1 black ITA bag with a transparent front
+
+    ![Photo](https://i.imgur.com/SjBZBmn.jpg)
+
 - 1 transparent ITA bag with pockets for items
+
+    ![Photo](https://i.imgur.com/OebtSoa.jpg)
+
 - 1 mini white ITA bag (~2 nendoroids)
+
+    ![Photo](https://i.imgur.com/uf5xA2E.jpg)
+
 - 1 Lumiace Dial live light stick (10 colors)
+
+    ![Photo](https://i.imgur.com/j2MdSAq.png)
+
 - 1 6-pack of mini star transparent acrylic stands
+
+    ![Photo](https://i.imgur.com/HmnIoVq.jpg)
+
 - *If you're not interested in any of the items we have, you can get the 2nd prize instead, or a custom digital drawing or edit*
 
-Runner-up winners for each category (x3) get:
+### Runner-up winners for each category (x3) get:
 
 - 1 print of a custom illustration by one of our artists
+
+    ![Photo](https://i.imgur.com/AhQgJR2.png)
+
 - 1 round/square keychain or round badge featuring the print’s illustration
 
-1st winners per website (x5) get:
+### 1st winners per website (x5) get:
 
 - Their choice of official merch from a selection per license
+
+    Love Live!
+    ![Photo](https://i.imgur.com/pNFXllR.jpg) - ![Photo](https://i.imgur.com/HkDaxxY.jpg)
+
+    BanG Dream!
+    ![Photo](https://i.imgur.com/73sTlSf.jpg)
+    
+    Idolm@ster
+    ![Photo](https://i.imgur.com/8EKeWwV.png)
+    
+    Uta☆Pri
+    ![Photo](https://i.imgur.com/hcr27eU.jpg)
+    
+    Pokémon
+    ![Photo](https://i.imgur.com/Ufyar1y.jpg)
+
 - *If you're not interested in any of the official merch we have, you can get a custom digital drawing or edit instead*
 
-Runner-up winners per website (x5) get:
+### Runner-up winners per website (x5) get:
 
 - A custom digital drawing or edit
+
+    ![Photo](https://i.imgur.com/AhQgJR2.png)
 
 ## FAQ
 
