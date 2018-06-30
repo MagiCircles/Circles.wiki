@@ -1,3 +1,5 @@
+// For Reddit post, just replace "![" with "["
+
 # ![Petite Idol Studio: Summer Paradise Ed.](https://i.imgur.com/d25XTks.png)
 
 Are you ready for another beautiful summer full of idols and fun? So are we! That’s why we’ve decided to celebrate this sunny season with a photography contest!
@@ -58,8 +60,6 @@ After stocking up on merch for so long, today's your time to brag! Show off your
 
 You have until the end of the giveaway to get as many "likes" as you can on your activity. So share it with all your friends to get likes!
 
-At the end, the top 2 activities per website with the most likes will be the 1st and 2nd winners.
-
 - [School Idol Tomodachi](https://schoolido.lu/)
     With Love Live! merch, including Aqours, µ's, PDP idols, and any other side characters or voice actresses.
 - [Bandori Party](https://maji.love/)
@@ -80,6 +80,12 @@ There will be 1 winner + 1 runner-up per category.
 Winners per categories will be decided via a vote from staff members and contributors.
 
 Prizes will be distributed based on how many staff points an entry received. The winner with the highest score gets to pick their favorite prize first.
+
+There will be 1 winner + 1 runner-up per website.
+
+The top 2 activities per website with the most likes will be the 1st and 2nd winners.
+
+In total, we will have 16 winners.
 
 ### 1st winners for each category (x3) get to choose between:
 
