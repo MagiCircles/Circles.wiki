@@ -1,3 +1,5 @@
+// For Reddit post, just replace "![" with "["
+
 # ![Petite Idol Studio: Summer Paradise Ed.](https://i.imgur.com/d25XTks.png)
 
 Are you ready for another beautiful summer full of idols and fun? So are we! That’s why we’ve decided to celebrate this sunny season with a photography contest!
@@ -107,11 +109,13 @@ Prizes will be distributed based on how many staff points an entry received. The
 
 ### Runner-up winners for each category (x3) get:
 
-- 1 print of a custom illustration by one of our artists
+- 1 high quality print of a custom illustration by one of our artists, made just for you
 
-    ![Photo](https://i.imgur.com/AhQgJR2.png)
+- 1 round/square keychain or round badge featuring the same illustration
 
-- 1 round/square keychain or round badge featuring the print’s illustration
+    ![Examples of illustrations by our artists](https://i.imgur.com/AhQgJR2.png)
+    
+    ![Photo of keychains/badges](http://i.imgur.com/CJkU0q8.jpg)
 
 ### 1st winners per website (x5) get:
 
@@ -138,7 +142,7 @@ Prizes will be distributed based on how many staff points an entry received. The
 
 - A custom digital drawing or edit
 
-    ![Photo](https://i.imgur.com/AhQgJR2.png)
+    ![Examples of illustrations by our artists](https://i.imgur.com/AhQgJR2.png)
 
 ## FAQ
 
