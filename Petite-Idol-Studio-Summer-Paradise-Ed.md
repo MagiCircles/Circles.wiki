@@ -1,5 +1,3 @@
-// For Reddit post, just replace "![" with "["
-
 # ![Petite Idol Studio: Summer Paradise Ed.](https://i.imgur.com/d25XTks.png)
 
 Are you ready for another beautiful summer full of idols and fun? So are we! That’s why we’ve decided to celebrate this sunny season with a photography contest!
