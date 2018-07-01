@@ -1,3 +1,5 @@
+![](https://i.imgur.com/N0P9dEG.png)
+
 **Circles is a group of social network websites that provide databases, wiki pages, content tracker, activities, and more!**
 
 All of our websites are non-profit, developed and maintained by volunteer fans like you, and for fan communities. They have no affiliation with the licenses.
