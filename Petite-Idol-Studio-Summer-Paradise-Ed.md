@@ -198,4 +198,4 @@ Yes, you can include whatever you want in the photo as long as it's aligned with
 
 **Any other question?**
 
-Reply in the comments section and we will do our best to help you.
+[[Contact us]] and we will do our best to help you.
