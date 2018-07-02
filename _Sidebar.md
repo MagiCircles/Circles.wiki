@@ -1,5 +1,3 @@
-# User guides
-
 ### Your profile
 
 - [[How to recover my password, username or email?|Locked out]]
