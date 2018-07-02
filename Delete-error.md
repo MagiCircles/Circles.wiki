@@ -20,4 +20,4 @@ When you reach under 10 items (for most) or 25 items (for accounts and activitie
 
 #### Ask the staff team
 
-In some cases, you might not be able to delete them all, or they might be too many to be deleted. In that case, [[Contact us]]. We will be able to help you.
+In some cases, you might not be able to delete them all, or they might be too many to be deleted. In that case, [[Contact us]] with the URL where you got the error. We will be able to help you.
