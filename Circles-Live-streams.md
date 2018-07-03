@@ -40,57 +40,13 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 
 # Past streams
 
-##### #8 July 2nd/3rd
-
-- Host: db0
-- Participants: VioletR, ElysiaSakura, fuzzytipsy
-- [Watch it](https://youtu.be/-J5fz8lqwVk)
-- [Bonus - let's play LLSIF](https://www.youtube.com/watch?v=SfCS356ATBs)
-- [Summary](https://twitter.com/magicircles2/status/1014051428623454208)
-
-##### #7 June 18th/19th
-
-- Host: db0
-- [Watch it](https://www.youtube.com/watch?v=BA8kxmXptmw)
-- [Summary](https://twitter.com/magicircles2/status/1014055795825102848)
-
-##### #6 June 11th/12th
-
-- Host: db0, Masaruta
-- Participants: ekotts
-- Special: Nozomi's birthday
-- [Watch it](https://www.youtube.com/watch?v=sdl1JjTAIg0)
-- [Summary](https://twitter.com/schoolidolu/status/1006467838574411776)
-
-##### #5 June 4th/5th
-
-- Host: db0
-- Participants: LatiDoReMe, ekotts, ElysiaSakura
-- [Watch it](https://www.youtube.com/watch?v=MZfQATF8rh0)
-- [Summary](https://twitter.com/magicircles2/status/1004378307222069250)
-
-##### #4 May 28th/29th
-
-- Host: db0
-- Special: Akihabara tour around Love Live! key locations + live gashapons
-- [Watch it](https://www.youtube.com/watch?v=4SlM0B-uQzs)
-
-##### #3 May 21st/22nd
-
-- Host: db0
-- Participants: ElysiaSakura
-- [Summary](https://twitter.com/magicircles2/status/998785850384179200)
-- [Watch it](https://www.youtube.com/watch?v=ysZyVbD3hmM)
-
-##### #2 May 14th/15th
-
-- Host: db0
-- Participants: violetR, LatiDoReMe, ekotts
-- [Summary](https://twitter.com/magicircles2/status/996282359530979328)
-- [Watch it](https://www.youtube.com/watch?v=gcFkhTSdyEY)
-
-##### #1 May 7th/8th
-
-- Host: db0
-- Participants: LatiDoReMe, ElysiaSakura, ekotts
-- [Watch it](https://www.youtube.com/watch?v=He9q1oSZ9R8)
+| # | Date | Host(s) | Participant(s) | Watch it | Summary |
+|---|------|---------|----------------|----------|---------|
+| 8 | July 2nd/3rd | db0 | VioletR, ElysiaSakura, fuzzytipsy | [Watch it](https://youtu.be/-J5fz8lqwVk) + [Bonus - let's play LLSIF](https://www.youtube.com/watch?v=SfCS356ATBs) | [Summary](https://twitter.com/magicircles2/status/1014051428623454208) |
+| 7 | June 18th/19th | db0 | | [Watch it](https://www.youtube.com/watch?v=BA8kxmXptmw) | [Summary](https://twitter.com/magicircles2/status/1014055795825102848) |
+| 6 | June 11th/12th | db0, Masaruta | ekotts | [Watch it](https://www.youtube.com/watch?v=sdl1JjTAIg0) | Special: Nozomi's birthday - [Summary](https://twitter.com/schoolidolu/status/1006467838574411776) |
+| 5 | June 4th/5th | db0 | LatiDoReMe, ekotts, ElysiaSakura | [Watch it](https://www.youtube.com/watch?v=MZfQATF8rh0) | [Summary](https://twitter.com/magicircles2/status/1004378307222069250) |
+| 4 | May 28th/29th | db0 | [Watch it](https://www.youtube.com/watch?v=4SlM0B-uQzs) | Special: Akihabara tour around Love Live! key locations + live gashapons |
+| 3 | May 21st/22nd | db0 | ElysiaSakura | [Summary](https://twitter.com/magicircles2/status/998785850384179200) | [Watch it](https://www.youtube.com/watch?v=ysZyVbD3hmM) |
+| 2 | May 14th/15th | db0 | VioletR, LatiDoReMe, ekotts | [Summary](https://twitter.com/magicircles2/status/996282359530979328) | [Watch it](https://www.youtube.com/watch?v=gcFkhTSdyEY) |
+| 1 May 7th/8th | db0 | LatiDoReMe, ElysiaSakura, ekotts | [Watch it](https://www.youtube.com/watch?v=He9q1oSZ9R8) | |
