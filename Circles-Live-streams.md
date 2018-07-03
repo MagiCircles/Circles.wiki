@@ -33,17 +33,26 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 
 # Next stream(s)
 
-##### #8 July 2nd/3rd
+##### #9 July 9th/10th
 
-- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180702T1030&msg=Circles%20LIVE%20stream%20%238&font=slab)
-
-##### #7 June 18th/19th
-
-- Special: Mari's birthday
-- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180619T1030&msg=Circles%20LIVE%20stream%20%234&font=slab)
+- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180710T1030&msg=Circles%20LIVE%20stream%20%239&font=slab)
 - [Ask questions](http://bit.ly/circles-ask-questions) *will be answered at the end of the stream*
 
 # Past streams
+
+##### #8 July 2nd/3rd
+
+- Host: db0
+- Participants: VioletR, ElysiaSakura, fuzzytipsy
+- [Watch it](https://youtu.be/-J5fz8lqwVk)
+- [Bonus - let's play LLSIF](https://www.youtube.com/watch?v=SfCS356ATBs)
+- [Summary](https://twitter.com/magicircles2/status/1014051428623454208)
+
+##### #7 June 18th/19th
+
+- Host: db0
+- [Watch it](https://www.youtube.com/watch?v=BA8kxmXptmw)
+- [Summary](https://twitter.com/magicircles2/status/1014055795825102848)
 
 ##### #6 June 11th/12th
 
