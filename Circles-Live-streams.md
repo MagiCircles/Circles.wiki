@@ -33,7 +33,7 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 
 # Next stream(s)
 
-##### #11 July 23rd-24th
+##### #11 July 23rd-24th 2018
 
 - [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180724T1030&msg=Circles%20LIVE%20stream%20%2311&font=slab)
 - [Ask questions](http://bit.ly/circles-ask-questions) *will be answered at the end of the stream*
