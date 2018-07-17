@@ -33,15 +33,17 @@ Anyone can join the chat. You don't need to sign up to watch and participate.
 
 # Next stream(s)
 
-##### #9 July 9th/10th
+##### #11 July 23rd-24th
 
-- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180710T1030&msg=Circles%20LIVE%20stream%20%239&font=slab)
+- [Countdown](https://www.timeanddate.com/countdown/generic?p0=236&iso=20180724T1030&msg=Circles%20LIVE%20stream%20%2311&font=slab)
 - [Ask questions](http://bit.ly/circles-ask-questions) *will be answered at the end of the stream*
 
 # Past streams
 
 | # | Date | Host(s) | Participant(s) | Watch it | Summary |
 |---|------|---------|----------------|----------|---------|
+| 10 | July 16th/17th | db0 | LaTiDoReMe, ekotts | [Watch it](https://www.youtube.com/watch?v=Gy9KDRmzZtY) | [Summary]()
+| 9 | July 9th/10th | db0 | Memoly, VioletR ElysiaSakura, ekotts | soon | soon |
 | 8 | July 2nd/3rd | db0 | VioletR, ElysiaSakura, fuzzytipsy | [Watch it](https://youtu.be/-J5fz8lqwVk) + [Bonus - let's play LLSIF](https://www.youtube.com/watch?v=SfCS356ATBs) | [Summary](https://twitter.com/magicircles2/status/1014051428623454208) |
 | 7 | June 18th/19th | db0 | | [Watch it](https://www.youtube.com/watch?v=BA8kxmXptmw) | [Summary](https://twitter.com/magicircles2/status/1014055795825102848) |
 | 6 | June 11th/12th | db0, Masaruta | ekotts | [Watch it](https://www.youtube.com/watch?v=sdl1JjTAIg0) | Special: Nozomi's birthday - [Summary](https://twitter.com/schoolidolu/status/1006467838574411776) |
