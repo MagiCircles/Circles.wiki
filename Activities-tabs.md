@@ -5,12 +5,15 @@
 - **Hot**: all activities, ordered by our magical formula to make sure you enjoy great content ✨
 
     ↳ We recommend to set this tab as your default (in your settings) if you want to see a good mix of new content and content loved by the community!
+
     ↳ Because the activities are not filtered, we don’t recommend you to visit it if you’re under 18 or not ready to see sensitive content.
 
 - **New**: the latest content that just got posted, unfiltered. Perfect if you want to make sure you see EVERYTHING that gets posted.
 
     ↳ Be careful as you’re browsing it, because you might be the first person who sees these activities!
+
     ↳ We don’t recommend you to visit it if you’re under 18 or not ready to see sensitive content.
+
     ↳ If you see anything that doesn't follow our rules, please help us by reporting it. Learn more: https://bandori.party/help/Report
 
 - **Following**: all the activities posted by the people you follow.
