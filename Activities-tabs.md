@@ -20,7 +20,7 @@
 
     ↳ We don’t recommend you to visit it if you’re under 18 or not ready to see sensitive content.
 
-    ↳ If you see anything that doesn't follow our rules, please help us by reporting it. Learn more: https://bandori.party/help/Report
+    ↳ If you see anything that doesn't follow our rules, please help us by reporting it. [[Learn more about reports|Report]]
 
 ![](https://i.imgur.com/q1qG1Ch.png)
 
