@@ -1,8 +1,16 @@
-We're really sorry to hear that you saw something you didn't like. Here's what you can do if:
+**We're really sorry to hear that you saw something you don't like.**
 
-# It's spam, wrong, incorrect or inappropriate
+Here's what you can do:
 
-Search for a report button. Report buttons generally look like a hand sign.
+# [1] If you don't want to see if because you don't like it personally
+
+You may want to consider blocking the user who submitted the content, for example the activity you don't like. [[Read more about blocking|Block]].
+
+If it's something that's part of the website and not submitted by a specific user, such as a card or event or an element of the interface, we do not offer any way to hide parts of our websites. You may want to look into browser extensions that let you customize the styles of the websites your browse.
+
+# [2] If you think nobody should see it: it's spam, wrong, incorrect or inappropriate
+
+Search for a report button. Report buttons generally look like a warning sign ⚠.
 
 ⚠️  Make sure you report the right thing:
 
@@ -17,6 +25,8 @@ In your report, make sure you provide all the details of what is wrong with what
 Make sure you provide the right reason for your report. If your reason is not listed, it probably means you're not using the right report button. Look for the report button near what you're trying to report.
 
 If you're unsure about how to report something, feel free to [[Contact us]].
+
+# About reports
 
 ### What happens after I submit a report?
 
@@ -34,12 +44,17 @@ If you're unsure about how to report something, feel free to [[Contact us]].
 
 Some sensitive data such as users profiles can only be deleted by a few of our moderators. That's why it might take extra time for these reports to go through.
 
-When an item is removed or edited thanks to your report, you will receive a confirmation email (in your preferred language). The owner of the edited/deleted item will also be notified by email (in their preferred language).
+
+### Where can I see why my content has been reported?
+
+When content is removed or edited thanks to your report, you will receive a confirmation email (in your preferred language). The owner of the edited/deleted item will also be notified by email (in their preferred language).
 
 ![Example emails](https://i.imgur.com/rt1cxHX.png)
 
-# I just don't want to see it
+The email will contain the exact reason why it got edited or deleted.
 
-You may want to consider blocking the user who submitted the content, for example the activity you don't like. [[Read more about blocking|Block]].
+**If you didn't receive any email:**
 
-If it's something that's part of the website and not submitted by a specific user, such as a card or event or an element of the interface, we do not offer any way to hide parts of our websites. You may want to look into brower extensions that let you customize the styles of the websites your browse.
+Go to your [settings](/settings/) and click "Security". Content you own that has been reported less than 30 days ago will be listed, together with the reasons why they were edited/deleted.
+
+![Example settings page](https://i.imgur.com/vPoAnLV.png)
