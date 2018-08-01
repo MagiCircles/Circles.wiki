@@ -1,3 +1,11 @@
+Edit: Some people weren't able to finish their entry on time, so we are adding **5 days** to the deadline.
+
+Make sure you post your entry, and take that extra time to vote for your favorite as well!
+
+[Countdown before the end](https://www.timeanddate.com/countdown/retirement?iso=20180805T21&p0=236&msg=End%20of%20Petite%20Idol%20Studio%20-%20Summer%20Paradise%20Ed.&font=sanserif)
+
+***
+
 # ![Petite Idol Studio: Summer Paradise Ed.](https://i.imgur.com/d25XTks.png)
 
 Are you ready for another beautiful summer full of idols and fun? So are we! That’s why we’ve decided to celebrate this sunny season with a photography contest!
