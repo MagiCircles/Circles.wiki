@@ -8,13 +8,13 @@ And the Maji Love winner of Petite Idol Studio - Summer Paradise Ed. 2018 is...
 
 ...
 
-##  [olivinearc](https://bandori.party/user/9449/olivinearc/)
+##  [murasakiwonder](https://twitter.com/murasakiwonder/)
 
-  47 likes
+  17 likes + 4 retweets = 21 points
 
-  [See original activity](https://bandori.party/activity/3292/I-basically-finished-my-Arisa-itabag-I-want-to-readjust-some-of-the-merch-slightly-so-they-fit/)
+  [See original tweet](https://twitter.com/murasakiwonder/status/1024003430367387648)
 
-![](https://i.bandori.party/u/activities/T4ZqLmWDERoJPhPfdi3nxL3UzdY9GX.jpg)
+![](https://pbs.twimg.com/media/DjX9jvZU0AALr0-.jpg)
 
 ***
 
