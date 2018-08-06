@@ -87,11 +87,9 @@ Winners per categories will be decided via a vote from staff members and contrib
 
 Prizes will be distributed based on how many staff points an entry received. The winner with the highest score gets to pick their favorite prize first.
 
-There will be 1 winner + 1 runner-up per website.
+There will be 1 winner per website.
 
-The top 2 activities per website with the most likes will be the 1st and 2nd winners.
-
-In total, we will have 16 winners.
+The top activity per website with the most likes will be the 1st winner.
 
 ### 1st winners for each category (x3) get to choose between:
 
@@ -148,12 +146,6 @@ In total, we will have 16 winners.
 
 - *If you're not interested in any of the official merch we have, you can get a custom digital drawing or edit instead*
 
-### Runner-up winners per website (x5) get:
-
-- A custom digital drawing or edit
-
-    ![Examples of illustrations by our artists](https://i.imgur.com/AhQgJR2.png)
-
 ## FAQ
 
 **What if it isn’t summer where I live?**
@@ -206,4 +198,4 @@ Yes, you can include whatever you want in the photo as long as it's aligned with
 
 **Any other question?**
 
-[[Contact us]] and we will do our best to help you.
+Reply in the comments section and we will do our best to help you.
