@@ -118,7 +118,7 @@ Example before / after translations of a Bandori member:
 
     ⚠️ If the text in red says "no value", it means it hasn't been translated in English yet, or simply doesn't have a value, so **leave it empty**.
 
-1. You can see the how many terms have the same translation, you can use our duplicator tool.
+1. If many terms have the same value and should have the same translation, you can use our duplicator tool.
 
     For each term, there is a dropdown button with an option to use the "duplicator". It will then show you the terms that can be duplicated.
 
