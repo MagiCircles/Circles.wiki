@@ -23,7 +23,7 @@ There are 2 teams of translators. Follow the right guides based on which team yo
     - [Important technical requirements for POEditor](#important-technical-requirements-for-poeditor)
 - Team Ⓑ **Translations of content in the database for a specific website** (ex: Card names, Idols hobbies) *(only available for Bandori Party at the moment)*
     - [General translations rules](#general-translations-rules)
-- [Website translations guide](#website-translations-guide)
+    - [Website translations guide](#website-translations-guide)
 
 ### General translations rules
 
