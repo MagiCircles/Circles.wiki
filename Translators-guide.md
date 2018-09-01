@@ -39,6 +39,8 @@ Example:
 
 ### POEditor guide
 
+Congratulations, you just joined team Ⓐ **Translations of all the websites' interfaces** (ex: "Home", "Search", "Profile", ...) 🎉
+
 We use a tool called POEditor. It's very easy to use!
 
 If you have any question, feel free to ask the Discord channel.
@@ -73,7 +75,7 @@ If you have any question, feel free to ask the Discord channel.
 
 ### Website translations guide
 
-You just joined the team of translators per website? Congratulations!
+Congratulations, you just joined team Ⓑ ** Translations of content in the database for a specific website** (ex: Card names, Idols hobbies) *(only available for Bandori Party at the moment)* 🎉
 
 Unlike general translators, your job is to provide translations of the data that is present in our database.
 
