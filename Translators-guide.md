@@ -37,6 +37,15 @@ Example:
 
 ***
 
+There are 2 teams of translators:
+
+- Team Ⓐ **Translations of all the websites' interfaces** (ex: "Home", "Search", "Profile", ...)
+- Team Ⓑ ** Translations of content in the database for a specific website** (ex: Card names, Idols hobbies) *(only available for Bandori Party at the moment)*
+
+Follow the following guides based on which team you joined.
+
+***
+
 ### POEditor guide
 
 Congratulations, you just joined team Ⓐ **Translations of all the websites' interfaces** (ex: "Home", "Search", "Profile", ...) 🎉
