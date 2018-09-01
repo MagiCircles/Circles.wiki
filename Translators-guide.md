@@ -118,17 +118,7 @@ Example before / after translations of a Bandori member:
 
     ⚠️ If the text in red says "no value", it means it hasn't been translated in English yet, or simply doesn't have a value, so **leave it empty**.
 
-1. If many terms have the same value and should have the same translation, you can use our duplicator tool.
-
-    For each term, there is a dropdown button with an option to use the "duplicator". It will then show you the terms that can be duplicated.
-
-    ![](https://i.imgur.com/ADubCwa.png)
-
-    For example: 5 costumes were added to celebrate the collab Garupa x Miku. They all have the same name. Thanks to the duplicator, you can enter the name for only for one of them, and let the duplicator copy the name to all the other costumes with the same name!
-
-    ![](https://i.imgur.com/VSUOMfn.png)
-    ![](https://i.imgur.com/4fWZbM2.png)
-    ![](https://i.imgur.com/6h65gyh.png)
+1. Done! The translations are applied right away and there is no manual update required on our side.
 
 #### Particularities
 
@@ -151,3 +141,16 @@ For longer texts, it is allowed to translate more freely. For example, for the d
 
 ![](https://i.imgur.com/o3xyyaT.png)
 
+#### Duplicator tool
+
+If many terms have the same value and should have the same translation, you can use our duplicator tool.
+
+For each term, there is a dropdown button with an option to use the "duplicator". It will then show you the terms that can be duplicated.
+
+![](https://i.imgur.com/ADubCwa.png)
+
+For example: 5 costumes were added to celebrate the collab Garupa x Miku. They all have the same name. Thanks to the duplicator, you can enter the name for only for one of them, and let the duplicator copy the name to all the other costumes with the same name!
+
+![](https://i.imgur.com/VSUOMfn.png)
+![](https://i.imgur.com/4fWZbM2.png)
+![](https://i.imgur.com/6h65gyh.png)
