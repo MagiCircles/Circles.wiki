@@ -2,7 +2,7 @@
 
 # How to join the team?
 
-1. [Click here](https://discord.gg/mehDTsv) to join our discord server. Go to the channel `#ask_permissions_to_join` and say the word "translator" followed by the languages you can speak.
+1. [Click here](https://discord.gg/mehDTsv) to join our discord server. Go to the channel `#ask_permissions_to_join` and say the word `"translator"` followed by the languages you can speak.
 1. The Discord mods will add you to the translators private channel(s) and welcome you (you may need to wait a little bit).
 1. Once you get your access, introduce yourself and the languages you can speak in `#introductions`. The Circles family will be very happy to have you on board ^_^
 1. Follow the instructions in the pinned message of the `#translations` channel. There are 2 teams you can join, and the pinned message will explain to you how to join each team.
