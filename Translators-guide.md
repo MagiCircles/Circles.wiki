@@ -5,7 +5,7 @@
 1. [Click here](https://discord.gg/mehDTsv) to join our discord server. Follow the instructions.
 1. The admins will add you to the translators private channel(s) and welcome you.
 1. Once you get your access, introduce yourself and the languages you can speak. The team(s) will be very happy to have you on board ^_^
-1. Follow the instructions in the pinned message of the Discord translators channel.
+1. Follow the instructions in the pinned message of the Discord translators channel. There are 2 teams you can join, and the pinned message will explain to you how to join each team.
 
 Thank you so much for helping us with the translation of the website! Many people can't understand English very well, so by doing so, you're helping hundreds of people access the information we provide easily and comfortably. You're awesome ♥︎
 
