@@ -49,14 +49,17 @@ Congratulations, you just joined team Ⓐ **Translations of all the websites' in
 
 We use a tool called POEditor. It's very easy to use!
 
-If you have any question, feel free to ask the Discord channel.
+- If you have any question, feel free to ask the Discord channel `#translations`.
 
-- You can get more info about the context in the comments and ask questions in the comments as well:
-![poeditor comments](http://i.imgur.com/Qwrs2xG.png)
+- For the terms that can keep the original English term:
+    - Rewrite the term in English. This way, you'll know which terms you still have to translate.
 
-- If there are no comments, you can ask questions, or you can get an idea of the context by putting your mouse over the sentence. It will tell you the file in which the sentence is.
+- If you don't know where or in which context a term is used:
+    - You can get more info about the context in the comments: ![poeditor comments](http://i.imgur.com/Qwrs2xG.png)
+    - If there are no comments, you can ask questions in the comment section.
+    - You can get an idea of the context by putting your mouse over the sentence. It will tell you the file in which the sentence is.
 
-- For the terms you don't have to translate, thought it will work if you leave the field empty, we recommend you to rewrite the term in English. This way, you'll know which terms you still have to translate. (only in POEditor)
+- **DO NOT use the comments section to suggest alternative translations or ask language-specific questions**. These questions should be asked on the Discord channel. The team who answers the comments section does not speak your language, so any of these questions/suggestions will sadly be ignored.
 
 #### Important technical requirements for POEditor
 
@@ -87,21 +90,45 @@ Unlike general translators, your job is to provide translations of the data that
 
 ⚠️ When you translate in a language, make sure you change the language of the website to the language you're translating to! You can use the "..." dropdown menu to change your language.
 
-When you browse the website, you will notice some extra buttons:
+Example before / after translations of a Bandori member:
 
-![](https://i.imgur.com/0XIp2ye.png) ![](https://i.imgur.com/0FkFgUd.png) ![](https://i.imgur.com/5MhWg7A.png)
+![](https://i.imgur.com/NVCydf8.png)
 
-When you click on them, you will see a form that lets you provide the translations.
+1. In the navbar, you now have a button to access our translation tool:
 
-![](https://i.imgur.com/q5DOG7S.png)
+    ![](https://i.imgur.com/Njqj2CH.png)
 
-The text in red is the original sentence in English.
+    This tool shows you an overview of the status of the translations of the website in the language(s) you speak.
 
-⚠️ If the text in red says "no value", it means it hasn't been translated in English yet, or simply doesn't have a value, so you can leave it empty.
+    ![](https://i.imgur.com/GPe4FKY.png)
+    ![](https://i.imgur.com/9Ykgy5s.png)
 
-You can see the how many terms for each language and each field are missing (for example: Card skill name, idol hobby, etc) using the [Translations page](/translations/).
 
-![](https://i.imgur.com/ClwehGF.png)
+1. Click on each button to access the list of items.
+
+    You will notice some extra buttons:
+
+    ![](https://i.imgur.com/0FkFgUd.png) ![](https://i.imgur.com/5MhWg7A.png)
+
+1. When you click on them, you will see a form that lets you fill in the missing translations!
+
+    ![](https://i.imgur.com/q5DOG7S.png)
+
+    The text in red is the original sentence in English.
+
+    ⚠️ If the text in red says "no value", it means it hasn't been translated in English yet, or simply doesn't have a value, so **leave it empty**.
+
+1. You can see the how many terms have the same translation, you can use our duplicator tool.
+
+    For each term, there is a dropdown button with an option to use the "duplicator". It will then show you the terms that can be duplicated.
+
+    ![](https://i.imgur.com/ADubCwa.png)
+
+    For example: 5 costumes were added to celebrate the collab Garupa x Miku. They all have the same name. Thanks to the duplicator, you can enter the name for only for one of them, and let the duplicator copy the name to all the other costumes with the same name!
+
+    ![](https://i.imgur.com/VSUOMfn.png)
+    ![](https://i.imgur.com/4fWZbM2.png)
+    ![](https://i.imgur.com/6h65gyh.png)
 
 #### Particularities
 
