@@ -1,3 +1,5 @@
+# PART 1
+
 ![Petite Idol Studio - Summer Paradise Ed.](https://i.imgur.com/zSFNumT.png)
 
 And the Maji Love winner of Petite Idol Studio - Summer Paradise Ed. 2018 is...
@@ -31,6 +33,8 @@ Please check them out as well!
 
 We also have 6 more winners coming up for each category. Our staff members will need to vote, which will take a bit of time. So look forward to that!
 
+Edit: Winners announced! [See part 2](#part-2)
+
 ***
 
 See all the other entries on Maji Love:
@@ -46,3 +50,16 @@ See all the other entries on Maji Love:
 ***
 
 [See full details of the contest](http://maji.love/help/Petite%20Idol%20Studio%20Summer%20Paradise%20Ed)
+
+
+***
+***
+***
+***
+***
+***
+***
+***
+
+# PART 2
+
