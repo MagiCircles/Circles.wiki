@@ -8,10 +8,13 @@ We will NOT be able to delete your profile if you contact us using any other way
 
 ### ⚠️ Consequences of deleting your profile ⚠️ 
 
-- All of you accounts will be deleted, including all the items you added to your accounts (cards, event participations, songs, pokédex, etc), and everything else related to your account
+- Your profile will be deleted, so your profile URL will not be accessible anymore
+- Your username will be available to anyone who wants to use it and you won't be able to claim it again in the future
+- All of you accounts will be deleted, including all the items you added to your accounts (cards, event participations, played songs, etc), and everything else related to your account
 - All the activities you posted will be deleted
 - All the activities you "liked" will get unliked
 - All your followers will not follow you anymore
+- All the private messages you sent and received will be deleted
 - Your location will be removed from the map
 
 ### Notes
