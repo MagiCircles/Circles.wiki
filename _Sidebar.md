@@ -16,9 +16,7 @@
 ### Activities
 
 - [[What are the tabs on the homepage about?|Activities tabs]]
-- [[How to post an activity?|Add activity]]
-- [[How can I format my description and my activities with Markdown?|Markdown]]
-- [[How to add more than one image to my activity?|Activity images]]
+- [[What are Activities, and how do I add them?|Create an Activity]]
 
 ### Various website features
 
