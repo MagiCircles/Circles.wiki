@@ -18,9 +18,9 @@ By being a loyal patron, you can look forward to getting our new rewards every t
     - You get a keychain made just for you in the mail
 - When you reach **$100** or more:
     - You become an Idol Ambassador, Veteran Producer, Shining Idol or Extreme Player
-- When you reach **$125** or more:
+- When you reach **$150** or more:
     - You get a T-shirt
-- When you reach **$225** or more:
+- When you reach **$275** or more:
     - You can a personalized surprise box!
 - When you reach **$500** or more:
     - You become an Idol Producer, Ultimate Producer, Shining Super Star or Master Player
