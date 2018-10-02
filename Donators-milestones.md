@@ -18,12 +18,12 @@ By being a loyal patron, you can look forward to getting our new rewards every t
     - You get a keychain made just for you in the mail
 - When you reach **$100** or more:
     - You become an Idol Ambassador, Veteran Producer, Shining Idol or Extreme Player
-- When you reach **$150** or more:
-    - You get a T-shirt
-- When you reach **$275** or more:
+- When you reach **$225** or more:
     - You can a personalized surprise box!
 - When you reach **$500** or more:
     - You become an Idol Producer, Ultimate Producer, Shining Super Star or Master Player
+- When you reach **$625** or more:
+    - You get a T-shirt of the website your support!
 - When you reach **$800** or more:
     - You become the Ultimate Idol Devotee, Idol Master, Shining Saotome or Ultimate Player
     - If you're the first to reach this tier, you get to decide who's the character shown by default on the homepage of the website
