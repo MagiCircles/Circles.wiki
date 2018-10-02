@@ -22,6 +22,8 @@ By being a loyal patron, you can look forward to getting our new rewards every t
     - You can a personalized surprise box!
 - When you reach **$500** or more:
     - You become an Idol Producer, Ultimate Producer, Shining Super Star or Master Player
+- When you reach **625** or more:
+    - You get a T-shirt
 - When you reach **$800** or more:
     - You become the Ultimate Idol Devotee, Idol Master, Shining Saotome or Ultimate Player
     - If you're the first to reach this tier, you get to decide who's the character shown by default on the homepage of the website
