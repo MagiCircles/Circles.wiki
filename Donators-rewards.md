@@ -9,7 +9,7 @@
     - [fr.gl donators page](https://fr.gl/donate/)
     - [Bandori Party donators page](https://bandori.party/donate/)
     - [Maji Love donators page](https://maji.love/donate/)
-- As soon as you donate $5 or more, we will advertise a link of your choice on this page. It can be your Twitter, Tumblr, Twitch, or any other website!
+- We will advertise a link of your choice on this page. It can be your Twitter, Tumblr, Twitch, or any other website!
 - To help promote our donators' content, we regularly share their links to our followers on social media.
 
 ***
@@ -80,7 +80,7 @@
 
 ![](https://i.imgur.com/jciG0GC.jpg?2)
 
-- The first time you donate $25 or more, I will **hand-craft a cute postcard for you**. I will draw your favorite character and write a little message just for you, to thank you for your support ![](https://i.imgur.com/QXjRd5h.png)
+- I will **hand-craft a cute postcard for you**. I will draw your favorite character and write a little message just for you, to thank you for your support ![](https://i.imgur.com/QXjRd5h.png)
 - You'll get more postcards once in a while as you keep supporting us!
 - The first card will come from Singapore. Future postcards may come from various countries.
 
@@ -98,7 +98,7 @@ Vietnam cards / Christmas cards
 
 ![](https://i.imgur.com/hOmhBV1.png)
 
-- The first time you donate $50, you'll receive a **super cute personalized keychain** in the mail!
+- You'll receive a **super cute personalized keychain** in the mail!
 - One side will show the logo of the website you supported.
 - The other side will show your favorite card or character.
 - You can tell us your favorite card or character, or let us decide for you :)
@@ -111,7 +111,7 @@ Vietnam cards / Christmas cards
 
 ![](https://i.imgur.com/MvAD2hv.png)
 
-- The first time you donate $100, you will receive a **T-shirt** that features the logo and name of the website you support!
+- You will receive a **T-shirt** that features the logo and name of the website you support!
 - It's a great way to show your love for your favorite website if you go to anime and video game conventions, or just to share your hobbies with your friends :)
 - Each website you support has 2 different designs: light or dark. You can decide the one you want!
 - It's unisex and will look good on you, no matter your gender identity. You can pick your size among S, M, L, XL, XXL, and 3XL.
@@ -122,11 +122,11 @@ Vietnam cards / Christmas cards
 
 ![](https://i.imgur.com/FBjdtTe.png)
 
-- The first time you donate $200 or more, we will **hand-craft a cute surprise box** with:
+- I will **hand-craft a cute surprise box** with:
     - customized mini cards of your favorite character
     - snacks from Japan + USA
     - and many more little surprises!
 - The theme of the box and its content will depend on the website you support.
-- All the boxes are unique and we make them just for you. You never know what you'll find inside!
+- All the boxes are unique and I make them just for you. You never know what you'll find inside!
 
 ![](https://i.imgur.com/cFEnfc8.png)
