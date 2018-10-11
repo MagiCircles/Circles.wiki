@@ -30,7 +30,7 @@
 
 - **Staff picks**: content curated by yours truly, the staff team!
 
-    ↳ We will generally focus on activities that cover BanG Dream! news you should know about, community events, and truly outstanding fan-made stuff.
+    ↳ We will generally focus on activities that cover the license's news you should know about, community events, and truly outstanding fan-made stuff.
 
 ![](https://i.imgur.com/KUdXs0U.png)
 
