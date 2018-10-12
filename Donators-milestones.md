@@ -1,9 +1,12 @@
 Learn more about how you can get these rewards yourself: [link](https://www.patreon.com/db0company).
 
+![Timeline](https://i.imgur.com/wAWFd5s.png)
+
 By being a loyal patron, you can look forward to getting our new rewards every time you reach one of these tiers:
 
 - When you donate the first time:
     - Your name will appear on our donation page, forever
+
 - When you reach **$5** or more:
     - You can add a link of your choice to our donators page
 - When you reach **$10** or more:
