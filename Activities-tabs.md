@@ -1,3 +1,5 @@
+You can change your default tab in [settings](/settings/#activities).
+
 ![Popular](https://i.imgur.com/djmelaG.png)
 
 - **Popular** (default): activities that have more than a certain amount of likes (amount will vary during testing phase)
