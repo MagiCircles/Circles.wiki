@@ -109,7 +109,7 @@ Sorry :( Regardless, the staff and the community loved your entry so your effort
 
 It depends on the artist or editor who makes the prize, but it generally takes between 2 weeks and 3 months.
 
-## What should I do if I didn't get my prize?
+### What should I do if I didn't get my prize?
 
 Contact the organizers. They'll be able to tell you:
 - the artist or editor assigned to your prize (or that we're still looking for one)
@@ -150,7 +150,7 @@ It can take between 2 weeks and 4 months.
 
 During peak seasons (July-August and December-January), it can take up to 6 months.
 
-## Regular vs Premium shipping
+### Regular vs Premium shipping
 
 The finances manager covers the shipping costs of giveaways thanks to Patreon donations (http://patreon.com/db0company).
 
@@ -169,7 +169,7 @@ Shipping price is different for all packages, but to give you a rough estimate:
 
 If you pick premium shipping, you will be messaged privately with the final price and a PayPal email address for payment transfer. The prize will only be shipped after the payment is received.
 
-## What should I do if I didn't get my prize?
+### What should I do if I didn't get my prize?
 
 Contact the organizers. They'll be able to tell you:
 
