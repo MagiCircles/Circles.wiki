@@ -93,6 +93,8 @@ The giveaway organizers then ask the team of artists and editors. Artists and ed
 
 Sometimes, artists and editors end up not being able to make the prize anymore. If they tell the organizers or if the winner contacts the organizers, another artist or editor will be commissioned right away.
 
+![Digital prizes](https://camo.githubusercontent.com/e875f75a785772ad9ff393e67d339713de24a72e/68747470733a2f2f692e696d6775722e636f6d2f416851674a52322e706e67)
+
 ***
 
 # Winners FAQ
