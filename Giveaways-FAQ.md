@@ -199,6 +199,8 @@ It can take between 2 weeks and 4 months.
 
 During peak seasons (July-August and December-January), it can take up to 6 months.
 
+Note: it won't be shipped right after being announced. See [How long does it take for a **physical** prize to be shipped after a winner is announced?](#how-long-does-it-take-for-a-physical-prize-to-be-shipped-after-a-winner-is-announced).
+
 ### Regular vs Premium shipping
 
 The finances manager covers the shipping costs of giveaways thanks to Patreon donations (http://patreon.com/db0company).
