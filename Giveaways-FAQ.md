@@ -6,7 +6,7 @@ Yes
 
 ## Do I have to pay for shipping?
 
-No, but you can bay for premium shipping if you'd like. See (below)(#regular-vs-premium-shipping).
+No, but you can bay for premium shipping if you'd like. See [below](#regular-vs-premium-shipping).
 
 ## I can't give you my address, can I join?
 
