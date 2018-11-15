@@ -10,7 +10,7 @@ Yes, we ship to all countries.
 
 ## Do I have to pay for shipping?
 
-No, but you can bay for premium shipping if you'd like. See [below](#regular-vs-premium-shipping).
+No, but you can bay for premium shipping if you would like. See [below](#regular-vs-premium-shipping).
 
 ## I can't give you my address, can I join?
 
@@ -22,7 +22,7 @@ Yes! Most of our giveaways include a staff pick winner. A panel of judges will p
 
 ## Can I enter multiple times or combine multiple giveaway entries into one?
 
-Yes, but you'll only get one prize if you win.
+Yes, but you will only get one prize if you win.
 
 ## Can I re-use something I didn't make specifically for this giveaway?
 
@@ -50,7 +50,7 @@ Our community entertainers organize giveaways and other contests to keep the com
 
 ## Can I organize a giveaway myself?
 
-Yes, you're allowed to organize your own giveaway on our website, as long as you follow our general rules.
+Yes, you are allowed to organize your own giveaway on our website, as long as you follow our general rules.
 
 If you want to organize an "official" giveaway, get help from our staff, get reimbursed shipping or be generally more involved, please consider [joining the staff team as a community entertainer](https://goo.gl/forms/EDS5mAZ0eevGlpF82).
 
@@ -79,7 +79,7 @@ We try as much as possible to get the prizes from volunteers, because we want ou
 
 However, our finances manager (db0 at the moment) receives donations from [Patreon](https://patreon.com/db0company) and some of the donations go towards buying prizes and buying supplies to make hand-made prizes.
 
-Donated prizes are always listed as "by XXX" under the prize. If not specified, it means it's our finances manager who bought the prize.
+Donated prizes are always listed as "by XXX" under the prize. If not specified, it means it is our finances manager who bought the prize.
 
 ![Prizes](https://pbs.twimg.com/media/DgnwN2dWsAAoiN-.jpg)
 
@@ -117,7 +117,7 @@ The finances manager goes to buy prizes at the cheapest possible price: in Japan
 
 For example:
 - μ's prizes are harder to find than Aqours
-- Yukina prizes are more expensive than Maya, because she's more popular
+- Yukina prizes are more expensive than Maya, because she is more popular
 - We don't have control over what we get from gachapons :D 
 
 The organizers try to compensate for the lack of official merch by providing hand made prizes, such as keychains, badges, notebooks, etc.
@@ -145,9 +145,9 @@ Check your private messages. You may have to wait up to 24 hours after announcem
 
 ## Do I have to pay for shipping?
 
-No, but you can bay for premium shipping if you'd like. See [below](#regular-vs-premium-shipping).
+No, but you can bay for premium shipping if you would like. See [below](#regular-vs-premium-shipping).
 
-## I didn't win and I'm sad ;_;
+## I didn't win and I am sad ;_;
 
 Sorry :( Regardless, the staff and the community loved your entry so your efforts didn't go to waste at all <3 Please join our next giveaway to try again!
 
@@ -159,8 +159,8 @@ It depends on the artist or editor who makes the prize, but it generally takes b
 
 ### What should I do if I didn't get my **digital** prize?
 
-Contact the organizers. They'll be able to tell you:
-- the artist or editor assigned to your prize (or that we're still looking for one)
+Contact the organizers. They will be able to tell you:
+- the artist or editor assigned to your prize (or that we are still looking for one)
 - the estimated date when the artist or editor think they will be able to finish
 
 If the artist or editor is not answering or is not able to make the prize anymore, we will assign another artist or editor!
@@ -187,7 +187,7 @@ If you can't wait to see what you get, you can check my Instagram *stories* (not
 - The drawing on the letter takes 1-3 weeks to make, depending on how busy IRL + how many other drawings to make
 - Prizes are shipped in batches at the end of each month
 
-In other words, please be patient! I'm doing my best to ship your prize as soon as possible, but it will take some time I can't avoid. Thanks for understanding ♥️
+In other words, please be patient! I am doing my best to ship your prize as soon as possible, but it will take some time I can't avoid. Thanks for understanding ♥️
 
 ℹ️ (Starting November 2018) I will message you when your prize has been shipped!
 
@@ -199,7 +199,7 @@ It can take between 2 weeks and 4 months.
 
 During peak seasons (July-August and December-January), it can take up to 6 months.
 
-Note: it won't be shipped right after being announced. See [How long does it take for a **physical** prize to be shipped after a winner is announced?](#how-long-does-it-take-for-a-physical-prize-to-be-shipped-after-a-winner-is-announced).
+Note: it will not be shipped right after being announced. See [How long does it take for a **physical** prize to be shipped after a winner is announced?](#how-long-does-it-take-for-a-physical-prize-to-be-shipped-after-a-winner-is-announced).
 
 ### Regular vs Premium shipping
 
@@ -222,7 +222,7 @@ If you pick premium shipping, you will be messaged privately with the final pric
 
 ### What should I do if I didn't get my **physical** prize?
 
-Contact the organizers. They'll be able to tell you:
+Contact the organizers. They will be able to tell you:
 
 - if your prize has been shipped yet or not
 - the exact date it was shipped or an approximated date when it will be shipped
