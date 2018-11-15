@@ -1,3 +1,7 @@
+- [Entering giveaways ↓](#entering-giveaways)
+- [Behind the scenes of giveaways ↓](#behind-the-scenes-of-giveaways)
+- [Winners FAQ ↓](#winners-faq)
+
 # Entering giveaways
 
 ## Are giveaways international?
@@ -88,6 +92,8 @@ Whenever someone wins a custom drawing or custom edit, the giveaway organizers a
 The giveaway organizers then ask the team of artists and editors. Artists and editors who feel inspired by the winner's request are commissioned to make the prize.
 
 Sometimes, artists and editors end up not being able to make the prize anymore. If they tell the organizers or if the winner contacts the organizers, another artist or editor will be commissioned right away.
+
+***
 
 # Winners FAQ
 
