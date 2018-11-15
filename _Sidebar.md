@@ -25,6 +25,10 @@
 - [[How to add your location on the map?|Map]]
 - [[How to contact the staff team regarding an issue, a suggestion or a bug report?|Contact us]]
 
+#### Community events
+
+- [[Giveaways FAQ]]
+
 ### Other
 
 - [[How to install Japanese apps?|Install Japanese apps]]
