@@ -95,6 +95,19 @@ Sometimes, artists and editors end up not being able to make the prize anymore. 
 
 ![Digital prizes](https://camo.githubusercontent.com/e875f75a785772ad9ff393e67d339713de24a72e/68747470733a2f2f692e696d6775722e636f6d2f416851674a52322e706e67)
 
+## About cheat
+
+- We automatically disqualifies any entry posted before the giveaway started, which means if you edit an old post the hashtag of a giveaway, you will not be counted as part of the giveaway.
+
+- Entries that don't follow the rules will not be counted as part of the giveaway. This is checked manually.
+    ℹ️ We generally tell you if we think you might not be aware that you didn't follow the rules, so don't worry!
+
+- We automatically detect "cheat likes" which are people who create multiple accounts to give themselves or someone else more likes than they should have. The "cheat likes" are not counted when the **popularity** winners are computed.
+
+- We don't allow people to abuse the edit function to "bump" their entry and get more visibility. If we see that a post is edited repeatedly without adding any content, we will disqualify the entry.
+
+If you suspect any form of cheating, please contact us and we will investigate. We have many ways to be contacted, check our about page.
+
 ***
 
 # Winners FAQ
