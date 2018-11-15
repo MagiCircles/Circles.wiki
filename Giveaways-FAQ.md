@@ -95,6 +95,33 @@ Sometimes, artists and editors end up not being able to make the prize anymore. 
 
 ![Digital prizes](https://camo.githubusercontent.com/e875f75a785772ad9ff393e67d339713de24a72e/68747470733a2f2f692e696d6775722e636f6d2f416851674a52322e706e67)
 
+## Why are there X available prizes but only X winners?
+
+The organizers decide on a list of categories or "ways to win", then decide how many people will be winners.
+
+The total number of winners is based on how popular we expect the giveaway to be. For smaller giveaways that will not have a lot of participants, we may pick one or two, but for biggest giveaways with hundreds of participants, we will try to have more winners. We had up to 20 winners at a time in the past!
+
+Because we don't know how many participants we will have in advance, we try to guess and we adapt throughout the giveaway. For example, a giveaway can be announced with 2 winners, but edited later to get 4 winners!
+
+The prizes, on the other hand, come from a pool of prizes that is shared among all giveaways, including birthday giveaways and special giveaways.
+
+We want the winners to have as many options as possible so they can get something they like, so if, for example, we have 10 different Ruby items, we will allow the winners to get any one of the 10 items they want. The remaining items will be available for future winners in future giveaways!
+
+In other words, the number of winners and the number of prizes are unrelated and both have their own reasons to be what they are.
+
+## Birthday giveaways: Why is there only 3 prizes for Eli but 10 for Ruby?
+
+See [Who provides the physical prizes?](#who-provides-the-physical-prizes).
+
+The finances manager goes to buy prizes at the cheapest possible price: in Japan, second hand, from gachapons, etc. Though they try to get prizes for each idol equally, some are just less available or more expensive than others.
+
+For example:
+- μ's prizes are harder to find than Aqours
+- Yukina prizes are more expensive than Maya, because she's more popular
+- We don't have control over what we get from gachapons :D 
+
+The organizers try to compensate for the lack of official merch by providing hand made prizes, such as keychains, badges, notebooks, etc.
+
 ## About cheat
 
 - We automatically disqualifies any entry posted before the giveaway started, which means if you edit an old post the hashtag of a giveaway, you will not be counted as part of the giveaway.
