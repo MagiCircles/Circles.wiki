@@ -103,7 +103,7 @@ Check your private messages. You may have to wait up to 24 hours after announcem
 
 ## Do I have to pay for shipping?
 
-No, but you can bay for premium shipping if you'd like. See (below)(#regular-vs-premium-shipping).
+No, but you can bay for premium shipping if you'd like. See [below](#regular-vs-premium-shipping).
 
 ## I didn't win and I'm sad ;_;
 
