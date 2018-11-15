@@ -139,10 +139,11 @@ If you can't wait to see what you get, you can check my Instagram *stories* (not
 
 ### How long does it take for a prize to be shipped after a winner is announced?
 
-★ Staff picks have to be announced first (1-2 weeks after the giveaway ends to allow judges to vote)
-★ ALL winners must fill the form first
-★ The drawing on the letter takes 1-3 weeks to make, depending on how busy IRL + how many other drawings to make
-★ Prizes are shipped in batches at the end of each month
+- Staff picks have to be announced first (1-2 weeks after the giveaway ends to allow judges to vote)
+
+- ALL winners must fill the form first
+- The drawing on the letter takes 1-3 weeks to make, depending on how busy IRL + how many other drawings to make
+- Prizes are shipped in batches at the end of each month
 
 In other words, please be patient! I'm doing my best to ship your prize as soon as possible, but it will take some time I can't avoid. Thanks for understanding ♥️
 
