@@ -151,7 +151,7 @@ In other words, please be patient! I'm doing my best to ship your prize as soon 
 
 ![](https://lh6.googleusercontent.com/CmtP5cpvD-JuHpQ2airtgAHWOQW8I3JUqEiRwuAUYxxr2VE4OPHR1QYMRwtv7v9DGgk3CibScA=w1435)
 
-## How long does it take for a prize to arrive after it has been shipped?
+### How long does it take for a prize to arrive after it has been shipped?
 
 It can take between 2 weeks and 4 months.
 
