@@ -6,7 +6,7 @@
 
 ## Are giveaways international?
 
-Yes
+Yes, we ship to all countries.
 
 ## Do I have to pay for shipping?
 
@@ -34,7 +34,7 @@ For images, follow [[this guide|Activity images]]. For anything else, include an
 
 ## Do I have to post in English?
 
-No, any language is fine.
+No, any language is accepted.
 
 ## How can I thank you for your amazing work organizing these giveaways?
 
@@ -109,7 +109,7 @@ We want the winners to have as many options as possible so they can get somethin
 
 In other words, the number of winners and the number of prizes are unrelated and both have their own reasons to be what they are.
 
-## Birthday giveaways: Why is there only 3 prizes for Eli but 10 for Ruby?
+## Birthday giveaways: Why is there X prizes for Ruby but only X for Eli?
 
 See [Who provides the physical prizes?](#who-provides-the-physical-prizes).
 
@@ -153,11 +153,11 @@ Sorry :( Regardless, the staff and the community loved your entry so your effort
 
 ## Winners of digital prizes
 
-### How long will it take to get my prize?
+### How long will it take to get my **digital** prize?
 
 It depends on the artist or editor who makes the prize, but it generally takes between 2 weeks and 3 months.
 
-### What should I do if I didn't get my prize?
+### What should I do if I didn't get my **digital** prize?
 
 Contact the organizers. They'll be able to tell you:
 - the artist or editor assigned to your prize (or that we're still looking for one)
@@ -169,7 +169,7 @@ We have many ways to be contacted. Check the about page.
 
 ## Winners of physical prizes
 
-### Sneak peek 👀 
+### Sneak peek of **physical** prizes 👀 
 
 [For prizes shipped by db0]
 
@@ -179,7 +179,7 @@ If you can't wait to see what you get, you can check my Instagram *stories* (not
 
 ![Progress of making a prize, example of shipped prizes](https://lh3.googleusercontent.com/k94U3cFA_eELQA8pLCYN3ctLRSEzcrM_kfoP3yRy4fXytodr6IfpkHnEOLvpbGW5RuccPbgoaw=w740)
 
-### How long does it take for a prize to be shipped after a winner is announced?
+### How long does it take for a **physical** prize to be shipped after a winner is announced?
 
 - Staff picks have to be announced first (1-2 weeks after the giveaway ends to allow judges to vote)
 
@@ -193,7 +193,7 @@ In other words, please be patient! I'm doing my best to ship your prize as soon 
 
 ![](https://lh6.googleusercontent.com/CmtP5cpvD-JuHpQ2airtgAHWOQW8I3JUqEiRwuAUYxxr2VE4OPHR1QYMRwtv7v9DGgk3CibScA=w1435)
 
-### How long does it take for a prize to arrive after it has been shipped?
+### How long does it take for a **physical** prize to arrive after it has been shipped?
 
 It can take between 2 weeks and 4 months.
 
@@ -218,7 +218,7 @@ Shipping price is different for all packages, but to give you a rough estimate:
 
 If you pick premium shipping, you will be messaged privately with the final price and a PayPal email address for payment transfer. The prize will only be shipped after the payment is received.
 
-### What should I do if I didn't get my prize?
+### What should I do if I didn't get my **physical** prize?
 
 Contact the organizers. They'll be able to tell you:
 
