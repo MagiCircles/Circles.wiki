@@ -91,6 +91,13 @@ However, the organizers of the giveaway (generally the community entertainers) a
 
 Members of the judges panel are allowed to enter and win prizes, but they are not allowed to vote for themselves or ask others to vote for them. We pick our judges carefully to be able to trust them.
 
+|  | Can enter | Can receive honorable mentions | Can receive winning award/title | Can win prize(s) | Can judge and pick winners |
+|-|-|-|-|-|-|
+| Organizers of the giveaway (generally community entertainers) | ✅ | ✅ | ❌ | ❌ | ✅ (not for themselves) |
+| Other staff members | ✅ | ✅ | ✅ | ✅ | ✅ (not for themselves) |
+| Judges | ✅ | ✅ | ✅ | ✅ | ✅ (not for themselves) |
+| Other | ✅ | ✅ | ✅ | ✅ | ❌ |
+
 ## Who provides the physical prizes?
 
 We try as much as possible to get the prizes from volunteers, because we want our giveaways to be by the community and for the community.
