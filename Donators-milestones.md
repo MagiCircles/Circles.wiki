@@ -28,5 +28,4 @@ By being a loyal patron, you can look forward to getting our new rewards every t
     - You can a personalized surprise box!
 - When you reach **$800** or more:
     - You become the Ultimate Idol Devotee, Idol Master, Shining Saotome or Ultimate Player
-    - If you're the first to reach this tier, you get to decide who's the character shown by default on the homepage of the website
-    - You get to ask for a feature of your choice to be developed on the website
+    - If you're the first to reach this "ultimate" tier, you get to decide, among all the characters in the game, who should be the one displayed by default on the homepage, for an entire year. This is what we call "**ultimate devotion**". 
