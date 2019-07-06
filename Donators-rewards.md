@@ -9,6 +9,7 @@
     - [fr.gl donators page](https://fr.gl/donate/)
     - [Bandori Party donators page](https://bandori.party/donate/)
     - [Maji Love donators page](https://maji.love/donate/)
+    - [Starlight Academy donators page](https://starlight.academy/donate/)
 - We will advertise a link of your choice on this page. It can be your Twitter, Tumblr, Twitch, or any other website!
 - To help promote our donators' content, we regularly share their links to our followers on social media.
 
@@ -27,6 +28,13 @@
     - $100 or more: Idol Ambassador ![](https://i.imgur.com/htnpq7N.png)
     - $500 or more: Idol Producer ![](https://i.imgur.com/lleEpOa.png)
     - $800 or more: Ultimate Idol Devotee ![](https://i.imgur.com/lleEpOa.png)
+
+- [Starlight Academy](https://starlight.academy/) donator statuses:
+    - $10 or more: Seisho student ![](https://i.imgur.com/91K1SAG.png)
+    - $50 or more: Revue performer ![](https://i.imgur.com/1jDayE3.png)
+    - $100 or more: Play stage manager ![](https://i.imgur.com/htnpq7N.png)
+    - $500 or more: Revue producer ![](https://i.imgur.com/lleEpOa.png)
+    - $800 or more: Starlight reached ![](https://i.imgur.com/lleEpOa.png)
 
 - [Cinderella Producers](https://cinderella.pro/) donator statuses:
     - $10 or more: Skilled Producer ![](https://i.imgur.com/91K1SAG.png)
@@ -115,6 +123,8 @@ Vietnam cards / Christmas cards
 - It's a great way to show your love for your favorite website if you go to anime and video game conventions, or just to share your hobbies with your friends :)
 - Each website you support has 2 different designs: light or dark. You can decide the one you want!
 - It's unisex and will look good on you, no matter your gender identity. You can pick your size among S, M, L, XL, XXL, and 3XL.
+
+![Examples of printed t-shirts](https://i.imgur.com/19KdjxE.jpg)
 
 ***
 
