@@ -1,28 +1,30 @@
-**Staff**
+Shortcuts:
 
-- [![Manager](https://i.imgur.com/W1vls48.png) Manager](#manager)
-- [![Circles Manager](https://i.imgur.com/4BEhMnj.png) Circles manager](#circles-manager)
-- [![Finance manager](https://i.imgur.com/cRSpdEX.png) Finance manager](#finance-manager)
-- [![Database maintainer](https://i.imgur.com/zdu6Yhe.png) Database maintainer](#database-maintainer)
-- [![Database maintainer (API)](https://i.imgur.com/4PVdija.png) Database maintainer (API)](#database-maintainer-api)
-- [![Community manager](https://i.imgur.com/toQklG1.png) Community manager](#community-manager)
-- [![Community manager (Twitter)](https://i.imgur.com/pHamHNC.png) Community manager (Twitter)](#community-manager-twitter)
-- [![External communication](https://i.imgur.com/O3nD8vA.png) External communication](#external-communication)
-- [![Support](https://i.imgur.com/F1oqTMt.png) Support](#support)
-- [![Moderator (Active)](https://i.imgur.com/6jcwbB3.png) Moderator (Active)](#moderator-active)
-- [![Moderator (Decisive)](https://i.imgur.com/fhpZV1X.png) Moderator (Decisive)](#moderator-decisive)
-- [![Community entertainer](https://i.imgur.com/S8oM7Pu.png) Community entertainer](#community-entertainer)
-- [![Backup staff](https://i.imgur.com/eZB7NeW.png) Backup staff](#backup-staff)
+#### **[Staff](#staff-1)**
 
-**Contributors**
+[![Manager](https://i.imgur.com/W1vls48.png) Manager](#-manager-)
+ ⏤ [![Circles Manager](https://i.imgur.com/4BEhMnj.png) Circles manager](#-circles-manager-)
+ ⏤ [![Finance manager](https://i.imgur.com/cRSpdEX.png) Finance manager](#-finance-manager-)
+ ⏤ [![Database maintainer](https://i.imgur.com/zdu6Yhe.png) Database maintainer](#-database-maintainer-)
+ ⏤ [![Database maintainer (API)](https://i.imgur.com/4PVdija.png) Database maintainer (API)](#-database-maintainer⏤1)
+ ⏤ [![Community manager](https://i.imgur.com/toQklG1.png) Community manager](#-community-manager-)
+ ⏤ [![Community manager (Twitter)](https://i.imgur.com/pHamHNC.png) Community manager (Twitter)](#-community-manager⏤1)
+ ⏤ [![External communication](https://i.imgur.com/O3nD8vA.png) External communication](#-external-communication-)
+ ⏤ [![Support](https://i.imgur.com/F1oqTMt.png) Support *(also known as Social media assistant)*](#-support⏤also-known-as-social-media-assistant)
+ ⏤ [![Moderator (Active)](https://i.imgur.com/6jcwbB3.png) Moderator (Active)](#-moderator⏤1)
+ ⏤ [![Moderator (Decisive)](https://i.imgur.com/fhpZV1X.png) Moderator (Decisive)](#-moderator⏤1)
+ ⏤ [![Community entertainer](https://i.imgur.com/S8oM7Pu.png) Community entertainer](#-community-entertainer-)
+ ⏤ [![Backup staff](https://i.imgur.com/eZB7NeW.png) Backup staff](#-backup-staff-)
 
-- [![Moderator (Discord)](https://i.imgur.com/S6CIkvL.png) Moderator (Discord)](#moderator-discord)
-- [![Translator](https://i.imgur.com/07B9bcp.png) Translator](#translator)
-- [![Graphic designer](https://i.imgur.com/muZB3ve.png) Graphic designer](#graphic-designer)
-- [![Artist](https://i.imgur.com/e5v9N9I.png) Artist](#artist)
-- [![Developer](https://i.imgur.com/qapRQcR.png) Developer](#developer)
-- [![System administrator](https://i.imgur.com/DAWfVmE.png) System administrator](#system-administrator)
-- [![β-tester](https://i.imgur.com/VHCk1ej.png) β-tester](#-tester)
+#### [**Contributors**](#contributors-1)
+
+[![Moderator (Discord)](https://i.imgur.com/S6CIkvL.png) Moderator (Discord)](#-circles-discord-moderator-)
+ ⏤ [![Translator](https://i.imgur.com/07B9bcp.png) Translator](#-circles-translator-)
+ ⏤ [![Graphic designer](https://i.imgur.com/muZB3ve.png) Graphic designer](#-circles-graphic-designer-)
+ ⏤ [![Artist](https://i.imgur.com/e5v9N9I.png) Artist](#-circles-artist-)
+ ⏤ [![Developer](https://i.imgur.com/qapRQcR.png) Developer](#-circles-developer-)
+ ⏤ [![System administrator](https://i.imgur.com/DAWfVmE.png) System administrator](#-system-administrator-)
+ ⏤ [![β-tester](https://i.imgur.com/VHCk1ej.png) β-tester](#-β-tester-)
 
 
 ***
