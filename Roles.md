@@ -1,3 +1,32 @@
+**Staff**
+
+- [![Manager](https://i.imgur.com/W1vls48.png) Manager](#manager)
+- [![Circles Manager](https://i.imgur.com/4BEhMnj.png) Circles manager](#circles-manager)
+- [![Finance manager](https://i.imgur.com/cRSpdEX.png) Finance manager](#finance-manager)
+- [![Database maintainer](https://i.imgur.com/zdu6Yhe.png) Database maintainer](#database-maintainer)
+- [![Database maintainer (API)](https://i.imgur.com/4PVdija.png) Database maintainer (API)](#database-maintainer-api)
+- [![Community manager](https://i.imgur.com/toQklG1.png) Community manager](#community-manager)
+- [![Community manager (Twitter)](https://i.imgur.com/pHamHNC.png) Community manager (Twitter)](#community-manager-twitter)
+- [![External communication](https://i.imgur.com/O3nD8vA.png) External communication](#external-communication)
+- [![Support](https://i.imgur.com/F1oqTMt.png) Support](#support)
+- [![Moderator (Active)](https://i.imgur.com/6jcwbB3.png) Moderator (Active)](#moderator-active)
+- [![Moderator (Decisive)](https://i.imgur.com/fhpZV1X.png) Moderator (Decisive)](#moderator-decisive)
+- [![Community entertainer](https://i.imgur.com/S8oM7Pu.png) Community entertainer](#community-entertainer)
+- [![Backup staff](https://i.imgur.com/eZB7NeW.png) Backup staff](#backup-staff)
+
+**Contributors**
+
+- [![Moderator (Discord)](https://i.imgur.com/S6CIkvL.png) Moderator (Discord)](#moderator-discord)
+- [![Translator](https://i.imgur.com/07B9bcp.png) Translator](#translator)
+- [![Graphic designer](https://i.imgur.com/muZB3ve.png) Graphic designer](#graphic-designer)
+- [![Artist](https://i.imgur.com/e5v9N9I.png) Artist](#artist)
+- [![Developer](https://i.imgur.com/qapRQcR.png) Developer](#developer)
+- [![System administrator](https://i.imgur.com/DAWfVmE.png) System administrator](#system-administrator)
+- [![β-tester](https://i.imgur.com/VHCk1ej.png) β-tester](#-tester)
+
+
+***
+
 ![](https://i.imgur.com/0yUTDM6.png)
 
 # Staff
@@ -299,3 +328,13 @@ Help make the server more organized and clean it up, but also make it more fun!
 |<ul><li>keep the channels SFW, respectful, nice and positive</li><li>regularly cleanup the server from intruders (non staff / non contributors)</li><li>create channels, emotes, bots</li><li>create, regulate, and enforce rules</li></ul>|<ul><li>have been a member of the Circles server for a significant amount of time (as a staff or contributor)</li><li>have experience with Discord management</li><li>have some time on your hands and enjoy lurking</li></ul>|
 
 **↠ [[Discord moderators guide]]**
+
+![](https://i.imgur.com/FpKQmZS.png)
+
+### ★ β-tester ★
+
+Beta testers have access to features before everybody else!
+
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>Test new features thoroughly before we release them</li><li>Report any bug you find and share suggestions</li></ul> | <ul><li>You're good at finding bugs, you like exploring features, you're a hacker, you like trying to break sites or test their limits</li><li>You have a background in computer security and system reliability</li><li>You're very familiar with Circles websites or the MagiCircles framework</li><li>You're good at design and UX</li></ul> |
