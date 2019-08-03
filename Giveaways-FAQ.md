@@ -134,7 +134,7 @@ We want the winners to have as many options as possible so they can get somethin
 
 In other words, the number of winners and the number of prizes are unrelated and both have their own reasons to be what they are.
 
-## Birthday giveaways: Why is there X prizes for Ruby but only X for Eli?
+## Birthday giveaways: Why is there X prizes for Y but only X for Z?
 
 See [Who provides the physical prizes?](#who-provides-the-physical-prizes).
 
