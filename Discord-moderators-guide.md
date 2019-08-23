@@ -4,11 +4,22 @@
 
 ### ✅ Grant roles
 
-- Check the messages in the #ask_permissions_to_join channel
+- Check the messages in the #ask_for_roles channel
 - Whenever someone asks for a role, give them the role
-    - For staff roles, make sure you give both "staff" and "website staff" (example: "bandori party staff")
-    - For translators roles, make sure you give both "translators" and "language speakers" (example: "russian speakers" - create the role if it doesn't exist)
-- ⚠️ After giving a role, go to the main channel for that role and say "Welcome @username" (with @username being the user who just received the permission). This will let the rest of the staff team know a new member joined
+
+| Keyword | Role(s) to give | Message to send | In channel |
+|---------|-----------------|-----------------|------------|
+| `artist` | `@🎨 artists`  | Welcome @{newuser}! Thank you for volunteering as an Artist 🎨! Please read the pinned message 📌 which explains everything you need to know. If you have an questions regarding starting or how everything works feel free and ask or @ me (I will help to the best of my ability) 💕 | `#🎨🖼art_requests` |
+| `designer` | `@🖼 designers` | Welcome @{newuser}! Thank you for volunteering as a Designer 🖼! Please read the pinned message 📌 which explains everything you need to know. If you have an questions regarding starting or how everything works feel free and ask or @ me (I will help to the best of my ability) 💕 | `#🎨🖼art_requests` |
+| `translator {language}` |  `@🌏 translators` `@🏳{language} speakers` (the language they specified!) | @{newuser} thank you for joining us as a {language} translator 🗺! Be sure to check in with the pinned 📌 message to see what we do here, and follow any instructions given! If you have any questions, feel free to ask and @ me 💕 | `#🌍translations`  |
+| `developer` | `@💻 developers` | Howdy @{newuser}! Thank you volunteering as a developer 💻! Please check the pinned message 📌and answer the questions here. If you have any questions don't be afraid to @ me 💕 | `#💻code_contributions` |
+| `patreon {site}` | `@❤️ patrons ` | Welcome @{newuser}! We're so happy to see you here~ This is a casual channel for our Patreon supporters. You also have access to the rest of Circles staff & contributors channels, so feel free to participate if you'd like! If you have any question, don't be afraid to @ me 💕 | `#💖patreon` |
+| `staff {site} | `@👩‍💻 staff` `@👩‍🔬 {site} staff` (the site they specified!) | Welcome @{newuser}! Thank you for joining us. Check the channels under the `⎯⎯⎯⎯ 🔒 {site} ⎯⎯⎯⎯` category to meet the team there! Feel free to @ me if you have any question 💕 | `#lounge` |
+| `judge` | `@👩‍⚖️ judges panel` | Welcome @{newuser}! Thank you for joining us! You can check for judging in progress or future judging in #announcements. Let me know here if you have any question! | `#🎁giveaways_sukutomo` |
+
+- **⚠️ Important!!**
+    - There should never be someone with a `@🌏 translators` role but without a `@🏳{language} speakers` role (create language role if needed)!
+    - There should never be someone with a `@👩‍💻 staff` role but without a `@👩‍🔬 {site} staff` role!
 
 ### ✅ Prune members
 
