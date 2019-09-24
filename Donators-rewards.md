@@ -10,6 +10,7 @@
     - [Bandori Party donators page](https://bandori.party/donate/)
     - [Maji Love donators page](https://maji.love/donate/)
     - [Starlight Academy donators page](https://starlight.academy/donate/)
+    - [Idol Story donators page](https://idol.st/donate/)
 - We will advertise a link of your choice on this page. It can be your Twitter, Tumblr, Twitch, or any other website!
 - To help promote our donators' content, we regularly share their links to our followers on social media.
 
@@ -50,6 +51,13 @@
     - $500 or more: Master Player ![](https://i.imgur.com/lleEpOa.png)
     - $800 or more: Ultimate Player ![](https://i.imgur.com/lleEpOa.png)
 
+- [Idol Story](https://idol.st/) donator statuses:
+    - $10 or more: Idol Supporter ![](https://i.imgur.com/91K1SAG.png)
+    - $50 or more: Idol Lover ![](https://i.imgur.com/1jDayE3.png)
+    - $100 or more: Idol Ambassador ![](https://i.imgur.com/htnpq7N.png)
+    - $500 or more: Idol Producer ![](https://i.imgur.com/lleEpOa.png)
+    - $800 or more: Ultimate Idol Devotee ![](https://i.imgur.com/lleEpOa.png)
+
 - [Maji Love](https://maji.love/) donator statuses:
     - $10 or more: Shining Student ![](https://i.imgur.com/91K1SAG.png)
     - $50 or more: Shining Master Course ![](https://i.imgur.com/1jDayE3.png)
@@ -80,7 +88,7 @@
 - Collect different donator badges every month!
 - The latest special badges you received will appear on top of your profile. All your badges will be listed under the "Badges" tab.
 - The top 3 donators will get a different, unique badge! See [Ranking Rewards](https://patreon.com/db0company/).
-- *Note: Badges are not visible on School Idol Tomodachi yet, but they will be added retroactively in the future when the feature gets implemented. All our other websites have the badges already.*
+- *Note: Badges are not available on School Idol Tomodachi.*
 
 ***
 
