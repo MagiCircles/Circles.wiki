@@ -14,7 +14,7 @@
 | `translator {language}` |  `@🌏 translators` `@🏳{language} speakers` (the language they specified!) | @{newuser} thank you for joining us as a {language} translator 🗺! Be sure to check in with the pinned 📌 message to see what we do here, and follow any instructions given! If you have any questions, feel free to ask and @ me 💕 | `#🌍translations`  |
 | `developer` | `@💻 developers` | Howdy @{newuser}! Thank you volunteering as a developer 💻! Please check the pinned message 📌and answer the questions here. If you have any questions don't be afraid to @ me 💕 | `#💻code_contributions` |
 | `patreon {site}` | `@❤️ patrons ` | Welcome @{newuser}! We're so happy to see you here~ This is a casual channel for our Patreon supporters. You also have access to the rest of Circles staff & contributors channels, so feel free to participate if you'd like! If you have any question, don't be afraid to @ me 💕 | `#💖patreon` |
-| `staff {site}` | `@👩‍💻 staff` `@👩‍🔬 {site} staff` (the site they specified!) | Welcome @{newuser}! Thank you for joining us. Check the channels under the `⎯⎯⎯⎯ 🔒 {site} ⎯⎯⎯⎯` category to meet the team there! Feel free to @ me if you have any question 💕 | `#lounge` |
+| `staff {site}` | `@👩‍💻 staff` `@👩‍🔬 {site} staff` (the site they specified!) | Welcome @{newuser}! Thank you for joining us. Check the channels under the `⎯⎯⎯⎯ 🔒 {site} ⎯⎯⎯⎯` category to meet the team there! Feel free to @ me if you have any question 💕 | `#staff_{site}` |
 | `judge` | `@👩‍⚖️ judges panel` | Welcome @{newuser}! Thank you for joining us! You can check for judging in progress or future judging in #announcements. Let me know here if you have any question! | `#🎁giveaways_sukutomo` |
 
 - **⚠️ Important!!**
