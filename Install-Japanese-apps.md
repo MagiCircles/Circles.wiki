@@ -3,6 +3,8 @@ This guide allows you to download apps directly from the stores, so you only hav
 - [Android](#android)
 - [iOS](#ios)
 
+⚠️ This guide was written a long time ago and hasn't been fully re-tested as of 2019. If you would like to help us update this guide, please [contact us](/about/#contact). Thank you!
+
 Android
 ===
 
