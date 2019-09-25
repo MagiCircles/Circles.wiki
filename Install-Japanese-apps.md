@@ -8,6 +8,12 @@ This guide allows you to download apps directly from the stores, so you only hav
 Android
 ===
 
+### Option 1
+
+Install [QooApp](https://apps.qoo-app.com/en) and follow the instructions there.
+
+### Option 2
+
 - Install [TunnerBear](https://play.google.com/store/apps/details?id=com.tunnelbear.android)
 
 _(you can also use an other VPN app if you want)_
