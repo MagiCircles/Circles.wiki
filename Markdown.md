@@ -14,4 +14,4 @@
 | `![Image](http://via.placeholder.com/100x100)` | ![Image](http://via.placeholder.com/100x100) |
 | `[![Image with a link](http://via.placeholder.com/100x100)](http://schoolido.lu/)` | [![Image](http://via.placeholder.com/100x100)](http://schoolido.lu/) |
 | `[color=blue]text in blue[/color]` | ![](https://i.imgur.com/rwA72Cw.png) |
-| `[YouTube video](https://www.youtube.com/watch?v=dQw4w9WgXcQ) | ![](https://i.imgur.com/hvrAoSh.png) |
+| `[YouTube video](https://www.youtube.com/watch?v=dQw4w9WgXcQ)` | ![](https://i.imgur.com/hvrAoSh.png) |
