@@ -6,15 +6,14 @@
 
 **This feature is only available on:*
 
-- *[Bandori Party](https://bandori.party/)*
-- *[Cinderella Producers](https://cinderella.pro/)*
-- *[Starlight Academy](https://starlight.academy/)*
-- *[Idol Story](https://idol.st/)*
-
+# *[Bandori Party](https://bandori.party/)*
 ![Preview on Bandori Party](https://i.imgur.com/FgvRzEz.png)
 
+# *[Cinderella Producers](https://cinderella.pro/)*
 ![Preview on Cinderella Producers](https://i.imgur.com/A7qUDkT.png)
 
+# *[Starlight Academy](https://starlight.academy/)*
 ![Preview on Starlight Academy](https://i.imgur.com/5f62EOe.png)
 
+# *[Idol Story](https://idol.st/)*
 ![Preview on Idol Story](https://i.imgur.com/yXZF3ob.png)
