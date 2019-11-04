@@ -10,7 +10,9 @@ Whether it be sharing your recent in-game achievements, stating your thoughts on
 + 🇲↓ Markdown Formatting
 
 You know that you're well-equipped to share your story with everyone else!
+
 # How to Post an Activity
+
 To post an activity, you must be logged into your account on this website. If you aren't logged in, go signup or login [HERE](https://bandori.party/login/) first.
 
 Afterwards, head on over to 1 of 3 places:
@@ -40,17 +42,4 @@ To learn more about viewing activities, go [HERE](https://github.com/MagiCircles
 
 # Formatting
 
-Circles sites uses Markdown formatting for your activities! If you want to format your posts, here's a quick guide:
-
-| Syntax | Result |
------------|-----------|
-| `**Bold**`` | **Bold** |
-| `*Italic*`` | *Italic* |
-| `~~Strike-through~~`` | ~~Strike-through~~ |
-| `# Big Title`` | <h1>Big Title</h1> |
-| ` ### Medium Title``| <h3> Medium Title </h3> |
-| ` ##### Small Title``| <h6> Small Title </h6> |
-| `- List item 1`<br>`- List item 2` | <br /><ul><li>List item 1</li><li>List item 2</li></ul> |
-| `[Link text](http://schoolido.lu/)` | [Link text](http://schoolido.lu/) |
-| `![Image](http://via.placeholder.com/100x100)` | ![Image](http://via.placeholder.com/100x100) |
-| `[![Image with a link](http://via.placeholder.com/100x100)](http://schoolido.lu/)` | [![Image](http://via.placeholder.com/100x100)](http://schoolido.lu/) |
+Circles sites uses Markdown formatting for your activities! If you want to format your posts, check [[this guide|Markdown]].
