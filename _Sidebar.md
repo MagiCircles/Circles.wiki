@@ -18,6 +18,7 @@
 
 - [[What are the tabs on the homepage about?|Activities tabs]]
 - [[What are Activities, and how do I add them?|Create an Activity]]
+- [[How to add more than one image to your activity?|Activity images]]
 
 ### Various website features
 
