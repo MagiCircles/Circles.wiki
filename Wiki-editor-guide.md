@@ -1,3 +1,5 @@
+![](https://i.imgur.com/L9dVQpX.png)
+
 Interested in helping write or contribute to wiki pages?
 
 Our team uses [Discord](https://discordapp.com/). All the wiki editors are in the same private group where they can exchange tips and discuss the wiki pages they write.
