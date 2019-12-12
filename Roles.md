@@ -22,6 +22,7 @@ Shortcuts:
  ⏤ [![Translator](https://i.imgur.com/07B9bcp.png) Translator](#-circles-translator-)
  ⏤ [![Graphic designer](https://i.imgur.com/muZB3ve.png) Graphic designer](#-circles-graphic-designer-)
  ⏤ [![Artist](https://i.imgur.com/e5v9N9I.png) Artist](#-circles-artist-)
+ ⏤ [![Wiki editor](https://i.imgur.com/64RINyE.png) Wiki editor](#-circles-wiki-editor-)
  ⏤ [![Developer](https://i.imgur.com/qapRQcR.png) Developer](#-circles-developer-)
  ⏤ [![System administrator](https://i.imgur.com/DAWfVmE.png) System administrator](#-system-administrator-)
  ⏤ [![β-tester](https://i.imgur.com/VHCk1ej.png) β-tester](#-β-tester-)
@@ -295,7 +296,20 @@ Our artists help with illustrations and drawings we need to communicate about th
 
 **↠ [[Artists guide|Join the graphic design team]]**
 
+![](https://i.imgur.com/L9dVQpX.png)
+
+### ★ Circles Wiki editor ★
+
+Our editors write game and license guides to help beginners and advanced fans in their quests.
+
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+|<ul><li>write wiki pages about relevant subjects</li><li>keep wiki pages up-to-date in a timely manner</li></ul>|<ul><li>love the franchise our website is about</li><li>have a deep knowledge of the game/license and want to share it</li><li>often finds yourself answering questions</li><li>are good at breaking down subjects to make them understandable for beginners</li><li>have good writing skills</li></ul>|
+
+**↠ [[Wiki editor guide]]**
+
 ![](https://i.imgur.com/VWKN3Tc.png)
+
 
 ### ★ Circles Developer ★
 
