@@ -1,4 +1,4 @@
-If you forgot your __username__ but you remember your email, go to [the list of players](/accounts/) and enter your email in the search box.
+If you forgot your __username__ but you remember your email, go to [the list of users](/users/) and enter your email in the search box.
 
 If you forgot your __password__, go to [the password reset page](/password_reset/) and enter your email. You'll receive an email with a link to reset your password.
 
