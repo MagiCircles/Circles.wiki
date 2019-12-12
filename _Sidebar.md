@@ -44,6 +44,7 @@
 
 - [[Join the graphic design team]]
 - [[Join the translators team|Translators guide]]
+- [[Join the wiki editors team|Wiki editor guide]]
 - [[Join the developers team|Developers guide]]
 - [Join the donators team](https://patreon.com/db0company)
 
