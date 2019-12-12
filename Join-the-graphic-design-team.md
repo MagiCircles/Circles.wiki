@@ -1,3 +1,5 @@
+![](https://i.imgur.com/R4MaFuc.png)
+
 Interested in helping our websites with graphic design or drawings?
 
 Our team uses [Discord](https://discordapp.com/). All the graphic designers and artists are in the same private group where they can exchange tips and discuss their creations.
