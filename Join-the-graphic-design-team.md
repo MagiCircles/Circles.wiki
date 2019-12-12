@@ -30,3 +30,19 @@ We receive donations and funds from affiliate links, but 100% of this money goes
 The reason why this page and this team exist is because a lot of people offer to help with graphic design and artworks on a regular basis, so we talked about it and decided to find a way to integrate the work of artists in our daily activities.
 
 If you're not interested in that, it's absolutely not a problem ;) The staff team still loves you and thanks you for using our websites.
+
+***
+
+### Work ownership
+
+###### For Circles
+
+By making any kind of piece of art or graphic edit for Circles, you agree to give away full ownership to Circles. Circles is then allowed to use your work with or without crediting, with or without modification, privately and publicly, and for commercial and non-commercial reasons.
+
+We don't guarantee, but try our best to credit whenever reasonable.
+
+###### For prizes
+
+When you make any kind of piece of art or graphic edit as part of a prize given to the winner of a contest, you agree to give away full ownership to the winner. The winner is allowed to use your work with or without crediting, with or without modification, privately and publicly. They are ***not*** allowed to use it for commercial reasons.
+
+We don't guarantee, but encourage winners to credit whenever reasonable.
