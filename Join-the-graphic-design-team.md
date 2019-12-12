@@ -21,6 +21,10 @@ Thank you so much!
 
 ### Is this a paid job?
 
+The short answer is **no**.
+
+The long answer:
+
 All our administrators, staff members, artists, designers and translators are **volunteers**.
 
 **Our websites are made by fans and for fans** and don't have any affiliation with the game publishers. They also don't contain ads and don't generate revenue.
