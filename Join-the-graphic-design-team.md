@@ -11,9 +11,9 @@ If no artists or graphic designers are available, the rest of the staff team wil
 ## How to join the team?
 
 1. [Click here](https://discord.gg/fmc6fef) to join our discord server. Follow the instructions.
-1. The admins will add you to the artists and designers private channels and welcome you.
-1. Once you get your access, introduce yourself and share some of your previous work in `#share_art`. The team(s) will be very happy to have you on board ^_^
-1. Check the pinned message in #art_design_requests and assign yourself to tasks you're interested in.
+1. Our Discord mods will add you to the artists and designers private channels and welcome you.
+1. Once you get your access, introduce yourself and share some of your previous work in `#art_share`. The team(s) will be very happy to have you on board ^_^
+1. Check the pinned message in #art_links, follow the instructions, and assign yourself to tasks you're interested in.
 
 Thank you so much!
 
