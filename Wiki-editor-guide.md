@@ -10,4 +10,4 @@ Our staff team from our various websites will also use this private group to sug
 1. Our Discord mods will add you to the wiki editors channels and welcome you.
 1. Once you get your access, introduce yourself in #introductions or join in discussions in #lounge. The team(s) will be very happy to have you on board ^_^
 
-Thank you so much!
+Thank you so much for helping us with the wiki! So many beginners and advanced fans will be incredibly grateful to access the new knowledge you'll be sharing with everyone! You're awesome ♥︎
