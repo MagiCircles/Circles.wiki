@@ -37,8 +37,7 @@
 
 # Join the staff & contributors teams
 
-- [[What is Circles?|Home]]
-- [[Circles Live streams]]
+- [What is Circles?](https://www.patreon.com/db0company/overview)
 
 ↳ Contributors
 
