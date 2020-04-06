@@ -11,6 +11,7 @@
     - [Maji Love donators page](https://maji.love/donate/)
     - [Starlight Academy donators page](https://starlight.academy/donate/)
     - [Idol Story donators page](https://idol.st/donate/)
+    - [AC donators page](https://ac.db0.company/donate/)
 - We will advertise a link of your choice on this page. It can be your Twitter, Tumblr, Twitch, or any other website!
 - To help promote our donators' content, we regularly share their links to our followers on social media.
 
@@ -78,6 +79,13 @@
     - $100 or more: Extreme Gleek ![](https://i.imgur.com/htnpq7N.png)
     - $500 or more: Gleek Master ![](https://i.imgur.com/lleEpOa.png)
     - $800 or more: Ultimate Glee Lover ![](https://i.imgur.com/lleEpOa.png)
+
+- [AC](https://ac.db0.company/) donator statuses:
+    - $10 or more: Player ![](https://i.imgur.com/91K1SAG.png)
+    - $50 or more: Super Player ![](https://i.imgur.com/1jDayE3.png)
+    - $100 or more: Extreme Player ![](https://i.imgur.com/htnpq7N.png)
+    - $500 or more: Master Player ![](https://i.imgur.com/lleEpOa.png)
+    - $800 or more: Ultimate Player ![](https://i.imgur.com/lleEpOa.png)
 
 ***
 
