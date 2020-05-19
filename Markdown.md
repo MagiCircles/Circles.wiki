@@ -12,8 +12,8 @@
 | `- List item 1`<br>`- List item 2` | <ul><li>List item 1</li><li>List item 2</li></ul> |
 | `1. Ordered list item 1`<br>`2. Ordered list item 2` | <ol><li>Ordered list item 1</li><li>Ordered list item 2</li></ol> |
 | `[Link text](http://schoolido.lu/)` | [Link text](http://schoolido.lu/) |
-| `![Image](http://via.placeholder.com/100x100)` | ![Image](http://via.placeholder.com/100x100) |
-| `[![Image with a link](http://via.placeholder.com/100x100)](http://schoolido.lu/)` | [![Image](http://via.placeholder.com/100x100)](http://schoolido.lu/) |
+| `![Image](http://via.placeholder.com/100x100.png)` | ![Image](http://via.placeholder.com/100x100.png) |
+| `[![Image with a link](http://via.placeholder.com/100x100.png)](http://schoolido.lu/)` | [![Image](http://via.placeholder.com/100x100.png)](http://schoolido.lu/) |
 | `[color=blue]text in blue[/color]` | ![](https://i.imgur.com/rwA72Cw.png) |
 | `[YouTube video](https://www.youtube.com/watch?v=dQw4w9WgXcQ)` | ![](https://i.imgur.com/hvrAoSh.png) |
 | `[countdown=2019-11-26T08:12:00][/countdown]` | 21 days 22 hours 3 minutes 28 seconds |
