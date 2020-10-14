@@ -6,6 +6,8 @@ We will reply to the email and wait for a confirmation. This is to ensure that y
 
 We will NOT be able to delete your profile if you contact us using any other way than by email.
 
+⚠️ **NOTICE:** As of September 1st 2020, the queue for profile deletion is backed up. We see your email, but currently are not able to delete any profile immediately. We are working on allowing self deletion. Please send your email, but please be aware we are currently backed up in profile deletion requests. 
+
 ### ⚠️ Consequences of deleting your profile ⚠️ 
 
 - Your profile will be deleted, so your profile URL will not be accessible anymore
