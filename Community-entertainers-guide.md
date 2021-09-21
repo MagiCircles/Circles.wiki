@@ -72,7 +72,6 @@ If you're organizing, you need to know the rules ;)
     - Edits events: [PRIDE Ready! 2021](https://idol.st/activity/7837/PRIDE-Ready-2021-Thanks-to-everyone-who-participated-and-helped-make-this-event-a/)
     - Writing events: [Love in a Letter ♡](https://idol.st/activity/6787/Love-in-a-Letter-To-share-our-love-for-the-Love-Live-franchise-and-its-talented-voice/), [And you, what's your Love Live! story?](https://idol.st/activity/17//)
     - Other: [Idol Story Birthday Party](https://idol.st/activity/5487/Today-is-Idol-Story-s-birthday-party-and-you-are-invited-Location-Idol/), [IdolCon 2020 badge for participants](https://idol.st/activity/3739/Idol-Story-is-going-to-IdolCon-2020-What-is-IdolCon-IdolCon-is-a-free-viritual/)
-
         - For Sukutomo: [birthday giveaway activity generator](https://schoolido.lu/staff/giveaway_generator/)
 
 7. **Create the badge** that winners will get at the end of the event: [Link to add badge](/badges/add/exclusive/)
@@ -81,7 +80,6 @@ If you're organizing, you need to know the rules ;)
     - Example: "Doki Doki Palette - Participant"
     - Example of description: "Thank you for joining Doki Doki Palette 2021 🎨🎉"
     - Make sure you leave the URL and rank empty.
-
         - Please note that Sukutomo does not support badges.
 
 8. **Ask for a Developer to add a hashtag to the site**. For that, please message them on Discord and give them the following details:
@@ -89,7 +87,6 @@ If you're organizing, you need to know the rules ;)
     - If you're planning to use the same hashtag on other platforms such as Twitter or Instagram, your hashtag can't contain spaces. Example: "#DokiDokiPalette2021"
     - Start date and time in UTC timezone
     - End date and time in UTC timezone
-
         - Please note that Sukutomo does not support custom hashtags. You'll need to ask participants to simply "write" the hashtag somewhere in their entries.
 
 9. (Optional) Post a teaser before the event starts!
