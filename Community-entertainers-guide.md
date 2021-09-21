@@ -103,12 +103,9 @@ If you're organizing, you need to know the rules ;)
     - All fields are required: Text, URL, Image
 
 13. **Promote your event** on Twitter, Instagram, Discord, and any other partner platforms or agreed co-organizers platforms.
-
-14. Throughout the event, make sure to keep posting on social media about the event to get more participants!
-
-15. (Optional) Showcase some entries on social media throughout the event to motivate other participants to join!
-
-16. 2-3 days before the end of the event, post on social media to warn people that they don't have a lot of time left to participate.
+    - Throughout the event, make sure to keep posting on social media about the event to get more participants!
+    -(Optional) Showcase some entries on social media throughout the event to motivate other participants to join!
+    - 2-3 days before the end of the event, post on social media to warn people that they don't have a lot of time left to participate.
 
 17. If participants are allowed to participate on other platforms that the website, such as Twitter, TikTok or Discord:
 
