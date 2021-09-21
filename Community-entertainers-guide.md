@@ -23,10 +23,14 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
 - Battle of the Bands
 - Sukutomo Secret Santa
 
+***
+
 # **Organizing an event, from A to Z**
 
 ℹ️ Before organizing any event, please make sure you fully read our [[Giveaways FAQ]].
 If you're organizing, you need to know the rules ;)
+
+## **Before the event**
 
 1. **Pick a name for the event.**
 
@@ -102,6 +106,8 @@ If you're organizing, you need to know the rules ;)
     - The image must be the banner you created earlier (840x280)
     - All fields are required: Text, URL, Image
 
+## **During the event**
+
 13. **Promote your event** on Twitter, Instagram, Discord, and any other partner platforms or agreed co-organizers platforms.
     - Throughout the event, make sure to keep posting on social media about the event to get more participants!
     -(Optional) Showcase some entries on social media throughout the event to motivate other participants to join!
@@ -121,6 +127,8 @@ If you're organizing, you need to know the rules ;)
             - For the website, the platform name needs to match the "shortname" you can find [here](https://github.com/MagiCircles/MagiCircles/wiki/Local-setup). Example: Idol Story is "idolstory", Bandori Party is "bang".
       - Fill the spreadsheet as new entries come in.
       - Try to fill up as many columns as you can, including usernames and profile URLs on other platforms than the one it was posted on.
+
+## **After the event**
 
 18. When the event ends, you'll need to to do a bunch of things. We have automation tools that can help! Keep reading.
 
