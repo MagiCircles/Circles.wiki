@@ -159,7 +159,7 @@ If you're organizing, you need to know the rules ;)
     4. **After participants filled the form, assign prizes**
         - See "Prizes Assignment" section below
 
-### ✅ Prize assignment
+## **Prize assignment**
 
 The winners will fill a form to indicate their preference for the prize.
 
