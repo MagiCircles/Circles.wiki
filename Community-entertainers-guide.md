@@ -14,6 +14,7 @@ Giveaways always give lots of exposure for the media/franchise as well as our si
 Ultimately, how the contest is run is up to you since you are the organizer. The general logistics of running a giveaway should be that the giveaway needs to be **fair** and **unbiased**.
 
 ### ✅ Organize Special Campaigns
+
 A few times a year, there are special campaigns we run to celebrate an event, birthday, holiday, or season. They can be different types of formats and should inspire creativity and have longer deadlines. 
 
 ### ✅ Organize massive community contests and tournaments
@@ -21,3 +22,148 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
 - Mini Chefs World Cup
 - Battle of the Bands
 - Sukutomo Secret Santa
+
+# **Organizing an event, from A to Z**
+
+ℹ️ Before organizing any event, please make sure you fully read our [[Giveaways FAQ]]. If you're organizing, you need to know the rules ;)
+
+1. Pick a name for the event.
+
+2. Decide on which platform you want to allow participants to join. We always recommend to allow participants to join directly on the website, which helps promote the social network aspect of our sites. Common platforms are:
+    - The site (with a hashtag)
+    - Twitter (with a hashtag)
+    - Instagram posts (with a hashtag, note that we can't track stories)
+    - TikTok (with a hashtag)
+    - Discord (with a channel)
+    - Google Form (not recommended because it doesn't help promote our sites in any way, which defeats the point of organizing events!)
+
+3. Create graphic designs (or ask our design team and artists) to promote the event:
+    - 1 main image, square recommended as it fits Twitter and Instagram better
+    - 1 banner for the site's homepage (840x280)
+    - 1 badge image (please use this guide: https://i.imgur.com/lJWLyR0.png)
+    - Teaser image(s) (optional) ([example 1](https://twitter.com/idoldotst/status/1221895852488306690), [example 2](https://idol.st/activity/1723//))
+    - "Reminders" image(s) (optional) ([example](https://idol.st/activity/2956/Doki-Doki-Palette-2020-Art-Prompt-3-Need-some-art-inspo-for-Doki-Doki-Palette-No/))
+      - 1 "Winners announced!" image (optional)
+    ℹ️ We don't recommend to put dates on graphics to avoid the hassle of having to update the graphics if the dates change.
+
+4. Decide how many winners you would like to have, and how they should win:
+    - We recommend to always have at least 1 winner picked randomly
+    - You can have categories and winning titles. Examples: [Petite Idol Studio Winter Adventures](https://idol.st/activity/1767/Petite-Idol-Studio-Winter-Adventures-Are-you-ready-for-another-beautiful-winter-full-of-idols/), [The School Idol Café: Home for the Holidays](https://idol.st/activity/6195/The-School-Idol-Café-Home-for-the-Holidays-It-s-the-most-wonderful-time-of-the-year-This/)
+    - Recommended for yearly events (birthdays for ex):
+        - 1 random winner who will win a digital prize of their choice (commissioned edit or commissioned art)
+    - Recommended for bigger events:
+        - 1 winner picked by our judges panel will win a physical prize of their choice
+        - 1 winner picked randomly will win a digital prize of their choice (commissioned edit or commissioned art) (can't be the previous winner)
+        - 1 winner with the most likes will win a commissioned edit of their choice (can't be any of the previous 2)
+
+5. Decide on Stretch Goals:
+    - We recommend to at least have 1 stretch goal per event and up to 3
+    - Recommended for yearly events (birthdays for ex):
+        - If we reach 15 entries or more: 1 winner with the most likes will win a commissioned edit of their choice
+        - If we reach 30 entries or more, 1 winner picked by our judges panel will win a physical prize of their choice
+    - Recommended for bigger events:
+        - 1 more winner per category, 1 more winner per tier for ex
+
+6. Write the rules. You can re-use older event rules:
+    - Merch photography events: [Petite Idol Studio Winter Adventures](https://idol.st/activity/1767/Petite-Idol-Studio-Winter-Adventures-Are-you-ready-for-another-beautiful-winter-full-of-idols/)
+    - Baking events: [The School Idol Café: Home for the Holidays](https://idol.st/activity/6195/The-School-Idol-Café-Home-for-the-Holidays-It-s-the-most-wonderful-time-of-the-year-This/)
+    - Fanart events: [Idoltober 2020](https://idol.st/activity/5346/At-Idol-Story-we-LOVE-Love-Live-artists-We-want-to-see-your-creations-Join-our/), [Doki Doki Palette](https://idol.st/activity/2738/Valentine-s-Day-is-here-and-it-s-time-to-celebrate-on-Idol-Story-In-this-new-fanart/), [Inktober 2019](https://idol.st/activity/959/At-Idol-Story-we-LOVE-Love-Live-artists-We-want-to-see-your-creations-Join-our-Inktober/)
+    - Edits events: [PRIDE Ready! 2021](https://idol.st/activity/7837/PRIDE-Ready-2021-Thanks-to-everyone-who-participated-and-helped-make-this-event-a/)
+    - Writing events: [Love in a Letter ♡](https://idol.st/activity/6787/Love-in-a-Letter-To-share-our-love-for-the-Love-Live-franchise-and-its-talented-voice/), [And you, what's your Love Live! story?](https://idol.st/activity/17//)
+    - Other: [Idol Story Birthday Party](https://idol.st/activity/5487/Today-is-Idol-Story-s-birthday-party-and-you-are-invited-Location-Idol/), [IdolCon 2020 badge for participants](https://idol.st/activity/3739/Idol-Story-is-going-to-IdolCon-2020-What-is-IdolCon-IdolCon-is-a-free-viritual/)
+
+        - For Sukutomo: [birthday giveaway activity generator](https://schoolido.lu/staff/giveaway_generator/)
+
+7. Create the badge that winners will get at the end of the event: [Link to add badge](/badges/add/exclusive/)
+    - Add it to yourself (as "Username").
+    - The name of the badge **must end with " - Participant"**
+    - Example: "Doki Doki Palette - Participant"
+    - Example of description: "Thank you for joining Doki Doki Palette 2021 🎨🎉"
+    - Make sure you leave the URL and rank empty.
+
+        - Please note that Sukutomo does not support badges.
+
+8. Ask for a Developer to add a hashtag to the site. For that, please message them on Discord and give them the following details:
+    - The hashtag. Example: "Doki Doki Palette 2021"
+    - If you're planning to use the same hashtag on other platforms such as Twitter or Instagram, your hashtag can't contain spaces. Example: "#DokiDokiPalette2021"
+    - Start date and time in UTC timezone
+    - End date and time in UTC timezone
+
+        - Please note that Sukutomo does not support custom hashtags. You'll need to ask participants to simply "write" the hashtag somewhere in their entries.
+
+9. (Optional) Post a teaser before the event starts!
+    - Examples: [Teaser for a writing event](https://twitter.com/idoldotst/status/1368729622985203713), [Teaser for a fanart event](https://twitter.com/idoldotst/status/1221895852488306690), [Teaser for merch photography event](https://idol.st/activity/1723//)
+
+10. (Optional) Talk to our partners or other communities about the game that could be interested in either promoting the event or co-organizing.
+
+11. Create the event post: [Link to create the event post](/activities/add/)
+    - The image must be the main graphic (usually square)
+    - Hashtags must at least contain: the hashtag for the event, "News" and "Community"
+
+12. Add a banner to the homepage to promote the event: [Link to configure banners](?search=banner&with_translations=3)
+    - The image must be the banner you created earlier (840x280)
+    - All fields are required: Text, URL, Image
+
+13. Promote your event on Twitter, Instagram, Discord, and any other partner platforms or agreed co-organizers platforms.
+
+14. Throughout the event, make sure to keep posting on social media about the event to get more participants!
+
+15. (Optional) Showcase some entries on social media throughout the event to motivate other participants to join!
+
+16. 2-3 days before the end of the event, post on social media to warn people that they don't have a lot of time left to participate.
+
+17. If participants are allowed to participate on other platforms that the website, such as Twitter, TikTok or Discord:
+
+    - Create a Google Documents Spreadsheet with the following columns:
+        - Platform: Name of the platform on which the entry is posted (ex: Twitter) - required
+        - URL: The URL of the entry - required
+        - Image: URL to an image from the entry
+        - For each platform on which participants can join, including the site:
+            - {platform} username
+            - {platform} profile URL
+        - For example, if participants can join on Idol Story, Twitter and TikTok, the spreadsheet will have the following columns:
+            - Platform, URL, Image, idolstory username, idolstory profile URL, twitter username, twitter profile URL, tiktok username, tiktok profile URL
+            - For the website, the platform name needs to match the "shortname" you can find [here](https://github.com/MagiCircles/MagiCircles/wiki/Local-setup). Example: Idol Story is "idolstory", Bandori Party is "bang".
+      - Fill the spreadsheet as new entries come in.
+      - Try to fill up as many columns as you can, including usernames and profile URLs on other platforms than the one it was posted on.
+
+18. When the event ends, you'll need to to do a bunch of things. We have automation tools that can help! Keep reading.
+
+    1. **Generate a winners post** & **Distribute badges**
+
+        - Ask a system administrator to generate the winning post. Make sure to tell them your preferences from the following options:
+            - The event's name
+            - The hashtag of the event
+            - If participants were allowed to participate on other platforms, the spreadsheet with all the entries
+            - If a participant posts multiple participations, should it increase their chances to win? Default: 1 chance per person, not per participation
+            - How many winners should be picked randomly?
+            - How many winners should be picked by our judges panel? What are the criteria?
+            - How many winners should be picked based on their likes?
+            - Were stretch goals reached? Which ones?
+            - Are there physical prizes offered to winners? + A picture of the physical prizes ([Idol Story/Sukutomo](https://i.imgur.com/CWEgyLu.png), [Bandori Party](https://camo.githubusercontent.com/06ad6e89f3b2a844620324d0358fe2939c163994/68747470733a2f2f692e696d6775722e636f6d2f645a687a5149692e6a7067))
+            - The URL to the participant badge you created
+        - They'll send you a generated post in Markdown. Post it to the site: [Link](/activities/add/) with:
+            - Image should be the banner that was used for the homepage, or a "Winners announced!" image made specifically for this
+            - Text should be the generated post. Feel free to write a conclusion speech right after the event name!
+            - Hashtags: News, Community
+
+        - For Sukutomo: [birthday giveaway winners activity generator](https://schoolido.lu/staff/giveaway_generator/)
+    2. **Post the winning post on social media**
+        - People who followed the event on social media will be eager to see who won, so don't forget to post the link to the closure post on social media!
+    3. **Message participants to thank them for joining and ask them to fill our feedback form** + **Message winners to ask them to fill our winning form**
+        - After was posted, please message the system administrator with the URL to the post you just created.
+        - They will message all the participants and winners automatically for you. You don't need to do anything else.
+    4. **After participants filled the form, assign prizes**
+        - See "Prizes Assignment" section below
+
+### ✅ Prize assignment
+
+The winners will fill a form to indicate their preference for the prize.
+
+1. Once in a while, check if new people filled the form:
+    - for idol story: https://docs.google.com/spreadsheets/d/1kEozAq-6ftIfimMmqgKJ5UC4vCBc4dO27mVnF0VHXCE/edit#gid=1775505688
+    - for sukutomo: https://docs.google.com/spreadsheets/d/1r4nWBBgJq-3qg9nyUppiwTtHLpDVm-cKYe58GGm6_m0/edit#gid=985055921
+    - for Bandori Party: https://docs.google.com/spreadsheets/d/1WDqHoaP3tqNZnJb_vkFPLNL6RBwzBa7kSdkXEFuy1VE/edit#gid=1539095021
+
+2. If someone filled the form: Generate messages to post on Discord
+    - todo
