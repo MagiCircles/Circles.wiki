@@ -25,11 +25,12 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
 
 # **Organizing an event, from A to Z**
 
-ℹ️ Before organizing any event, please make sure you fully read our [[Giveaways FAQ]]. If you're organizing, you need to know the rules ;)
+ℹ️ Before organizing any event, please make sure you fully read our [[Giveaways FAQ]].
+If you're organizing, you need to know the rules ;)
 
-1. Pick a name for the event.
+1. **Pick a name for the event.**
 
-2. Decide on which platform you want to allow participants to join. We always recommend to allow participants to join directly on the website, which helps promote the social network aspect of our sites. Common platforms are:
+2. **Decide on which platform** you want to allow participants to join. We always recommend to allow participants to join directly on the website, which helps promote the social network aspect of our sites. Common platforms are:
     - The site (with a hashtag)
     - Twitter (with a hashtag)
     - Instagram posts (with a hashtag, note that we can't track stories)
@@ -37,7 +38,7 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
     - Discord (with a channel)
     - Google Form (not recommended because it doesn't help promote our sites in any way, which defeats the point of organizing events!)
 
-3. Create graphic designs (or ask our design team and artists) to promote the event:
+3. **Create graphic images** (or ask our design team and artists) to promote the event:
     - 1 main image, square recommended as it fits Twitter and Instagram better
     - 1 banner for the site's homepage (840x280)
     - 1 badge image (please use this guide: https://i.imgur.com/lJWLyR0.png)
@@ -46,7 +47,7 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
       - 1 "Winners announced!" image (optional)
     ℹ️ We don't recommend to put dates on graphics to avoid the hassle of having to update the graphics if the dates change.
 
-4. Decide how many winners you would like to have, and how they should win:
+4. **Decide how many winners** you would like to have, and how they should win:
     - We recommend to always have at least 1 winner picked randomly
     - You can have categories and winning titles. Examples: [Petite Idol Studio Winter Adventures](https://idol.st/activity/1767/Petite-Idol-Studio-Winter-Adventures-Are-you-ready-for-another-beautiful-winter-full-of-idols/), [The School Idol Café: Home for the Holidays](https://idol.st/activity/6195/The-School-Idol-Café-Home-for-the-Holidays-It-s-the-most-wonderful-time-of-the-year-This/)
     - Recommended for yearly events (birthdays for ex):
@@ -56,7 +57,7 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
         - 1 winner picked randomly will win a digital prize of their choice (commissioned edit or commissioned art) (can't be the previous winner)
         - 1 winner with the most likes will win a commissioned edit of their choice (can't be any of the previous 2)
 
-5. Decide on Stretch Goals:
+5. **Decide on Stretch Goals**:
     - We recommend to at least have 1 stretch goal per event and up to 3
     - Recommended for yearly events (birthdays for ex):
         - If we reach 15 entries or more: 1 winner with the most likes will win a commissioned edit of their choice
@@ -64,7 +65,7 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
     - Recommended for bigger events:
         - 1 more winner per category, 1 more winner per tier for ex
 
-6. Write the rules. You can re-use older event rules:
+6. **Write the rules**. You can re-use older event rules:
     - Merch photography events: [Petite Idol Studio Winter Adventures](https://idol.st/activity/1767/Petite-Idol-Studio-Winter-Adventures-Are-you-ready-for-another-beautiful-winter-full-of-idols/)
     - Baking events: [The School Idol Café: Home for the Holidays](https://idol.st/activity/6195/The-School-Idol-Café-Home-for-the-Holidays-It-s-the-most-wonderful-time-of-the-year-This/)
     - Fanart events: [Idoltober 2020](https://idol.st/activity/5346/At-Idol-Story-we-LOVE-Love-Live-artists-We-want-to-see-your-creations-Join-our/), [Doki Doki Palette](https://idol.st/activity/2738/Valentine-s-Day-is-here-and-it-s-time-to-celebrate-on-Idol-Story-In-this-new-fanart/), [Inktober 2019](https://idol.st/activity/959/At-Idol-Story-we-LOVE-Love-Live-artists-We-want-to-see-your-creations-Join-our-Inktober/)
@@ -74,7 +75,7 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
 
         - For Sukutomo: [birthday giveaway activity generator](https://schoolido.lu/staff/giveaway_generator/)
 
-7. Create the badge that winners will get at the end of the event: [Link to add badge](/badges/add/exclusive/)
+7. **Create the badge** that winners will get at the end of the event: [Link to add badge](/badges/add/exclusive/)
     - Add it to yourself (as "Username").
     - The name of the badge **must end with " - Participant"**
     - Example: "Doki Doki Palette - Participant"
@@ -83,7 +84,7 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
 
         - Please note that Sukutomo does not support badges.
 
-8. Ask for a Developer to add a hashtag to the site. For that, please message them on Discord and give them the following details:
+8. **Ask for a Developer to add a hashtag to the site**. For that, please message them on Discord and give them the following details:
     - The hashtag. Example: "Doki Doki Palette 2021"
     - If you're planning to use the same hashtag on other platforms such as Twitter or Instagram, your hashtag can't contain spaces. Example: "#DokiDokiPalette2021"
     - Start date and time in UTC timezone
@@ -96,15 +97,15 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
 
 10. (Optional) Talk to our partners or other communities about the game that could be interested in either promoting the event or co-organizing.
 
-11. Create the event post: [Link to create the event post](/activities/add/)
+11. **Create the event post**: [Link to create the event post](/activities/add/)
     - The image must be the main graphic (usually square)
     - Hashtags must at least contain: the hashtag for the event, "News" and "Community"
 
-12. Add a banner to the homepage to promote the event: [Link to configure banners](?search=banner&with_translations=3)
+12. **Add a banner to the homepage** to promote the event: [Link to configure banners](?search=banner&with_translations=3)
     - The image must be the banner you created earlier (840x280)
     - All fields are required: Text, URL, Image
 
-13. Promote your event on Twitter, Instagram, Discord, and any other partner platforms or agreed co-organizers platforms.
+13. **Promote your event** on Twitter, Instagram, Discord, and any other partner platforms or agreed co-organizers platforms.
 
 14. Throughout the event, make sure to keep posting on social media about the event to get more participants!
 
@@ -114,7 +115,7 @@ A few times a year, there are special campaigns we run to celebrate an event, bi
 
 17. If participants are allowed to participate on other platforms that the website, such as Twitter, TikTok or Discord:
 
-    - Create a Google Documents Spreadsheet with the following columns:
+    - **Create a Google Documents Spreadsheet** with the following columns:
         - Platform: Name of the platform on which the entry is posted (ex: Twitter) - required
         - URL: The URL of the entry - required
         - Image: URL to an image from the entry
