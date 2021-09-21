@@ -45,7 +45,7 @@ If you're organizing, you need to know the rules ;)
     - Teaser image(s) (optional) ([example 1](https://twitter.com/idoldotst/status/1221895852488306690), [example 2](https://idol.st/activity/1723//))
     - "Reminders" image(s) (optional) ([example](https://idol.st/activity/2956/Doki-Doki-Palette-2020-Art-Prompt-3-Need-some-art-inspo-for-Doki-Doki-Palette-No/))
     - 1 "Winners announced!" image (optional)
-    ℹ️ We don't recommend to put dates on graphics to avoid the hassle of having to update the graphics if the dates change.
+    - ℹ️ We don't recommend to put dates on graphics to avoid the hassle of having to update the graphics if the dates change.
 
 4. **Decide how many winners** you would like to have, and how they should win:
     - We recommend to always have at least 1 winner picked randomly
