@@ -176,7 +176,6 @@ The winners will fill a form to indicate their preference for the prize.
 
 4. Artists and designers will offer to make the prize. Confirm with them that you're assigning them, then:
     - Edit the Discord message to enter the username and due date
-    - Come back to the spreadsheet (links in step 1) to edit the columns "By" and "Requested completion"
 
 5. Once in a while, check the pinned messages to see which prize(s) are being made.
     - If an artist/design is late to deliver a prize:
