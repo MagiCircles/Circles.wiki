@@ -10,6 +10,7 @@ This is the latest updated list of roles, and how to join the team for each role
 [![Manager](https://i.imgur.com/W1vls48.png) Manager](#-manager-)
  ⏤ [![Circles Manager](https://i.imgur.com/4BEhMnj.png) Circles manager](#-circles-manager-)
  ⏤ [![Finance manager](https://i.imgur.com/cRSpdEX.png) Finance manager](#-finance-manager-)
+ ⏤ [![Team manager](https://i.imgur.com/Qn0ev8J.png) Team manager](#-team-manager-)
  ⏤ [![Database maintainer](https://i.imgur.com/zdu6Yhe.png) Database maintainer](#-database-maintainer-)
  ⏤ [![Database maintainer (API)](https://i.imgur.com/4PVdija.png) Database maintainer (API)](#-database-maintainer⏤1)
  ⏤ [![Community manager](https://i.imgur.com/toQklG1.png) Community manager](#-community-manager-)
