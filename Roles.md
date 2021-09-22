@@ -31,8 +31,8 @@ This is the latest updated list of roles, and how to join the team for each role
  ⏤ [![Wiki editor](https://i.imgur.com/64RINyE.png) Wiki editor](#-circles-wiki-editor-)
  ⏤ [![Developer](https://i.imgur.com/qapRQcR.png) Developer](#-circles-developer-)
  ⏤ [![System administrator](https://i.imgur.com/DAWfVmE.png) System administrator](#-system-administrator-)
+ ⏤ [![Donator](https://i.imgur.com/UrgY4kB.png) Donator](#-circles-donator-)
  ⏤ [![β-tester](https://i.imgur.com/VHCk1ej.png) β-tester](#-β-tester-)
-
 
 ***
 
