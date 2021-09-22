@@ -1,4 +1,16 @@
-Shortcuts:
+# Staff & Contributors
+
+- [What is Circles?](https://www.patreon.com/db0company/overview)
+- [[Start your own website]]
+- You've been accepted as staff? [[Get started]]
+
+Our staff and contributors teams for all Circles websites are assigned to specific role(s).
+
+**Staff members** are per website and need to get approved by the team first, while **Contributors** are for all of Circles and can join whenever they want.
+
+To see the list of current staff members for each role, check the [about page](/about/#staff).
+
+This is the latest updated list of roles, and how to join the team for each role:
 
 #### **[Staff](#staff-1)**
 
@@ -34,11 +46,6 @@ Shortcuts:
 
 # Staff
 
-Our staff teams for all Circles websites are divided by roles. Staff members can have one or multiple roles.
-
-To see the list of current staff members for each role, check the [about page](/about/#staff).
-
-This is the latest updated list of roles:
 
 ![](https://i.imgur.com/dmUGFFc.png)
 
@@ -54,6 +61,8 @@ They're also the decision maker in case of conflicts that can't be resolved via 
 
 **↠ [[Managers guide]]**
 
+**↠ You can't join this position without already being staff**
+
 ![](https://i.imgur.com/L4pgasL.png)
 
 ### ★ Circles manager ★
@@ -66,6 +75,8 @@ Supervises and helps the creation and growth of all the websites. Advises but ge
 
 **↠ [[Circles managers guide]]**
 
+**↠ You can't join this position without already being staff**
+
 ![](https://i.imgur.com/MiaQGVQ.png)
 
 ### ★ Finance manager ★
@@ -77,6 +88,8 @@ The finances manager keeps track of our monthly spending and donations, makes su
 | <ul><li>Check new donations monthly</li><li>Update spreadsheet of accountability</li><li>Keep track / send rewards to donators</li><li>Ask the community for donations when needed</li><li>Find alternatives to donations to cover expenses if needed</li></ul> | <ul><li>Are good at manipulating spreadsheet</li><li>Like repetitive work that involve precision and accuracy</li></ul> |
 
 **↠ [[Finance managers guide]]**
+
+**↠ You can't join this position without already being staff**
 
 ![](https://i.imgur.com/iLwy7zA.png)
 
@@ -93,6 +106,8 @@ They are also in charge of assigning and revoking most permissions.
 |<ul><li>know everybody's job in the staff team</li><li>keep in touch with all the staff members weekly</li><li>help with lots of different things</li></ul>|<ul><li>have been in the team for a while and befriended all the staff members</li><li>have a very friendly, communicative profile: you like getting to know people and being close to them</li><li>like being well organized, enjoy regular plannings</li></ul>|
 
 **↠ [[Team managers guide]]**
+
+**↠ You can't join this position without already being staff**
 
 ![](https://i.imgur.com/DdI23cr.png)
 
@@ -116,7 +131,14 @@ These positions are probably the most difficult. You are required to update the 
 |-|-|
 |<ul><li>regularly play your selected version of the game</li><li>update the community on events, gacha, new songs, or other exciting news!</li></ul>|<ul><li>are extremely interested in the game our website is about</li><li>speak/write in the server's language</li><li>are able to keep up with that server's news and update the staff team</li><li>actively play said server</li></ul>|
 
+**↠ [[Database maintainers guide]]**
+
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
+
+
 ![](https://i.imgur.com/J9zzTsg.png)
+
+
 
 ### ★ Database maintainer ★
 
@@ -130,6 +152,9 @@ Our database maintainers extract assets and data and automatically update our we
 
 **↠ [[Database maintainers guide]]**
 
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
+
+
 ![](https://i.imgur.com/h5rBZD1.png)
 
 ### ★ Community manager ★
@@ -141,6 +166,12 @@ We got you covered with all the game news on the website! Thanks to our active t
 |Responsibilities|This could be a good fit if you:|
 |-|-|
 |<ul><li>follow the game</li><li>post activities about game news and the website</li><li>5 to 15 activities per day</li></ul>|<ul><li>Are online all the time</li><li>Are extremely interested in the game and license</li><li>Want to promote positive interaction within our community</li></ul>
+
+**↠ [[Community managers guide]]**
+
+
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
+
 
 ![](https://i.imgur.com/AGGXnKp.png)
 
@@ -156,6 +187,9 @@ We got you covered with all the game news on Twitter! Thanks to our active team,
 
 **↠ [[Community managers guide]]**
 
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
+
+
 
 ![](https://i.imgur.com/fxjlKpb.png)
 
@@ -168,6 +202,8 @@ We're very active on other social media, such as Facebook, reddit and various fo
 | <ul><li>Post on reddit/facebook/forums about:<ul><li>game news with links to the website</li><li>community events</li></ul></li><li>Reply to posts on reddit/facebook/forums that are unrelated to our website with a link to our website, when it's relevant and can help the original poster</li></ul> | <ul><li>are very active on a relevant sub-reddit, facebook page or forum, have a good reputation there and want to help promote our website, but also help members learn about our website and how it can help them</li></ul> |
 
 **↠ [[External communication guide]]**
+
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
 
 
 ![](https://i.imgur.com/IM9R57R.png)
@@ -184,6 +220,9 @@ This position helps run all avenues of contact. You may be required to interact 
 
 **↠ [[Support guide]]**
 
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
+
+
 ![](https://i.imgur.com/NqGKbnx.png)
 
 ### ★ Moderator ★
@@ -197,6 +236,9 @@ Primarily, your goal is to make sure the community posts are up-to standard as o
 | Responsibilities | This could be a good fit if you: |
 |-|-|
 |<ul><li>use the website every day</li><li>report anything inappropriate or invalid</li></ul>|<ul><li>are consistently online</li><li>want to help out, but don't know what to do</li></ul>|
+
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
+
 
 ![](https://i.imgur.com/TS1ecFj.png)
 
@@ -212,6 +254,8 @@ When something gets reported, our team of decisive moderators will make a decisi
 
 **↠ [[Moderators guide]]**
 
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
+
 
 ![](https://i.imgur.com/WSGzpqe.png)
 
@@ -225,6 +269,9 @@ We keep the community active and happy by organizing fun stuff: contests, giveaw
 
 **↠ [[Community entertainers guide]]**
 
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
+
+
 ![](https://i.imgur.com/5Lwsg8a.png)
 
 ### ★ System administrator ★
@@ -236,6 +283,8 @@ Our system administrators take care of the infrastructure of our websites, inclu
 | <ul><li>Deploy new versions of the website when developers push updates</li><li>Use monitoring tools to ensure scaling under a low budget</li><li>Come up with solutions to optimize or automate processes when relevant</li></ul> | <ul><li>have experience administrating ubuntu servers (or similar), and preferably python/django production environments</li><li>have been a trusted member of the staff team or community for a while</li></ul> |
 
 **↠ [[System administrator guide]]**
+
+**↠ You can't join this position without already being staff**
 
 
 ![](https://i.imgur.com/sfKSuUv.png)
@@ -249,6 +298,9 @@ Our super heroes, magicians and jack-of-all-trades. There's nothing they can't d
 |<ul><li>Help with any kind of task in range of competence, long or short</li><li>Includes manual and repetitive, tricky and exciting work</li><li>Be able to cover many bases</li></ul>|<ul><li>Want to help, but not sure what to do</li><li>Available at random hours</li><li>React fast/pick up on cues with minimal explaination</li></ul>|
 
 **↠ [[Backup staff guide]]**
+
+**↠ [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)**
+
 
 ***
 
@@ -272,6 +324,9 @@ Many people can't understand English very well, so we recruit amazing translator
 
 **↠ [[Translators guide]]**
 
+**↠ [[Join the translators team|Translators guide]]**
+
+
 ![](https://i.imgur.com/ckvDJcj.png)
 
 ### ★ Circles Graphic designer ★
@@ -283,6 +338,8 @@ Our graphic designers help with banners, flyers, or any other graphic edit we ne
 |<ul><li>helps with creating banners, flyers, or other forms of visual media when required</li><li>regularly gives advice and feedback to the work of other Graphic Designers and Artists</li><li>volunteers to provide services for giveaways and other community events (not a requirement)</li></ul>|<ul><li>love the franchise our website is about</li><li>have experience with graphic design or other related fields</li><li>love to draw or edit!</li></ul>|
 
 **↠ [[Graphic designers guide|Join the graphic design team]]**
+
+**↠ [[Join the graphic design team]]**
 
 ![](https://i.imgur.com/zheogx7.png)
 
@@ -296,6 +353,8 @@ Our artists help with illustrations and drawings we need to communicate about th
 
 **↠ [[Artists guide|Join the graphic design team]]**
 
+**↠ [[Join the artists team|Join the graphic design team]]**
+
 ![](https://i.imgur.com/L9dVQpX.png)
 
 ### ★ Circles Wiki editor ★
@@ -307,6 +366,8 @@ Our editors write game and license guides to help beginners and advanced fans in
 |<ul><li>write wiki pages about relevant subjects</li><li>keep wiki pages up-to-date in a timely manner</li></ul>|<ul><li>love the franchise our website is about</li><li>have a deep knowledge of the game/license and want to share it</li><li>often finds yourself answering questions</li><li>are good at breaking down subjects to make them understandable for beginners</li><li>have good writing skills</li></ul>|
 
 **↠ [[Wiki editor guide]]**
+
+**↠ [[Join the wiki editors team|Wiki editor guide]]**
 
 ![](https://i.imgur.com/VWKN3Tc.png)
 
@@ -321,6 +382,8 @@ Developers contribute to the website by adding new features or fixing bugs, and 
 
 **↠ [[Developers guide]]**
 
+**↠ [[Join the developers team|Developers guide]]**
+
 ![](https://i.imgur.com/TTMlBH8.png)
 
 ### ★ Circles Donator ★
@@ -332,6 +395,8 @@ Our donators give us some of their hard earned cash to help pay for the monthly 
 | <ul><li>Donate monthly, periodically, or one time, any amount you are comfortable with</li></ul> | <ul><li>have some extra cash to spare and would like to support the community</li></ul> |
 
 **↠ [Donators guide](https://patreon.com/db0company)**
+
+**↠ [Join the donators team](https://patreon.com/db0company)**
 
 ![](https://i.imgur.com/PMHU0wA.png)
 
@@ -345,6 +410,8 @@ Help make the server more organized and clean it up, but also make it more fun!
 
 **↠ [[Discord moderators guide]]**
 
+**↠ You can't join this position without already being staff**
+
 ![](https://i.imgur.com/FpKQmZS.png)
 
 ### ★ β-tester ★
@@ -354,3 +421,5 @@ Beta testers have access to features before everybody else!
 | Responsibilities | This could be a good fit if you: |
 |-|-|
 | <ul><li>Test new features thoroughly before we release them</li><li>Report any bug you find and share suggestions</li></ul> | <ul><li>You're good at finding bugs, you like exploring features, you're a hacker, you like trying to break sites or test their limits</li><li>You have a background in computer security and system reliability</li><li>You're very familiar with Circles websites or the MagiCircles framework</li><li>You're good at design and UX</li></ul> |
+
+**↠ Contact us to join**
