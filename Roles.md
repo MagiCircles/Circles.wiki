@@ -5,7 +5,7 @@
 This is the latest updated list of roles, and how to join the team for each role:
 
 #### **[Staff](#staff-1)**
-- per website / require team approval
+- per website / requires team approval
 
 [![Manager](https://i.imgur.com/W1vls48.png) Manager](#-manager-)
  ⏤ [![Circles Manager](https://i.imgur.com/4BEhMnj.png) Circles manager](#-circles-manager-)
