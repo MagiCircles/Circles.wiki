@@ -26,13 +26,13 @@ This is the latest updated list of roles, and how to join the team for each role
 #### [**Contributors**](#contributors-1)
 - for all websites / self-assignment
 
-[![Moderator (Discord)](https://i.imgur.com/S6CIkvL.png) Moderator (Discord)](#-circles-discord-moderator-)
- ⏤ [![Translator](https://i.imgur.com/07B9bcp.png) Translator](#-circles-translator-)
+[![Translator](https://i.imgur.com/07B9bcp.png) Translator](#-circles-translator-)
  ⏤ [![Graphic designer](https://i.imgur.com/muZB3ve.png) Graphic designer](#-circles-graphic-designer-)
  ⏤ [![Artist](https://i.imgur.com/e5v9N9I.png) Artist](#-circles-artist-)
  ⏤ [![Wiki editor](https://i.imgur.com/64RINyE.png) Wiki editor](#-circles-wiki-editor-)
  ⏤ [![Developer](https://i.imgur.com/qapRQcR.png) Developer](#-circles-developer-)
  ⏤ [![Donator](https://i.imgur.com/UrgY4kB.png) Donator](#-circles-donator-)
+ ⏤ [![Moderator (Discord)](https://i.imgur.com/S6CIkvL.png) Moderator (Discord)](#-circles-discord-moderator-)
  ⏤ [![β-tester](https://i.imgur.com/VHCk1ej.png) β-tester](#-β-tester-)
 
 ***
