@@ -31,6 +31,7 @@ This is the latest updated list of roles, and how to join the team for each role
  ⏤ [![Artist](https://i.imgur.com/e5v9N9I.png) Artist](#-circles-artist-)
  ⏤ [![Wiki editor](https://i.imgur.com/64RINyE.png) Wiki editor](#-circles-wiki-editor-)
  ⏤ [![Developer](https://i.imgur.com/qapRQcR.png) Developer](#-circles-developer-)
+ ⏤ [![Judges panel](https://i.imgur.com/fhpZV1X.png) Judges panel](#-circles-judges-panel-)
  ⏤ [![Donator](https://i.imgur.com/UrgY4kB.png) Donator](#-circles-donator-)
  ⏤ [![Moderator (Discord)](https://i.imgur.com/S6CIkvL.png) Moderator (Discord)](#-circles-discord-moderator-)
  ⏤ [![β-tester](https://i.imgur.com/VHCk1ej.png) β-tester](#-β-tester-)
@@ -379,6 +380,26 @@ Developers contribute to the website by adding new features or fixing bugs, and 
 **↠ [[Developers guide]]**
 
 **↠ [[Join the developers team|Developers guide]]**
+
+
+
+
+![](https://i.imgur.com/TS1ecFj.png)
+
+
+### ★ Circles Judges panel ★
+
+Member of our judges panel for giveaways and contests.
+
+| Responsibilities | This could be a good fit if you: |
+|-|-|
+| <ul><li>Have experience and knowledge in the fandom(s) you support</li><li>Have common sense and unbiased judgement</li><li>Consider yourself to be fair, understanding, and a good communicator</li><li>Be able to reply quickly when we need your help to judge a contest</li></ul> | <ul><li>Love joining contests and would like to see what everyone makes while being a more active member of the community!</li></ul> |
+
+**↠ [[Judges panel guidelines|Giveaways FAQ]]**
+
+**↠ [Join the judges panel](https://forms.gle/VTDXEK91Zo3k25Mc7)**
+
+
 
 ![](https://i.imgur.com/TTMlBH8.png)
 
