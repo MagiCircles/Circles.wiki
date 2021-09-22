@@ -35,24 +35,4 @@
 - [[How to install Japanese apps?|Install Japanese apps]]
 - [[I have an issue in-game, how to get help?|Game support]]
 
-# Join the staff & contributors teams
-
-- [What is Circles?](https://www.patreon.com/db0company/overview)
-
-↳ Contributors
-
-- [[Join the graphic design team]]
-- [[Join the translators team|Translators guide]]
-- [[Join the wiki editors team|Wiki editor guide]]
-- [[Join the developers team|Developers guide]]
-- [Join the donators team](https://patreon.com/db0company)
-
-↳ Staff
-
-- [Join the staff team](https://goo.gl/forms/EDS5mAZ0eevGlpF82)
-- [[Start your own website]]
-
-# Staff & Contributors
-
-- [[Get started]]
-- [[Full list of roles and guides for each role|Roles]]
+# [[Join the staff & contributors teams|Roles]]
