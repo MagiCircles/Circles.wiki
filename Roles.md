@@ -1,14 +1,12 @@
 # Staff & Contributors
 
-- [What is Circles?](https://www.patreon.com/db0company/overview)
-- [[Start your own website]]
-- You've been accepted as staff? [[Get started]]
+*[What is Circles?](https://www.patreon.com/db0company/overview) / [[Start your own website]]*
 
 Our staff and contributors teams for all Circles websites are assigned to specific role(s).
 
-**Staff members** are per website and need to get approved by the team first, while **Contributors** are for all of Circles and can join whenever they want.
+- **Staff roles**: per website / require team approval
+- **Contributors roles**: for all websites / self-assignment
 
-To see the list of current staff members for each role, check the [about page](/about/#staff).
 
 This is the latest updated list of roles, and how to join the team for each role:
 
@@ -46,6 +44,7 @@ This is the latest updated list of roles, and how to join the team for each role
 
 # Staff
 
+[Meet the current staff team](/about/#staff)
 
 ![](https://i.imgur.com/dmUGFFc.png)
 
