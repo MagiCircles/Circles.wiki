@@ -19,6 +19,7 @@ This is the latest updated list of roles, and how to join the team for each role
  ⏤ [![Moderator (Active)](https://i.imgur.com/6jcwbB3.png) Moderator (Active)](#-moderator⏤1)
  ⏤ [![Moderator (Decisive)](https://i.imgur.com/fhpZV1X.png) Moderator (Decisive)](#-moderator⏤1)
  ⏤ [![Community entertainer](https://i.imgur.com/S8oM7Pu.png) Community entertainer](#-community-entertainer-)
+ ⏤ [![System administrator](https://i.imgur.com/DAWfVmE.png) System administrator](#-system-administrator-)
  ⏤ [![Backup staff](https://i.imgur.com/eZB7NeW.png) Backup staff](#-backup-staff-)
 
 #### [**Contributors**](#contributors-1)
@@ -30,7 +31,6 @@ This is the latest updated list of roles, and how to join the team for each role
  ⏤ [![Artist](https://i.imgur.com/e5v9N9I.png) Artist](#-circles-artist-)
  ⏤ [![Wiki editor](https://i.imgur.com/64RINyE.png) Wiki editor](#-circles-wiki-editor-)
  ⏤ [![Developer](https://i.imgur.com/qapRQcR.png) Developer](#-circles-developer-)
- ⏤ [![System administrator](https://i.imgur.com/DAWfVmE.png) System administrator](#-system-administrator-)
  ⏤ [![Donator](https://i.imgur.com/UrgY4kB.png) Donator](#-circles-donator-)
  ⏤ [![β-tester](https://i.imgur.com/VHCk1ej.png) β-tester](#-β-tester-)
 
