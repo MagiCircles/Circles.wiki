@@ -2,15 +2,10 @@
 
 *[What is Circles?](https://www.patreon.com/db0company/overview) / [[Start your own website]]*
 
-Our staff and contributors teams for all Circles websites are assigned to specific role(s).
-
-- **Staff roles**: per website / require team approval
-- **Contributors roles**: for all websites / self-assignment
-
-
 This is the latest updated list of roles, and how to join the team for each role:
 
 #### **[Staff](#staff-1)**
+- per website / require team approval
 
 [![Manager](https://i.imgur.com/W1vls48.png) Manager](#-manager-)
  ⏤ [![Circles Manager](https://i.imgur.com/4BEhMnj.png) Circles manager](#-circles-manager-)
@@ -27,6 +22,7 @@ This is the latest updated list of roles, and how to join the team for each role
  ⏤ [![Backup staff](https://i.imgur.com/eZB7NeW.png) Backup staff](#-backup-staff-)
 
 #### [**Contributors**](#contributors-1)
+- for all websites / self-assignment
 
 [![Moderator (Discord)](https://i.imgur.com/S6CIkvL.png) Moderator (Discord)](#-circles-discord-moderator-)
  ⏤ [![Translator](https://i.imgur.com/07B9bcp.png) Translator](#-circles-translator-)
