@@ -163,43 +163,52 @@ If you're organizing, you need to know the rules ;)
 
 The winners will fill a form to indicate their preference for the prize.
 
-1. Once in a while, check if new people filled the form:
-    - for Idol Story: https://docs.google.com/spreadsheets/d/1kEozAq-6ftIfimMmqgKJ5UC4vCBc4dO27mVnF0VHXCE/edit#gid=1775505688
-    - for Sukutomo: https://docs.google.com/spreadsheets/d/1r4nWBBgJq-3qg9nyUppiwTtHLpDVm-cKYe58GGm6_m0/edit#gid=985055921
-    - for Bandori Party: https://docs.google.com/spreadsheets/d/1WDqHoaP3tqNZnJb_vkFPLNL6RBwzBa7kSdkXEFuy1VE/edit#gid=1539095021
+1. Once in a while, check if new prizes need to be assigned:
+    - for Idol Story: [Link](https://idol.st/generate_giveaway_discord_messages/)
+    - for Sukutomo: [Link](https://schoolido.lu/staff/giveaway_generator/)
+    - for Bandori Party: [Link](https://bandori.party/generate_giveaway_discord_messages/)
 
-2. If someone filled the form: Generate messages to post on Discord
-    - for Idol Story or Bandori Party: [Link](/generate_giveaway_discord_messages/)
-    - for Sukutomo: https://schoolido.lu/staff/giveaway_generator/
+2. Post the generated messages on Discord and **pin them** right away.
 
-3. Post the generated message on Discord and pin it right away.
+3. Open the prize assignment spreadsheet:
+    - for Idol Story: [Link](https://docs.google.com/spreadsheets/d/1kEozAq-6ftIfimMmqgKJ5UC4vCBc4dO27mVnF0VHXCE/edit#gid=1775505688)
+    - for Sukutomo: [Link](https://docs.google.com/spreadsheets/d/1r4nWBBgJq-3qg9nyUppiwTtHLpDVm-cKYe58GGm6_m0/edit#gid=985055921)
+    - for Bandori Party: [Link](https://docs.google.com/spreadsheets/d/1WDqHoaP3tqNZnJb_vkFPLNL6RBwzBa7kSdkXEFuy1VE/edit#gid=1539095021)
 
-4. Artists and designers will offer to make the prize. Confirm with them that you're assigning them, then:
+4. Update the spreadsheet:
+    - Find the row for the right event (Example: "Kotori's Birthday Party 2021")
+    - Update the column "By" to write "asked"
+
+4. Artists and designers will offer to make the prize.
+    - Confirm with them that you're assigning them
     - Edit the Discord message to enter the username and due date
 
 5. Once in a while, check the pinned messages to see which prize(s) are being made.
-    - If an artist/design is late to deliver a prize:
-        1. Message them in private to ask about the prize.
-        2. If they need more time, update the message
+    - If an artist/designer is late to deliver a prize:
+        1. Message them in private or mention them in the channel to ask about the prize.
+        2. If they need more time, update the message with the new date
         3. If they don't answer or answer that they don't want to do it anymore, do the same thing as below:
     - If a prize still doesn't have an assignee or the assignee changed their mind:
-        1. copy the content of the message
-        2. paste it as a new message
-        3. pin it
-        4. delete the old message
+        1. Open the spreadsheet
+        2. Remove the "asked" in the "By" column
+        3. Wait a few minutes
+        4. Reload the page in step 1 to get the assignment message again
+        5. Post it and pin it again, then write "asked" in the spreadsheet again.
 
 6. When an artist/designer sends you a prize:
     1. Say thank you ❤️ 
     2. Edit the Discord message to add a link to the finished prize
-    3. unpin the message
+    3. Unpin the message
     4. Go to #art_links channel and look for the artist/designer's credit post (in search type `from:{discord_username} in:#art_links`)
     5. Send a private message to the winner with:
         - the link to their prize
         - the links that the artists asked to share (from their credit post in #art_links)
         - encourage them to share it
         - ![Example](https://i.imgur.com/zj3nIWw.png)
-    6. Go to the spreadsheet (links in first step) and edit the column "By" with the name of the artist on discord, and the column "Shipped" or "Received" with the URL to prize
+    6. Go to the spreadsheet (links in 3rd step):
+        - Edit the column "By" with the name of the artist on discord
+        - Edit the column "Shipped" or "Received" with the URL to prize
 
 7. If a winner shares their prize on the site, on social media or on Discord, or messages you back with something nice to say about the prize:
-    - Go to the spreadsheet (links in first step) and update the column "Shared" with the URL of the tweet, post, screenshot etc where they shared it
+    - Go to the spreadsheet (links in 3rd step) and update the column "Shared" with the URL of the tweet, post, screenshot etc where they shared it
     - Mention the artist/designer in the #art_{site} channel and share the same URL to them. It will make them very happy 😊 
