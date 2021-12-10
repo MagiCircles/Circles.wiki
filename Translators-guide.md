@@ -21,7 +21,7 @@ There are 2 teams of translators. Follow the right guides based on which team yo
     - [General translations rules](#general-translations-rules)
     - [POEditor guide](#poeditor-guide)
     - [Important technical requirements for POEditor](#important-technical-requirements-for-poeditor)
-- Team Ⓑ **Translations of content in the database for a specific website** (ex: Card names, Idols hobbies) *(only available for Bandori Party at the moment)*
+- Team Ⓑ **Translations of content in the database for a specific website** (ex: Card names, Idols hobbies) *(only available for newer sites, please ask)*
     - [General translations rules](#general-translations-rules)
     - [Website translations guide](#website-translations-guide)
 
