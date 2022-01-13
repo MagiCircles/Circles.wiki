@@ -18,7 +18,9 @@
 
 - [[What are the tabs on the homepage about?|Activities tabs]]
 - [[What are Activities, and how do I add them?|Create an Activity]]
+- [[How to format activities to add links, images, colors, and more?|Markdown]]
 - [[How to add more than one image to your activity?|Activity images]]
+- [[How to crop images?|Crop images]]
 
 ### Various website features
 
