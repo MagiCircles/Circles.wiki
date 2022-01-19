@@ -36,98 +36,28 @@ You'll get details after you're confirmed as a staff member and join our Discord
 ## Step 1. Create social media accounts
 
 - Twitter
+- Instagram
 - Facebook page
-- Tumblr
-- Reddit
 
-Once that’s done, ask Deby to synchronize them so we only have to update Twitter and it updates the Facebook and Tumblr. If one team member wants to take care of updating them manually, that's also fine, but it shouldn't be the priority.
+Instagram allows to automatically post everything that's posted on Twitter and Facebook.
 
 ## Step 2. Start teasing the community
 
-Post on Twitter screenshots and polls to get feedback from the future community
+Post on Twitter/Insta/Facebook screenshots and polls to get feedback from the future community
 
 ## Step 3. Announce the development of the website on existing social media, forums and groups
 
-Search for Facebook groups, subreddits, forums, Twitter accounts or any other platform about the game. Talk to the admins/moderators and tell them about the website, ask for their opinion. If they authorize it, post to announce the development of the site and link to the Twitter/Facebook/Tumblr. If it’s not possible to post, ask them to post for you.
+Search for Facebook groups, subreddits, forums, Twitter/Insta accounts or any other platform about the game. Talk to the admins/moderators and tell them about the website, ask for their opinion. If they authorize it, post to announce the development of the site and link to the Twitter/Facebook/Insta. If it’s not possible to post, ask them to post for you.
 
 # Once the website is ready to launch
 
-Note that the site will start without activities for a few months, and the activities are going to be added later.
+Note that if you want, the site can start without activities for a few months, and the activities can be added later.
 
 - Step 1. Create a profile and give me your username so I can add you as a staff member
 - Step 2. Go to the wiki/help page and write pages to help people get started with the site
 - Step 3. Assign roles
 
-###### Manager
-The leaders of our staff team are here to make sure that the website and its staff team are doing well! They make sure we all get things done together and the website keeps getting new users every day.
-
-- know everybody's job in the staff team,
-- follow what we are doing,
-- coordinate special events,
-- make sure everybody is happy and doing well
-
-###### Assistant Manager / Team Coordinator
-
-Will assist the administrator and the manager(s) of the website by knowing all the team members and discussing with them on a regular basis to make sure they are all active. Will also help with administrative tasks if needed.
-
-- know everybody's job in the staff team,
-- keep in touch with all the staff members weekly,
-- help with lots of different things
-
-Of course, you can't be a manager and assistant manager at the same time.
-
-###### Database Maintainer
-
-We gather all the game data in one convenient place for you~ Some of our team members extract the assets and data directly from the game, some enter missing info manually. We do our best to publish all the game data as soon as it gets published!
-
-- keep the database up to date with the game
-- manually enter missing info
-
-###### Twitter Community Manager
-
-We got you covered with all the game news on Twitter! Thanks to our active team, you know that by following us on Twitter, you'll never miss anything!
-
-- follow the game,
-- tweet/post about game news,
-- tweet/post about the website
-- will make sure the site keeps getting new users every single day
-
-3 to 10 tweets per day recommended
-
-###### External Community Manager & Promoter
-
-We're also very active on other social media, such as Facebook, Reddit, and various forums! Our team will take the time to inform the other community about our website news and hopefully get more users from there, as well as valuable feedback to improve the website!
-
-- post on Reddit/facebook/forums about the game news with links to the website
-- will make sure the site has a big presence on existing social media, forums and groups and keeps getting new users every single day
-
-###### Users Support/Social Media Team
-
-We're also very active on other social media, such as Facebook, Reddit, and various forums! Our team will take the time to inform the other community about our website news and hopefully get more users from there, as well as valuable feedback to improve the website!
-
-- reply to messages on Twitter/Facebook/Reddit/Email/etc:
- - questions about the game,
- - questions about the website,
- - ...
-- Need separate people for: Twitter DMs (2+), Facebook PMs (1, needs to open for external messages), Reddit PMs (1) and emails (3+).
-
-###### Active Moderator
-
-We want all of our users of all ages to have a pleasant a safe stay in our website. That's why our team of moderators use the website every day and report anything that might be inappropriate or invalid!
-
-- use the website every day and report anything inappropriate or invalid
-
-###### Decisive Moderator
-
-When something gets reported, our team of decisive moderators will make a decision on whether or not it should be edited or deleted. This 2-steps system ensures that our team makes fair decisions!
-
-- go through reported things and edit or delete
-
-###### Community Entertainer
-
-We keep the community active and happy by organizing fun stuff: contests, giveaways, games, etc. We're open to feedback and ideas!
-
-- organize contests, giveaways, games, etc
+⚠️ Make sure you're familiar with all the roles, read the descriptions very closely: [[Roles]]
 
 ## Step 4. Announce the launch!
 
@@ -136,3 +66,224 @@ Make it big. Organize a contest or a giveaway. Do something memorable.
 # After the launch
 
 Read [the Staff Guide](https://github.com/SchoolIdolTomodachi/MagiCircles/wiki/Staff-Guide).
+
+# Appendix
+
+### Tweets ideas before launch
+
+```
+Introducing 🌼 Idol Story 🎀
+
+A brand new #LoveLive database and community that will cover everything ALL STARS, Nijigasaki idols, and more.
+
+🌟 https://idol.st 🌟
+
+Pre-register now so you can claim the username you’d like to use later!
+
+#SIFAS #LoveLive #スクスタ
+```
+
+```
+Did we mention 🌼 Idol Story 🎀 works on smartphones too? Because it does~
+
+All the pages have an adapted design for large, medium and small screens.
+
+Images are also scaled based on your device size so we don't use too much of your precious data 💕
+```
+
+
+```
+We're proud to announce that we are partnering up with @MagiCircles2 to bring 🌼 Idol Story 🎀to life.
+
+It will allow us to use the same tool that was used to make @idoldotst, @BandoriParty, @cinderella__pro and @starlightacdemy, so you can expect similar features.
+```
+
+
+```
+Features include:
+🎀 A social network feed
+🎀 Customizable profile with your cards, events, …
+🎀 Private messages between users
+🎀 Worldwide map of users
+🎀 Leaderboard
+🎀 A safe experience with "block" and "report"
+🎀 Options to filter the feed to your preferences
+🎀 and more!
+```
+
+
+```
+Some of you asked us who is behind this project, and if we could introduce ourselves.
+
+Thank you so much for caring and asking 💕
+
+🌟 https://idol.st/about/ 🌟
+
+This is our "About page" where you can see the staff.
+When the site opens, we will also post introductions.
+
+🌼🎀
+```
+
+
+```
+Keep an eye on the countdown 👁⏱
+
+🌟https://idol.st/prelaunch/ 🌟
+
+To celebrate the launch, we will organize a giveaway!
+It will involve the feed, and we will give away physical and digital prizes!
+
+To thank you for pre-registering, we will give everyone a badge on your profile!
+```
+
+
+```
+Who's excited for 🌼 Idol Story's 🎀 launch!? 🤩
+
+Make sure you pre-register to claim your username + get an exclusive thank you badge on your profile!
+
+⏱🌟 https://idol.st/prelaunch/ 🌟
+
+Note: The site will still be in beta. You will NOT be able to add cards to your account yet.
+```
+
+
+```
+All pre-registered users will get a badge on their profile as a thank you from the staff 💕
+
+We promised we would reveal the design before the launch, and here it is!
+
+Do you recognize the character we featured on the badge? 🕵️ ♀️🔍
+
+Pre-register now:
+🌟 https://idol.st 🌟
+```
+
+## Launch day tweets 🎉
+
+
+```
+🌼 Idol story 🎀
+is now officially open for everyone! 🎉
+
+🌟 https://idol.st 🌟
+
+Our staff team has already started posting introductions to the feed.
+
+Join the community and introduce yourself as well!
+
+🎉
+
+#LoveLive #SIFAS #スクスタ #Aqours
+```
+
+
+```
+Feeling overwhelmed by the new community and don't know what to post?
+
+How about an introduction post? 💁 ♀️
+
+🌟 https://idol.st/activities/add/ 🌟
+
+Use the hashtag "Introduce yourself" and you're good to go~
+```
+
+## Tweets ideas after launch
+
+```
+What would be Love Live! without the friends we make along the way?
+
+Meet Love Livers! like you and make new friends on 🌼 Idol Story 🎀 💕
+
+Click the "Follow" button on your friends' profiles 👉
+
+🌟 https://idol.st 🌟
+
+#LoveLive #SIFAS #スクスタ #Aqours
+```
+
+
+```
+Love Live! fans come from all around the world~ 🗺
+
+Pin your location on the 🌼 Idol Story 🎀 map, and your best girl, username, profile pic, and profile link and will appear there! 📍
+
+🌟 https://idol.st/map/ 🌟
+```
+
+
+```
+Have you customized your Idol Story profile? ✍️
+
+You can personalize your user profile by adding a description, your top 3 favorite idols, top 3 favorite voice actresses, links to your social media, and more! 💖
+
+🌟 https://idol.st/settings/ 🌟
+```
+
+
+
+
+```
+New content available on 🌼 Idol Story 🎀
+
+Voice actresses, their bio, links, and more, are now available for everyone! 🎉
+
+🌟 https://idol.st/voiceactresses/ 🌟
+
+Which one has your favorite voice? Dances the best? Stole your heart? Smiling face with heart-shaped eyes
+
+#LoveLive #SIFAS #スクスタ
+```
+
+```
+🌼 Idol Story 🎀 is on Patreon 🎉
+
+If you have some cash to spare, please consider supporting our new site!
+
+↳ https://patreon.com/db0company
+
+All donations go to help cover the server costs 💸
+
+When the site launches, donators will also receive thank you badges on their profiles 🏅
+```
+
+```
+Still feeling overwhelmed by 🌼 Idol Story's 🎀 features?
+
+We got you covered! Check our help pages:
+
+🌟 https://idol.st/help/ 🌟
+
+And contact us if you have more questions 💌
+
+https://idol.st/about/#contact
+```
+
+### How to give a badge as a thank you to all users who pre-registered?
+
+```python
+ID_OF_LAST_USER_WHO_PRE_REGISTERED = 284
+BADGE_IMAGE_URL = 'https://i-starlet.db0.company/u/badges/LhzzkHThank-you-for-pre-registering-zETVPP.png'
+SITE_NAME = 'Starlet'
+
+import datetime
+from magi import models
+from magi import urls
+
+today = datetime.date.today()
+
+for user in models.User.objects.filter(id__lte=ID_OF_LAST_USER_WHO_PRE_REGISTERED).select_related('preferences'):
+    badge = models.Badge.objects.create(
+        date=today,
+        owner_id=1,
+        user=user,
+        name='Thank you for pre-registering!',
+        m_description=u'Pre-registered before {} opened to the public.'.format(SITE_NAME),
+        _cache_description=u'Pre-registered before {} opened to the public.'.format(SITE_NAME),
+        image=BADGE_IMAGE_URL,
+        show_on_top_profile=False,
+        show_on_profile=True,
+    )
+    user.preferences.force_update_cache('tabs_with_content')
+```
