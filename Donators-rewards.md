@@ -12,6 +12,7 @@
     - [Starlight Academy donators page](https://starlight.academy/donate/)
     - [Idol Story donators page](https://idol.st/donate/)
     - [AC donators page](https://ac.db0.company/donate/)
+    - [Starlet donators page](https://starlet.db0.company/donate/)
 - We will advertise a link of your choice on this page. It can be your Twitter, Tumblr, Twitch, or any other website!
 - To help promote our donators' content, we regularly share their links to our followers on social media.
 
@@ -87,6 +88,13 @@
     - $500 or more: Master Player ![](https://i.imgur.com/lleEpOa.png)
     - $800 or more: Ultimate Player ![](https://i.imgur.com/lleEpOa.png)
 
+- [Starlet](https://starlet.db0.company/) donator statuses:
+    - $10 or more: Queen ![](https://i.imgur.com/91K1SAG.png)
+    - $50 or more: Eleganza Extravaganza ![](https://i.imgur.com/1jDayE3.png)
+    - $100 or more: Bad B!tch ![](https://i.imgur.com/htnpq7N.png)
+    - $500 or more: Drag Mother ![](https://i.imgur.com/lleEpOa.png)
+    - $800 or more: Mama Ru ![](https://i.imgur.com/lleEpOa.png)
+
 ***
 
 ### ![Monthly donator badges](https://i.imgur.com/TAhxIE5.png)
@@ -104,9 +112,9 @@
 
 ![](https://i.imgur.com/jciG0GC.jpg?2)
 
-- I will **hand-craft a cute postcard for you**. I will draw your favorite character and write a little message just for you, to thank you for your support ![](https://i.imgur.com/QXjRd5h.png)
+- I will **make a cute home-made postcard for you**. It will have a fanart that I drew myself of your favorite character. I'll write a short message just for you, to thank you for your support ![](https://i.imgur.com/QXjRd5h.png)
 - You'll get more postcards once in a while as you keep supporting us!
-- The first card will come from Singapore. Future postcards may come from various countries.
+- The first card will come from Europe. Future postcards may come from various countries.
 
 Various drawings in progress for Patreon supporters
 
@@ -150,7 +158,7 @@ Vietnam cards / Christmas cards
 
 - I will **hand-craft a cute surprise box** with:
     - customized mini cards of your favorite character
-    - snacks from Japan + USA
+    - snacks from Japan + Europe
     - and many more little surprises!
 - The theme of the box and its content will depend on the website you support.
 - All the boxes are unique and I make them just for you. You never know what you'll find inside!
