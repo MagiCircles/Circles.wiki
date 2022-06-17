@@ -103,8 +103,7 @@ If you're organizing, you need to know the rules ;)
     - Hashtags must at least contain: the hashtag for the event, "News" and "Community"
 
 12. **Add a banner to the homepage** to promote the event: [Link to configure banners](?search=banner&with_translations=3)
-    - The image must be the banner you created earlier (840x280)
-    - All fields are required: Text, URL, Image
+    - See [[How to add homepage banners?|Staff: Homepage banners]]
 
 ## **During the event**
 
