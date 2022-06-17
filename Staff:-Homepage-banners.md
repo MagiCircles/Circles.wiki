@@ -7,8 +7,11 @@ You can edit homepage banners from **[Staff configuration](/staffconfigurations/
 #### Important
 
 - ⚠️ ALL fields per banner are **required** for a banner to show up on the homepage (Text, URL and Image)
+
 - If you image contains text, make sure "Hide text" is checked. If your banner is meant to be a background and you want what you wrote in "Text" to show up on top, make sure "Hide text" is unchecked.
+
 - To **remove a banner** from the homepage, unset any of the fields (usually "Text")
+
 - Homepage banners get refreshed every **24 hours**, usually at midnight UTC.
 
 #### Notes
