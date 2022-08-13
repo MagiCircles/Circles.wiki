@@ -43,9 +43,9 @@ If you're not interested in that, it's absolutely not a problem ;) The staff tea
 
 ###### For Circles
 
-By making any kind of piece of art or graphic edit for Circles, you agree to give away full ownership to Circles. Circles is then allowed to use your work with or without crediting, with or without modification, privately and publicly, and for commercial and non-commercial reasons.
+By making any kind of piece of art or graphic edit/design for Circles, you agree to give away full ownership to Circles. Circles is then allowed to use your work for commercial and non-commercial purposes. Normally, commercial works have been for helping us share that we accept donations!
 
-We don't guarantee, but try our best to credit whenever reasonable.
+Our teams will try their best to add credit, either by tagging the artist or including artist credit within the final image we use that piece for. For Idol Story, fan-made transparents are always credited.
 
 ###### For prizes
 
