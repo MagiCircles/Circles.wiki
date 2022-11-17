@@ -7,3 +7,6 @@ The easiest way to get badges is to [donate](/donate/). Each month you donate, y
 Some badges are also given to participants of community-organized contests. Check the [latest news](/activities/staffpicks/) to see what's happening in the community and join in the fun!
 
 
+#### Were you expecting a badge that you didn't get?
+
+Badges are given manually, so human mistakes sometimes happen. We apologize for that. Please [fill this form](https://forms.gle/vZsHEPuMJ7rXUTnK8) to claim it.
