@@ -86,12 +86,28 @@ If you're organizing, you need to know the rules ;)
     - Make sure you leave the URL and rank empty.
         - Please note that Sukutomo does not support badges.
 
-8. **Ask for a Developer to add a hashtag to the site**. For that, please message them on Discord and give them the following details:
-    - The hashtag. Example: "Doki Doki Palette 2021"
-    - If you're planning to use the same hashtag on other platforms such as Twitter or Instagram, your hashtag can't contain spaces. Example: "#DokiDokiPalette2021"
-    - Start date and time in UTC timezone
-    - End date and time in UTC timezone
-        - Please note that Sukutomo does not support custom hashtags. You'll need to ask participants to simply "write" the hashtag somewhere in their entries.
+8. **Ask for a Developer to add a hashtag to the site**.
+
+    Your hashtag will have 2 versions, 1 for the website and 1 for all other platforms:
+
+    | Platform | Can contain spaces? | Can contain emojis? | Example |
+    |----------|---------------------|---------------------|--------|
+    | All websites except Sukutomo | ✅ | ✅ | `Doki Doki Palette 2022 🎨` |
+    | Sukutomo, Instagram, Twitter, TikTok | ❌ | ❌ | `#DokiDokiPalette2022` |
+
+    Once you decided what's your hashtag with the 2 versions, please message developers on Discord and give them the following details (message template):
+
+    ```
+    Hello @db0#9705!
+    We're organizing an event. Can you add a hashtag to the website for us?
+    - Website hashtag: `Doki Doki Palette 2022 🎨`
+    - Platforms hashtag: `#DokiDokiPalette2022`
+    - Start date (UTC): December 1st 2022, 7PM UTC
+    - End date (UTC): December 23rd, 2022, 7PM UTC
+    Thank you!
+    ```
+
+    - ℹ️ Please note that Sukutomo does not support custom hashtags. You'll need to ask participants to simply "write" the hashtag somewhere in their entries, and you don't need to ask the developers to add tags.
 
 9. (Optional) Post a teaser before the event starts!
     - Examples: [Teaser for a writing event](https://twitter.com/idoldotst/status/1368729622985203713), [Teaser for a fanart event](https://twitter.com/idoldotst/status/1221895852488306690), [Teaser for merch photography event](https://idol.st/activity/1723//)
@@ -122,7 +138,7 @@ If you're organizing, you need to know the rules ;)
             - {platform} username
             - {platform} profile URL
         - For example, if participants can join on Idol Story, Twitter and TikTok, the spreadsheet will have the following columns:
-            - Platform, URL, Image, idolstory username, idolstory profile URL, twitter username, twitter profile URL, tiktok username, tiktok profile URL
+            - `Platform`, `URL`, `Image`, `idolstory username`, `idolstory profile URL`, `twitter username`, `twitter profile URL`, `tiktok username`, `tiktok profile URL`
             - For the website, the platform name needs to match the "shortname" you can find [here](https://github.com/MagiCircles/MagiCircles/wiki/Local-setup). Example: Idol Story is "idolstory", Bandori Party is "bang".
       - Fill the spreadsheet as new entries come in.
       - Try to fill up as many columns as you can, including usernames and profile URLs on other platforms than the one it was posted on.
@@ -144,12 +160,35 @@ If you're organizing, you need to know the rules ;)
             - Were stretch goals reached? Which ones?
             - Are there physical prizes offered to winners? + A picture of the physical prizes (see [Prizes photos](#prizes-photos))
             - The URL to the participant badge you created
+
+            Template message:
+            ```
+            Hello @db0#9705!
+            Our event just ended, can you please generate the winning post for us?
+            - Event name: `Doki Doki Palette 2022`
+            - Event announcement post: https://idol.st/activity/xxx/xxx/
+            - Hashtag: `#DokiDokiPalette2022`
+            - Platforms: Website, Twitter
+            - Participants spreadsheet: https://docs.google.com/spreadsheets/d/xxx
+            - Badge: https://idol.st/badge/xxx/xxx/
+            - Winners:
+              - 2 winners picked randomly (1 chance per person, not per participation)
+              - 1 winner picked by our judges panel (criteria: The art needs to be Valentine's day themed)
+              - 1 winner based on likes
+            - Stretch goals reached:
+              - 30+ participants
+            - Prizes:
+              - There will be physical prizes, picture: https://i.imgur.com/xxx.png
+            Thank you!
+            ```
+
         - They'll send you a generated post in Markdown. Post it to the site: [Link](/activities/add/) with:
             - Image should be the banner that was used for the homepage, or a "Winners announced!" image made specifically for this
             - Text should be the generated post. Feel free to write a conclusion speech right after the event name!
             - Hashtags: News, Community
 
         - For Sukutomo: [birthday giveaway winners activity generator](https://schoolido.lu/staff/giveaway_generator/)
+
     2. **Post the winning post on social media**
         - People who followed the event on social media will be eager to see who won, so don't forget to post the link to the closure post on social media!
     3. **Message participants to thank them for joining and ask them to fill our feedback form** + **Message winners to ask them to fill our winning form**
