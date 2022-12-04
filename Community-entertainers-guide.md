@@ -169,7 +169,7 @@ If you're organizing, you need to know the rules ;)
 
         ```
         Hello @db0#9705!
-	Our event just ended, can you please generate the winning post for us?
+        Our event just ended, can you please generate the winning post for us?
         - Event name: `Doki Doki Palette 2022`
         - Event announcement post: https://idol.st/activity/xxx/xxx/
         - Hashtag: `#DokiDokiPalette2022`
