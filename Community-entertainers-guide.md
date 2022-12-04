@@ -142,7 +142,7 @@ If you're organizing, you need to know the rules ;)
             - How many winners should be picked by our judges panel? What are the criteria?
             - How many winners should be picked based on their likes?
             - Were stretch goals reached? Which ones?
-            - Are there physical prizes offered to winners? + A picture of the physical prizes ([Idol Story/Sukutomo](https://i.imgur.com/CWEgyLu.png), [Bandori Party](https://camo.githubusercontent.com/06ad6e89f3b2a844620324d0358fe2939c163994/68747470733a2f2f692e696d6775722e636f6d2f645a687a5149692e6a7067))
+            - Are there physical prizes offered to winners? + A picture of the physical prizes (see [Prizes photos](#prizes-photos))
             - The URL to the participant badge you created
         - They'll send you a generated post in Markdown. Post it to the site: [Link](/activities/add/) with:
             - Image should be the banner that was used for the homepage, or a "Winners announced!" image made specifically for this
@@ -211,3 +211,50 @@ The winners will fill a form to indicate their preference for the prize.
 7. If a winner shares their prize on the site, on social media or on Discord, or messages you back with something nice to say about the prize:
     - Go to the spreadsheet (links in 3rd step) and update the column "Shared" with the URL of the tweet, post, screenshot etc where they shared it
     - Mention the artist/designer in the #art_{site} channel and share the same URL to them. It will make them very happy 😊 
+
+
+## Prizes photos
+
+##### Love Live! (Idol Story + Sukutomo)
+
+- Physical prizes, newer image 2021
+
+    `https://i.imgur.com/BCRa7Za.jpg`
+    ![](https://i.imgur.com/BCRa7Za.jpg)
+
+- Physical prizes (GIF), hella slow
+
+    `https://i.imgur.com/JGqfuZJ.gif`
+    ![](https://i.imgur.com/JGqfuZJ.gif)
+
+- All prizes (physical + digital)
+
+    `https://i.imgur.com/EWicEKd.jpg`
+    ![](https://i.imgur.com/EWicEKd.jpg)
+
+- Digital prizes (art + edits)
+
+    `https://i.imgur.com/QnmA93I.png`
+    ![](https://i.imgur.com/QnmA93I.png)
+
+- Physical prizes, older image
+
+    `https://i.imgur.com/CWEgyLu.png`
+    ![](https://i.imgur.com/CWEgyLu.png)
+
+- Physical + digital prizes (art only), older image
+
+    `https://i.imgur.com/Tr4nUKW.png`
+    ![](https://i.imgur.com/Tr4nUKW.png)
+
+##### BanG Dream! (Bandori Party)
+
+- Physical prizes
+
+    `https://i.imgur.com/28QDC7W.jpg`
+    ![](https://i.imgur.com/28QDC7W.jpg)
+
+- Digital prizes (art + edits)
+
+    `https://i.imgur.com/G766TGG.png`
+    ![](https://i.imgur.com/G766TGG.png)
