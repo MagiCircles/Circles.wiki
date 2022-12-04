@@ -90,10 +90,14 @@ If you're organizing, you need to know the rules ;)
 
     Your hashtag will have 2 versions, 1 for the website and 1 for all other platforms:
 
-    | Platform | Can contain spaces? | Can contain emojis? | Example |
-    |----------|---------------------|---------------------|--------|
-    | All websites except Sukutomo | ✅ | ✅ | `Doki Doki Palette 2022 🎨` |
-    | Sukutomo, Instagram, Twitter, TikTok | ❌ | ❌ | `#DokiDokiPalette2022` |
+    - All websites except Sukutomo:
+        - Can contain spaces? ✅
+        - Can contain emojis? ✅
+        - Example: `Doki Doki Palette 2022 🎨`
+    - Sukutomo, Instagram, Twitter, TikTok:
+        - Can contain spaces? ❌
+        - Can contain emojis? ❌
+        - Example: `#DokiDokiPalette2022`
 
     Once you decided what's your hashtag with the 2 versions, please message developers on Discord and give them the following details (message template):
 
@@ -161,26 +165,27 @@ If you're organizing, you need to know the rules ;)
             - Are there physical prizes offered to winners? + A picture of the physical prizes (see [Prizes photos](#prizes-photos))
             - The URL to the participant badge you created
 
-            Template message:
-            ```
-            Hello @db0#9705!
-            Our event just ended, can you please generate the winning post for us?
-            - Event name: `Doki Doki Palette 2022`
-            - Event announcement post: https://idol.st/activity/xxx/xxx/
-            - Hashtag: `#DokiDokiPalette2022`
-            - Platforms: Website, Twitter
-            - Participants spreadsheet: https://docs.google.com/spreadsheets/d/xxx
-            - Badge: https://idol.st/badge/xxx/xxx/
-            - Winners:
-              - 2 winners picked randomly (1 chance per person, not per participation)
-              - 1 winner picked by our judges panel (criteria: The art needs to be Valentine's day themed)
-              - 1 winner based on likes
-            - Stretch goals reached:
-              - 30+ participants
-            - Prizes:
-              - There will be physical prizes, picture: https://i.imgur.com/xxx.png
-            Thank you!
-            ```
+        Template message:
+
+        ```
+        Hello @db0#9705!
+	Our event just ended, can you please generate the winning post for us?
+        - Event name: `Doki Doki Palette 2022`
+        - Event announcement post: https://idol.st/activity/xxx/xxx/
+        - Hashtag: `#DokiDokiPalette2022`
+        - Platforms: Website, Twitter
+        - Participants spreadsheet: https://docs.google.com/spreadsheets/d/xxx
+        - Badge: https://idol.st/badge/xxx/xxx/
+        - Winners:
+          - 2 winners picked randomly (1 chance per person, not per participation)
+          - 1 winner picked by our judges panel (criteria: The art needs to be Valentine's day themed)
+          - 1 winner based on likes
+        - Stretch goals reached:
+          - 30+ participants
+        - Prizes:
+          - There will be physical prizes, picture: https://i.imgur.com/xxx.png
+        Thank you!
+        ```
 
         - They'll send you a generated post in Markdown. Post it to the site: [Link](/activities/add/) with:
             - Image should be the banner that was used for the homepage, or a "Winners announced!" image made specifically for this
