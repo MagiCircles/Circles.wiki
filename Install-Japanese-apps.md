@@ -3,7 +3,7 @@ This guide allows you to download apps directly from the stores, so you only hav
 - [Android](#android)
 - [iOS](#ios)
 
-⚠️ This guide was written a long time ago and hasn't been fully re-tested as of 2019. If you would like to help us update this guide, please [contact us](/about/#contact). Thank you!
+⚠️ This guide was was last updated April 14, 2023. If it needs updating, please [contact us](/about/#contact). Thank you!
 
 Android
 ===
@@ -107,7 +107,7 @@ You may switch back to your primary Google account in the Play Store at any time
 
 You may uninstall Google Opinion Rewards or clear the app data again to re-login with your primary Google account.
 
-iOs
+iOS
 ===
 
 1. Head over to https://appleid.apple.com/account and fill out the information. **MAKE SURE COUNTRY/REGION IS SET TO JAPAN!**
