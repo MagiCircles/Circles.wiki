@@ -3,7 +3,7 @@ This guide allows you to download apps directly from the stores, so you only hav
 - [iOS](#ios)
 - [Android](#android)
 
-⚠️ This guide was was last updated April 14, 2023. If it needs updating, please [contact us](/about/#contact). Thank you!
+⚠️ This guide was was last updated April 16, 2023. If it needs updating, please [contact us](/about/#contact). Thank you!
 
 # iOS
 
