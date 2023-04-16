@@ -6,7 +6,6 @@ This guide allows you to download apps directly from the stores, so you only hav
 ⚠️ This guide was was last updated April 14, 2023. If it needs updating, please [contact us](/about/#contact). Thank you!
 
 # iOS
-===
 
 - Head over to https://appleid.apple.com/account and fill out the information. **Make sure Country/Region is set to Japan!**
 - It will ask you for a phone number for verification. This does not need to be Japanese, but it does need to be able to receive SMS. After clicking next, it will ask you to verify both the email and the number with a 6-number digit code.
@@ -47,13 +46,129 @@ Android
 
 ### Option A:
 
+# QooApp
+
 Install [QooApp](https://apps.qoo-app.com/en) and follow the instructions there.
+
+Links for each (Japanese) Love Live! app can be found here:
+
+- [School Idol Festival 2 (SIF2) MIRACLE LIVE!](https://m-apps.qoo-app.com/en-US/app/21639)
+- [Link! Like! Love Live!](https://apps.qoo-app.com/en/app/21799)
+- [School Idol Festival All Stars (SIFAS)](https://apps.qoo-app.com/en/app/6883)
 
 ### Option B:
 
-djfjf
+# Aurora Store
+
+**Note:** These instructions were created on April 16, 2023 on a Samsung device running Android 13, One UI 5.1. The appearance of system settings and permission toggles will vary depending on your device and software version.
+
+**Summary:** You will be using a VPN app and Aurora Store. Aurora Store is an open-source alternative Google Play Store client that allows you to download apps directly from Google servers anonymously.
+
+- Install [Proton VPN](https://play.google.com/store/apps/details?id=ch.protonvpn.android) (or any reputable VPN app with Japanese servers) from the Play Store.
+
+![Proton Play Store](https://i.imgur.com/RvjhEdv.png)
+
+- Open Proton VPN and create an account. It will ask for a username, password, recovery email, and CAPTCHA.
+
+![Proton Welcome](https://i.imgur.com/sgkpqZt.png)
+
+- Until you've set up Aurora Store, you will not need a VPN.
+
+- Download the stable version of [Aurora Store](https://auroraoss.com/).
+
+![01](https://i.imgur.com/iSdA9BP.png)
+
+- Your browser may warn you that the file might be harmful. Download it anyway.
+
+![02](https://i.imgur.com/MbEsjYj.png)
+
+- When the download is complete, open the APK file. If you have never manually installed an APK file before, you will need to grant your browser permission to do so.
+
+![03](https://i.imgur.com/kAomYWo.png)
+
+- If needed, allow your browser to install unknown apps in the system settings prompt.
+
+![04](https://i.imgur.com/qsU0YMI.png)
+
+- Install Aurora Store.
+
+![05](https://i.imgur.com/0Uiegzt.png)
+
+- If prompted, allow Aurora Store to send you notifications. The permission is needed to allow background downloads.
+
+![06](https://i.imgur.com/faJ6mh2.png)
+
+- Agree to the terms of service.
+
+![07](https://i.imgur.com/5R1jWAX.png)
+
+- You will reach the Welcome page. Go to the next page.
+
+![08](https://i.imgur.com/YmXGei2.png)
+
+- You should not need to touch anything on the Installer page. Go to the next page.
+
+![09](https://i.imgur.com/AVAQeoc.png)
+
+- Pick a theme you like or leave it default. Go to the next page.
+
+![10](https://i.imgur.com/1coG31d.png)
+
+- Pick your favorite accent color or leave it default. Go to the next page.
+
+![11](https://i.imgur.com/eLbdNHZ.png)
+
+- On this page, you will be taken to various system settings to grant the neccessary permissions.
+
+![12](https://i.imgur.com/8EG24Pb.png)
+
+- Grant the permission for accessing external storage.
+
+![13](https://i.imgur.com/YI3nJAF.png)
+
+- If you are on Android 11 or newer, you will need to grant the permission for accessing all files.
+
+![14](https://i.imgur.com/yMlP8VQ.png)
+
+- Grant Aurora Store the permission to install unknown apps as you did with your browser.
+
+![15](https://i.imgur.com/UHXC1ds.png)
+
+- Once you have finished granting the neccessary permissions, you will be taken to Aurora Store's login screen. You will need to make sure your VPN is on before you proceed.
+
+![16](https://i.imgur.com/IvBKNlg.png)
+
+- Return to Proton VPN and connect to a server in Japan.
+
+![Proton Home](https://i.imgur.com/6YEuiRl.png)
+
+- Verify that you have successfuly connected to a server in Japan.
+
+![Proton Japan](https://i.imgur.com/DdzbpQJ.png)
+
+- Once you're connected to a VPN server in Japan, return to the Aurora Store and login anonymously. Once logged into the Aurora Store, select the search button at the bottom of the screen.
+
+![17](https://i.imgur.com/ZpJR8mw.png)
+
+- Look for the app you'd like to install in the list of results.
+
+![18](https://i.imgur.com/5P1GfwP.png)
+
+- Select the install button for the app. (Revue Starlight is being used an example here because SIF2 was already installed on this phone 😅)
+
+![19](https://i.imgur.com/OTVMbN1.png)
+
+- Wait for the download to complete, and then select the new install button in the system prompt. If you left the Aurora Store app while waiting for the download, you may need to select Aurora Store's install button again for the system prompt to appear.
+
+![20](https://i.imgur.com/NlAS5nz.png)
+
+You're done! App updates will appear in the Updates section of Aurora Store.
+
+![21](https://i.imgur.com/SR4MOUO.png)
 
 ### Option C:
+
+# Google Opinion Rewards
 
 **Note:** These instructions were created on April 14, 2023 on a Samsung device running Android 13, One UI 5.1. The appearance and specific location of system settings will vary depending on your device and software version.
 
